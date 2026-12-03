@@ -1,0 +1,9 @@
+{
+	"appId": "cl.elun.trailscanner",
+	"appName": "Trail Scanner",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	},
+	"plugins": {}
+}
