@@ -1,0 +1,15 @@
+{
+  "title": "Trail Scanner · Guía de campo",
+  "language": "es",
+  "icons": {
+    "icon": "/icons/icon-192.png"
+  },
+  "description": "Guía de campo offline de senderos y especies de la Patagonia, con reconocimiento de especies en el dispositivo.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
