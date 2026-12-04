@@ -46,5 +46,6 @@ jobs:
             echo "Sin cambios."
           else
             git commit -m "Actualiza especies por sendero desde iNaturalist"
+            git pull --rebase
             git push
           fi
