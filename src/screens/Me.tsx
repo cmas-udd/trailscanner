@@ -8,8 +8,8 @@ import { formatClock, formatDate, useApp, type Observation, type Route } from ".
 import { screenIndex } from "../screenIndex";
 import { Illustration, Photo, SectionHead, Segmented, Sheet, TopBar, TrailMap } from "../ui";
 
-const statusLabel: Record<Observation["status"], string> = { validada: "Validada", confirmada: "Confirmada", "sin-confirmar": "Por confirmar" };
-const statusTone: Record<Observation["status"], string> = { validada: "ok", confirmada: "info", "sin-confirmar": "warn" };
+const statusLabel: Record<Observation["status"], string> = { validada: "Validada", confirmada: "Confirmada", "sin-confirmar": "Por confirmar", corregida: "Corregida por ti", descartada: "IA descartada" };
+const statusTone: Record<Observation["status"], string> = { validada: "ok", confirmada: "info", "sin-confirmar": "warn", corregida: "info", descartada: "warn" };
 
 export function Journal() {
   const { state, push } = useApp();

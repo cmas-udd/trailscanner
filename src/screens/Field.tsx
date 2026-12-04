@@ -4,7 +4,7 @@ import {
   Lock, MapPin, Minus, Plus, ShieldCheck, Sparkles, X,
 } from "lucide-react";
 import { getSpecies, getTrail, parks, species as allSpecies, trails } from "../data";
-import { formatClock, routeProgress, uid, useApp, useTick } from "../store";
+import { formatClock, routeProgress, uid, useApp, useTick, type Answer, type Observation } from "../store";
 import { FreqTag, Illustration, Photo, Sheet, TrailMap } from "../ui";
 import { recognize, warmUp } from "../ai/recognizer";
 
@@ -206,7 +206,9 @@ export function CameraScreen() {
 
 export function Result() {
   const { capture, state, replace, push, back } = useApp();
-  const [chosen, setChosen] = useState(0);
+  const chosen = 0;
+  const [noOpen, setNoOpen] = useState(false);
+  const [query, setQuery] = useState("");
   if (!capture) {
     return (
       <div className="screen screen--plain center-state">
@@ -283,7 +285,7 @@ export function Result() {
           {capture.candidates.map((c, i) => {
             const o = getSpecies(c.id);
             return (
-              <button key={`${c.id}${i}`} className={`obs-row ${i === chosen ? "is-current" : ""}`} onClick={() => setChosen(i)}>
+              <button key={`${c.id}${i}`} className={`obs-row ${i === chosen ? "is-current" : ""}`} onClick={() => push({ name: "species", id: c.id })}>
                 <Photo img={o.img} className="obs-row__photo" />
                 <span><strong>{o.name}</strong><em>{o.scientific}</em></span>
                 <b className="score">{Math.round(c.score * 100)}%</b>
@@ -294,16 +296,36 @@ export function Result() {
         <button className="link-btn" onClick={() => push({ name: "species", id: s.id })}>Ver ficha de {s.name} <ChevronRight size={15} /></button>
       </main>
       <div className="cta-bar cta-bar--stack">
-        <button className="btn btn--primary" onClick={() => replace({ name: "sighting", speciesId: s.id })}><Check size={18} /> Confirmar {s.name}</button>
-        <button className="btn btn--ghost" onClick={() => replace({ name: "sighting", speciesId: s.id, unsure: true })}>No estoy seguro</button>
+        <p className="answer-q">¿Es {s.name}?</p>
+        <div className="answer-row">
+          <button className="btn btn--primary" onClick={() => replace({ name: "sighting", speciesId: s.id, answer: "si", aiSpeciesId: s.id })}><Check size={18} /> Sí</button>
+          <button className="btn btn--ghost" onClick={() => setNoOpen(true)}><X size={18} /> No</button>
+          <button className="btn btn--ghost" onClick={() => replace({ name: "sighting", speciesId: s.id, unsure: true, answer: "nose", aiSpeciesId: s.id })}><HelpCircle size={18} /> No sé</button>
+        </div>
       </div>
+      <Sheet open={noOpen} onClose={() => setNoOpen(false)} title="¿Qué crees que es?">
+        <input className="answer-search" placeholder="Buscar por nombre común o científico" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <div className="list-card answer-list">
+          {(query.trim()
+            ? allSpecies.filter((o) => o.id !== s.id && `${o.name} ${o.scientific}`.toLowerCase().includes(query.trim().toLowerCase())).slice(0, 30)
+            : capture.candidates.slice(1).map((c) => getSpecies(c.id))
+          ).map((o) => (
+            <button key={o.id} className="obs-row" onClick={() => replace({ name: "sighting", speciesId: o.id, answer: "no", aiSpeciesId: s.id })}>
+              <Photo img={o.img} className="obs-row__photo" />
+              <span><strong>{o.name}</strong><em>{o.scientific}</em></span>
+              <ChevronRight size={16} className="muted" />
+            </button>
+          ))}
+        </div>
+        <button className="btn btn--ghost answer-none" onClick={() => replace({ name: "sighting", speciesId: s.id, answer: "no", aiSpeciesId: s.id, unsure: true })}>No es {s.name}, pero no sé qué es</button>
+      </Sheet>
     </div>
   );
 }
 
 const behaviors = { Fauna: ["Alimentándose", "En vuelo", "Descansando", "Desplazándose"], Flora: ["En flor", "En fruto", "Sin flor"], Fungi: ["Joven", "Maduro"] };
 
-export function Sighting({ speciesId, unsure }: { speciesId: string; unsure?: boolean }) {
+export function Sighting({ speciesId, unsure, answer = "si", aiSpeciesId }: { speciesId: string; unsure?: boolean; answer?: Answer; aiSpeciesId?: string }) {
   const { state, update, capture, setCapture, reset, push, back, notify } = useApp();
   const s = getSpecies(speciesId);
   const active = state.active;
@@ -313,14 +335,33 @@ export function Sighting({ speciesId, unsure }: { speciesId: string; unsure?: bo
   const [notes, setNotes] = useState("");
   const [approx, setApprox] = useState(!!s.sensitive);
   const [shared, setShared] = useState(true);
-  const score = capture?.candidates.find((c) => c.id === speciesId)?.score ?? 0.8;
+  const score = capture?.candidates.find((c) => c.id === (aiSpeciesId ?? speciesId))?.score ?? 0.8;
+  const status: Observation["status"] =
+    answer === "si" ? "confirmada" : answer === "nose" ? "sin-confirmar" : aiSpeciesId && aiSpeciesId !== speciesId ? "corregida" : "descartada";
+  const statusText = { confirmada: "Confirmada por ti", "sin-confirmar": "Por confirmar", corregida: "Corregida por ti", descartada: "Propuesta de la IA descartada", validada: "Validada" }[status];
+  // Punto del avistamiento: GPS del momento o, si no responde, la última posición del recorrido.
+  const [where, setWhere] = useState<{ lat: number; lon: number; accuracy?: number } | null>(
+    active?.gps?.last ? { lat: active.gps.last[0], lon: active.gps.last[1] } : null,
+  );
+  useEffect(() => {
+    if (!navigator.geolocation) return;
+    navigator.geolocation.getCurrentPosition(
+      (pos) => setWhere({ lat: pos.coords.latitude, lon: pos.coords.longitude, accuracy: pos.coords.accuracy }),
+      () => undefined,
+      { enableHighAccuracy: true, timeout: 8000, maximumAge: 60_000 },
+    );
+  }, []);
   const km = active ? routeProgress(active).km : null;
 
   const save = () => {
     const id = uid();
     update((st) => ({
       ...st,
-      observations: [...st.observations, { id, speciesId, trailId, date: Date.now(), photo: capture?.photo, confidence: score, count, behavior, notes, approx: approx || !!s.sensitive, shared, status: unsure ? "sin-confirmar" : "confirmada" }],
+      observations: [...st.observations, {
+        id, speciesId, trailId, date: Date.now(), photo: capture?.photo, confidence: score, count, behavior, notes, approx: approx || !!s.sensitive, shared, status,
+        answer, aiSpeciesId: aiSpeciesId ?? speciesId, aiCandidates: capture?.candidates.slice(0, 3).map((c) => ({ id: c.id, score: Math.round(c.score * 1000) / 1000 })),
+        ...(where ? { lat: where.lat, lon: where.lon, accuracy: where.accuracy } : {}),
+      }],
       active: st.active ? { ...st.active, observationIds: [...st.active.observationIds, id] } : null,
     }));
     setCapture(null);
@@ -343,7 +384,7 @@ export function Sighting({ speciesId, unsure }: { speciesId: string; unsure?: bo
         <div className="sighting-head">
           <Photo img={s.img} src={capture?.photo} className="sighting-head__photo" />
           <div>
-            <span className={`chip ${unsure ? "status--warn" : "status--ok"}`}>{unsure ? "Por confirmar" : "Confirmada por ti"}</span>
+            <span className={`chip ${status === "confirmada" || status === "corregida" ? "status--ok" : "status--warn"}`}>{statusText}</span>
             <strong>{s.name}</strong>
             <em>{s.scientific}</em>
           </div>

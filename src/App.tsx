@@ -47,7 +47,7 @@ function CurrentScreen() {
     case "tracking": return <Tracking />;
     case "camera": return <CameraScreen />;
     case "result": return <Result />;
-    case "sighting": return <Sighting speciesId={route.speciesId} unsure={route.unsure} />;
+    case "sighting": return <Sighting speciesId={route.speciesId} unsure={route.unsure} answer={route.answer} aiSpeciesId={route.aiSpeciesId} />;
     case "summary": return <Summary />;
     case "journal": return <Journal />;
     case "observation": return <ObservationScreen key={route.id} id={route.id} />;

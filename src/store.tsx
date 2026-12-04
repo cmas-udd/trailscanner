@@ -7,7 +7,7 @@ export type Route =
   | { name: "home" } | { name: "explore"; view?: "Lista" | "Mapa" } | { name: "park"; id: string } | { name: "downloads" }
   | { name: "trail"; id: string } | { name: "guide"; trailId?: string; group?: "Fauna" | "Flora" | "Fungi" }
   | { name: "species"; id: string; trailId?: string }
-  | { name: "tracking" } | { name: "camera" } | { name: "result" } | { name: "sighting"; speciesId: string; unsure?: boolean } | { name: "summary" }
+  | { name: "tracking" } | { name: "camera" } | { name: "result" } | { name: "sighting"; speciesId: string; unsure?: boolean; answer?: Answer; aiSpeciesId?: string } | { name: "summary" }
   | { name: "journal" } | { name: "observation"; id: string } | { name: "profile" } | { name: "saved" }
   | { name: "publish"; id: string } | { name: "ranking" } | { name: "highlights" } | { name: "collaborators" } | { name: "settings" };
 
@@ -23,8 +23,20 @@ export type Observation = {
   notes: string;
   approx: boolean;
   shared?: boolean;
-  status: "validada" | "confirmada" | "sin-confirmar";
+  /** confirmada: dijo que sí; sin-confirmar: "no sé"; corregida: dijo que no e indicó otra especie;
+   *  descartada: dijo que no sin indicar cuál; validada: revisada por el equipo. */
+  status: "validada" | "confirmada" | "sin-confirmar" | "corregida" | "descartada";
+  /** Respuesta de la persona a la propuesta de la IA. */
+  answer?: Answer;
+  /** Especie que propuso la IA y sus tres mejores candidatas, para el mapa y para mejorar el modelo. */
+  aiSpeciesId?: string;
+  aiCandidates?: { id: string; score: number }[];
+  lat?: number;
+  lon?: number;
+  accuracy?: number;
 };
+
+export type Answer = "si" | "no" | "nose";
 
 export type SavedRoute = {
   id: string;
