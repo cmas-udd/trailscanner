@@ -70,6 +70,9 @@ function elunPwaPrecache(): Plugin {
           // Developer downloads (source ZIP) are not part of the offline app.
           if (!prefix && entry.name === 'downloads') continue
           const rel = prefix + entry.name
+          // Park trail files are cached one park at a time when the user downloads that guide;
+          // only their index ships with the app.
+          if (prefix === 'data/parques/' && rel !== 'data/parques/index.json') continue
           if (entry.isDirectory()) walk(path.join(dir, entry.name), rel + '/')
           else if (rel !== 'sw.js') files.add(rel)
         }
