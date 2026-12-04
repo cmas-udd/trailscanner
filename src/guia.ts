@@ -157,3 +157,41 @@ export async function cargarGuias() {
     }),
   );
 }
+
+export type Fuentes = {
+  especies: number;
+  conLibro: number;
+  fotosEquipo: number;
+  fotosInat: { licencia: string; cantidad: number }[];
+  senderos: number;
+  creditos: { especie: string; cientifico: string; credito: string }[];
+};
+
+/** Resumen de fuentes y créditos de las guías cargadas, para la pantalla de bibliografía. */
+export function fuentesGuias(): Fuentes {
+  const todas = Object.values(guias).flatMap((g) => g.especies);
+  const licencias = new Map<string, number>();
+  const creditos: Fuentes["creditos"] = [];
+  let fotosEquipo = 0;
+  for (const e of todas) {
+    const c = e.foto?.credito;
+    if (!c) continue;
+    if (c === "Equipo Trail Scanner") {
+      fotosEquipo++;
+      continue;
+    }
+    const lic = /\((CC[^)]*)\)/.exec(c)?.[1] ?? (/CC BY-NC/.test(c) ? "CC BY-NC" : /CC0/.test(c) ? "CC0" : "CC BY");
+    licencias.set(lic, (licencias.get(lic) ?? 0) + 1);
+    creditos.push({ especie: e.n, cientifico: e.s, credito: c });
+  }
+  creditos.sort((a, b) => a.especie.localeCompare(b.especie, "es"));
+  return {
+    especies: todas.length,
+    conLibro: todas.filter((e) => e.lib).length,
+    fotosEquipo,
+    fotosInat: [...licencias].map(([licencia, cantidad]) => ({ licencia, cantidad })).sort((a, b) => b.cantidad - a.cantidad),
+    senderos: Object.values(guias).reduce((n, g) => n + g.senderos.length, 0),
+    creditos,
+  };
+}
+
