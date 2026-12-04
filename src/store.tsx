@@ -9,7 +9,7 @@ export type Route =
   | { name: "species"; id: string; trailId?: string }
   | { name: "tracking" } | { name: "camera" } | { name: "result" } | { name: "sighting"; speciesId: string; unsure?: boolean; answer?: Answer; aiSpeciesId?: string } | { name: "summary" }
   | { name: "journal" } | { name: "observation"; id: string } | { name: "profile" } | { name: "saved" }
-  | { name: "publish"; id: string } | { name: "ranking" } | { name: "highlights" } | { name: "collaborators" } | { name: "settings" };
+  | { name: "publish"; id: string } | { name: "ranking" } | { name: "highlights" } | { name: "collaborators" } | { name: "settings" } | { name: "sources" };
 
 export type Observation = {
   id: string;

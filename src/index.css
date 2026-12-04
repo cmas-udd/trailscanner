@@ -658,4 +658,14 @@
 .answer-search { width: 100%; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); margin-bottom: 12px; }
 .answer-list { max-height: 50vh; overflow-y: auto; }
 .answer-none { width: 100%; margin-top: 12px; }
+.sources { display: grid; gap: 12px; }
+.source-card { background: var(--surface); border-radius: 18px; padding: 16px; display: grid; gap: 6px; }
+.source-card h3 { font-family: var(--head); font-size: 17px; }
+.source-card p { font-size: 14px; line-height: 1.45; }
+.source-card small { color: var(--muted); font-size: 12.5px; line-height: 1.4; }
+.source-card .btn { justify-self: start; margin-top: 4px; }
+.credit-list { max-height: 60vh; overflow-y: auto; display: grid; gap: 10px; font-size: 13.5px; }
+.credit-list li { display: grid; gap: 2px; }
+.credit-list em { color: var(--muted); }
+.credit-list small { color: var(--muted); font-size: 12px; }
 

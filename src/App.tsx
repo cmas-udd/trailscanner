@@ -9,7 +9,7 @@ import { Language, Login, Logo, Permissions, Splash } from "./screens/Start";
 import { Downloads, Explore, Home, ParkScreen } from "./screens/Explore";
 import { Guide, SpeciesScreen, TrailScreen } from "./screens/Trail";
 import { CameraScreen, Result, Sighting, Summary, Tracking } from "./screens/Field";
-import { Collaborators, Highlights, Journal, ObservationScreen, Profile, Publish, Ranking, Saved, SettingsScreen } from "./screens/Me";
+import { Collaborators, Highlights, Journal, ObservationScreen, Profile, Publish, Ranking, Saved, SettingsScreen, Sources } from "./screens/Me";
 
 /** Jumps straight to any screen, preparing the demo state it needs (developer review). */
 function useOpenScreen() {
@@ -58,6 +58,7 @@ function CurrentScreen() {
     case "highlights": return <Highlights />;
     case "collaborators": return <Collaborators />;
     case "settings": return <SettingsScreen onOpen={open} />;
+    case "sources": return <Sources />;
   }
 }
 

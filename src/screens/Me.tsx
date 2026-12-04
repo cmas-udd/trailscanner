@@ -1,11 +1,12 @@
 import { useState } from "react";
 import {
-  BadgeCheck, BookOpen, Bug, ChevronRight, CloudUpload, Code2, Crown, Download, Globe, HandHeart, HardDrive, ImageIcon, Languages, LogOut,
+  BadgeCheck, BookMarked, BookOpen, Bug, ChevronRight, CloudUpload, Code2, Crown, Download, Globe, HandHeart, HardDrive, ImageIcon, Languages, LogOut,
   MapPin, RefreshCw, Route as RouteIcon, RotateCcw, Settings, Star, Timer, Trash2, Users, Wifi, WifiOff,
 } from "lucide-react";
 import { collaborators, getSpecies, getTrail, ranking, species as allSpecies, trails, type Group } from "../data";
 import { formatClock, formatDate, useApp, type Observation, type Route } from "../store";
 import { screenIndex } from "../screenIndex";
+import { fuentesGuias } from "../guia";
 import { Illustration, Photo, SectionHead, Segmented, Sheet, TopBar, TrailMap } from "../ui";
 
 const statusLabel: Record<Observation["status"], string> = { validada: "Validada", confirmada: "Confirmada", "sin-confirmar": "Por confirmar", corregida: "Corregida por ti", descartada: "IA descartada" };
@@ -400,6 +401,11 @@ export function SettingsScreen({ onOpen }: { onOpen: (r: Route) => void }) {
             <span className="qi qi--green"><BadgeCheck size={18} /></span>
             <span><strong>Modelo de reconocimiento</strong><small>Patagonia v0.3 · 38 MB · {trails.length} senderos</small></span>
           </div>
+          <button onClick={() => push({ name: "sources" })}>
+            <span className="qi qi--green"><BookMarked size={18} /></span>
+            <span><strong>Fuentes y créditos</strong><small>Bibliografía, datos y autores de las fotos</small></span>
+            <ChevronRight size={18} className="muted" />
+          </button>
           <button onClick={() => setDevOpen(true)}>
             <span className="qi qi--sand"><Code2 size={18} /></span>
             <span><strong>Mapa de pantallas</strong><small>Para revisión del desarrollador</small></span>
@@ -438,3 +444,48 @@ export function SettingsScreen({ onOpen }: { onOpen: (r: Route) => void }) {
     </div>
   );
 }
+
+export function Sources() {
+  const f = fuentesGuias();
+  const [open, setOpen] = useState(false);
+  const fotosLibres = f.fotosInat.reduce((n, l) => n + l.cantidad, 0);
+  return (
+    <div className="screen has-tabs">
+      <TopBar title="Fuentes y créditos" sub="Bibliografía de la guía" />
+      <main className="pad sources">
+        <section className="source-card">
+          <p className="eyebrow">Bibliografía</p>
+          <h3>Flora Nativa Torres del Paine</h3>
+          <p>Erwin Domínguez Díaz. Ocho Libros Editores, Santiago, 2012. ISBN 978-956-335-103-3.</p>
+          <small>Familia, forma de vida, meses de floración, altura y ambientes de {f.conLibro} especies de flora. Textos y fotografías del libro © Erwin Domínguez y Ocho Libros Editores.</small>
+        </section>
+        <section className="source-card">
+          <p className="eyebrow">Observaciones</p>
+          <h3>iNaturalist</h3>
+          <p>Especies de cada sendero según registros con grado de investigación, es decir, identificaciones confirmadas por la comunidad de iNaturalist.</p>
+          <small>{f.especies} especies en la guía. <a href="https://www.inaturalist.org" target="_blank" rel="noreferrer">inaturalist.org</a></small>
+        </section>
+        <section className="source-card">
+          <p className="eyebrow">Mapas</p>
+          <h3>OpenStreetMap</h3>
+          <p>Trazado de {f.senderos} senderos.</p>
+          <small>© colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a>, licencia ODbL.</small>
+        </section>
+        <section className="source-card">
+          <p className="eyebrow">Fotografías</p>
+          <h3>Equipo Trail Scanner e iNaturalist</h3>
+          <p>{f.fotosEquipo} fotos propias del equipo y {fotosLibres} fotos de personas de iNaturalist con licencia libre ({f.fotosInat.map((l) => `${l.cantidad} ${l.licencia}`).join(", ")}). Cada ficha muestra el autor de su foto.</p>
+          <button className="btn btn--ghost btn--sm" onClick={() => setOpen(true)}>Ver todos los créditos</button>
+        </section>
+      </main>
+      <Sheet open={open} onClose={() => setOpen(false)} title="Créditos de las fotos">
+        <ul className="credit-list">
+          {f.creditos.map((c) => (
+            <li key={c.cientifico}><strong>{c.especie}</strong> <em>{c.cientifico}</em><small>{c.credito}</small></li>
+          ))}
+        </ul>
+      </Sheet>
+    </div>
+  );
+}
+
