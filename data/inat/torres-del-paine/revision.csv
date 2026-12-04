@@ -1,58 +1,58 @@
 sendero,grupo,nombre_comun,nombre_cientifico,observaciones,frecuencia,meses,sensible,foto,id_app,revision_equipo,inaturalist
-Base Torres,Flora,Notro o Ciruelillo,Embothrium coccineum,90,Frecuente,ene feb mar nov dic,sí,equipo,notro,,https://www.inaturalist.org/taxa/319327
-Base Torres,Flora,Lenga,Nothofagus pumilio,68,Frecuente,ene feb mar abr nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/465366
-Base Torres,Fauna,Gorrión Chingolo,Zonotrichia capensis,58,Frecuente,ene feb mar abr oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/9183
-Base Torres,Fauna,Avefría Tero,Vanellus chilensis,56,Frecuente,ene feb oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4867
+Base Torres,Flora,Notro o Ciruelillo,Embothrium coccineum,90,Frecuente,ene feb mar nov dic,,equipo,notro,,https://www.inaturalist.org/taxa/319327
+Base Torres,Flora,Lenga,Nothofagus pumilio,68,Frecuente,ene feb mar abr nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/465366
+Base Torres,Fauna,Gorrión Chingolo,Zonotrichia capensis,58,Frecuente,ene feb mar abr oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/9183
+Base Torres,Fauna,Avefría Tero,Vanellus chilensis,56,Frecuente,ene feb oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/4867
 Base Torres,Flora,Gota de sangre,Ourisia ruellioides,42,Frecuente,ene oct nov dic,,equipo,,,https://www.inaturalist.org/taxa/570945
-Base Torres,Flora,Orquidea Porcelana,Chloraea magellanica,42,Frecuente,ene dic,sí,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
-Base Torres,Fauna,Zorzal patagónico,Turdus falcklandii,39,Frecuente,ene feb mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/12751
+Base Torres,Flora,Orquidea Porcelana,Chloraea magellanica,42,Frecuente,ene dic,,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
+Base Torres,Fauna,Zorzal patagónico,Turdus falcklandii,39,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/12751
 Base Torres,Flora,Palomita,Codonorchis lessonii,36,Frecuente,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/346959
-Base Torres,Flora,Calafate,Berberis microphylla,34,Frecuente,ene feb mar abr oct nov dic,sí,equipo,calafate,,https://www.inaturalist.org/taxa/84707
+Base Torres,Flora,Calafate,Berberis microphylla,34,Frecuente,ene feb mar abr oct nov dic,,equipo,calafate,,https://www.inaturalist.org/taxa/84707
 Base Torres,Flora,,Escallonia alpina,30,Frecuente,ene mar abr nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/571201
-Base Torres,Fauna,Liebre europea,Lepus europaeus,29,Frecuente,ene feb mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/43128
+Base Torres,Fauna,Liebre europea,Lepus europaeus,29,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/43128
 Base Torres,Flora,Chaura,Gaultheria mucronata,28,Frecuente,ene mar oct nov dic,,equipo,chaura,,https://www.inaturalist.org/taxa/366916
-Base Torres,Flora,Capachito,Calceolaria biflora,27,Frecuente,ene dic,sí,equipo,capachito,,https://www.inaturalist.org/taxa/806631
+Base Torres,Flora,Capachito,Calceolaria biflora,27,Frecuente,ene dic,,equipo,capachito,,https://www.inaturalist.org/taxa/806631
 Base Torres,Fauna,Dormilona cara negra,Muscisaxicola maclovianus,26,Frecuente,ene feb mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/16156
-Base Torres,Fauna,Pato de torrente,Merganetta armata,24,Frecuente,ene feb mar sep oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/7168
-Base Torres,Fauna,Diucón,Pyrope pyrope,23,Frecuente,ene feb mar abr nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
-Base Torres,Fauna,Comesebo patagónico,Phrygilus patagonicus,21,Frecuente,ene feb nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/10089
+Base Torres,Fauna,Pato de torrente,Merganetta armata,24,Frecuente,ene feb mar sep oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/7168
+Base Torres,Fauna,Diucón,Pyrope pyrope,23,Frecuente,ene feb mar abr nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
+Base Torres,Fauna,Comesebo patagónico,Phrygilus patagonicus,21,Frecuente,ene feb nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/10089
 Base Torres,Flora,Mata negra,Chiliotrichum diffusum,21,Frecuente,ene nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465345
-Base Torres,Flora,Farolito Chino,Misodendrum punctulatum,20,Frecuente,ene feb mar jun ago oct dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
-Base Torres,Fauna,Carpintero pitío,Colaptes pitius,19,Frecuente,ene feb mar abr nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/18261
+Base Torres,Flora,Farolito Chino,Misodendrum punctulatum,20,Frecuente,ene feb mar jun ago oct dic,,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Base Torres,Fauna,Carpintero pitío,Colaptes pitius,19,Frecuente,ene feb mar abr nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/18261
 Base Torres,Flora,Zapatito de la virgen,Calceolaria uniflora,19,Frecuente,ene dic,,equipo,zapatito,,https://www.inaturalist.org/taxa/489666
-Base Torres,Fauna,Rayadito,Aphrastura spinicauda,17,Frecuente,feb mar abr jul nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
-Base Torres,Fauna,Zorro culpeo,Lycalopex culpaeus,16,Frecuente,ene feb mar abr nov dic,sí,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
-Base Torres,Fauna,Carancho,Caracara plancus,16,Frecuente,ene feb mar abr sep nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4715
-Base Torres,Fauna,Cóndor andino,Vultur gryphus,15,Frecuente,ene feb mar abr oct nov dic,sí,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
+Base Torres,Fauna,Rayadito,Aphrastura spinicauda,17,Frecuente,feb mar abr jul nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
+Base Torres,Fauna,Zorro culpeo,Lycalopex culpaeus,16,Frecuente,ene feb mar abr nov dic,,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
+Base Torres,Fauna,Carancho,Caracara plancus,16,Frecuente,ene feb mar abr sep nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/4715
+Base Torres,Fauna,Cóndor andino,Vultur gryphus,15,Frecuente,ene feb mar abr oct nov dic,,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
 Base Torres,Flora,Hierba negra,Azorella prolifera,15,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/797147
-Base Torres,Fauna,Loica,Leistes loyca,15,Frecuente,ene feb mar abr oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/793313
+Base Torres,Fauna,Loica,Leistes loyca,15,Frecuente,ene feb mar abr oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/793313
 Base Torres,Flora,Frutilla del diablo,Gunnera magellanica,14,Frecuente,ene feb mar abr nov,,inaturalist,,,https://www.inaturalist.org/taxa/465228
 Base Torres,Fauna,Gaucho serrano,Agriornis montanus,14,Frecuente,ene feb mar abr may jun jul nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/16644
-Base Torres,Fauna,Fiofío silbón,Elaenia albiceps,13,Frecuente,ene feb mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/16686
+Base Torres,Fauna,Fiofío silbón,Elaenia albiceps,13,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/16686
 Base Torres,Fauna,Cachaña,Enicognathus ferrugineus,13,Frecuente,ene feb mar abr nov,,inaturalist,cachana,,https://www.inaturalist.org/taxa/19262
 Base Torres,Fauna,Sobrepuesto austral,Lessonia rufa,12,Frecuente,ene oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/17310
 Base Torres,Flora,Flor del viento,Anemone multifida,12,Frecuente,ene nov dic,,equipo,flor-viento,,https://www.inaturalist.org/taxa/75442
 Base Torres,Fauna,Remolinera araucana,Cinclodes patagonicus,11,Frecuente,feb mar sep nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11379
-Base Torres,Flora,Oreja de ratón,Cerastium arvense,11,Frecuente,ene feb nov,sí,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
+Base Torres,Flora,Oreja de ratón,Cerastium arvense,11,Frecuente,ene feb nov,,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
 Base Torres,Flora,Orquídea amarilla,Gavilea lutea,11,Frecuente,ene feb mar dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/712404
 Base Torres,Flora,Haya antártica,Nothofagus antarctica,10,Frecuente,ene feb mar abr oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/407502
 Base Torres,Flora,Calafate enano,Berberis empetrifolia,10,Frecuente,ene feb mar nov dic,,equipo,calafate-enano,,https://www.inaturalist.org/taxa/461583
 Base Torres,Flora,Trébol blanco,Trifolium repens,10,Frecuente,feb mar abr nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/55745
 Base Torres,Fungi,Dihueñe mohoso del ñirre,Cyttaria hookeri,9,Posible,feb mar abr jun ago,,inaturalist-nc,,,https://www.inaturalist.org/taxa/515920
-Base Torres,Flora,Chilco de Magallanes,Baccharis magellanica,9,Estacional,ene feb mar dic,sí,falta,,,https://www.inaturalist.org/taxa/965470
+Base Torres,Flora,Chilco de Magallanes,Baccharis magellanica,9,Estacional,ene feb mar dic,,falta,,,https://www.inaturalist.org/taxa/965470
 Base Torres,Flora,,Lathyrus magellanicus,9,Estacional,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/823367
 Base Torres,Flora,helecho pluma de mar,Blechnum penna-marina,9,Posible,ene feb mar abr jun dic,,inaturalist,,,https://www.inaturalist.org/taxa/218501
-Base Torres,Fauna,Bandurria austral,Theristicus melanopis,8,Posible,ene feb mar sep nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/980018
-Base Torres,Fauna,tordo patagón,Curaeus curaeus,8,Posible,feb mar abr sep nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/10307
-Base Torres,Fauna,Cabecitanegra austral,Spinus barbatus,8,Posible,ene feb nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
-Base Torres,Fauna,Mariposita pintada común,Yramea cytheris,8,Posible,feb mar dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/469884
+Base Torres,Fauna,Bandurria austral,Theristicus melanopis,8,Posible,ene feb mar sep nov,,inaturalist,,,https://www.inaturalist.org/taxa/980018
+Base Torres,Fauna,tordo patagón,Curaeus curaeus,8,Posible,feb mar abr sep nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/10307
+Base Torres,Fauna,Cabecitanegra austral,Spinus barbatus,8,Posible,ene feb nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
+Base Torres,Fauna,Mariposita pintada común,Yramea cytheris,8,Posible,feb mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/469884
 Base Torres,Flora,Cadillo,Acaena magellanica,8,Posible,ene feb nov dic,,equipo,cadillo,,https://www.inaturalist.org/taxa/83487
 Base Torres,Flora,Panceta de vaca,Azorella trifurcata,8,Estacional,ene feb mar nov,,inaturalist,,,https://www.inaturalist.org/taxa/473032
 Base Torres,Flora,,Valeriana lapathifolia,7,Estacional,ene feb mar nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/777986
-Base Torres,Flora,Murtilla de Magallanes,Empetrum rubrum,7,Posible,ene feb mar abr jun,sí,falta,,,https://www.inaturalist.org/taxa/465349
+Base Torres,Flora,Murtilla de Magallanes,Empetrum rubrum,7,Posible,ene feb mar abr jun,,falta,,,https://www.inaturalist.org/taxa/465349
 Base Torres,Flora,,Gavilea chica,6,Estacional,ene dic,,inaturalist,,,https://www.inaturalist.org/taxa/829617
 Base Torres,Fauna,Rara,Phytotoma rara,6,Posible,feb oct nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/8901
-Base Torres,Flora,,Misodendrum quadriflorum,6,Estacional,mar abr,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/804880
+Base Torres,Flora,,Misodendrum quadriflorum,6,Estacional,mar abr,,inaturalist-nc,,,https://www.inaturalist.org/taxa/804880
 Base Torres,Flora,Frutilla de magallanes,Rubus geoides,6,Estacional,mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/465433
 Base Torres,Fauna,Abejorro europeo,Bombus terrestris,5,Posible,feb mar dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/57516
 Base Torres,Flora,,Carex banksii,5,Estacional,ene nov,,inaturalist,,,https://www.inaturalist.org/taxa/143534
@@ -64,14 +64,14 @@ Base Torres,Fauna,,Rhyephenes maillei,5,Posible,ene feb dic,,inaturalist-nc,,,ht
 Base Torres,Flora,,Perezia linearis,5,Estacional,ene feb,,inaturalist,,,https://www.inaturalist.org/taxa/801717
 Base Torres,Fauna,Águila mora,Geranoaetus melanoleucus,5,Posible,ene mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/5422
 Base Torres,Fauna,Isoca Patagónica,Colias vauthierii,4,Posible,ene feb nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/429536
-Base Torres,Fauna,Guanaco,Lama guanicoe,4,Posible,ene mar nov,sí,app,guanaco,,https://www.inaturalist.org/taxa/42240
+Base Torres,Fauna,Guanaco,Lama guanicoe,4,Posible,ene mar nov,,app,guanaco,,https://www.inaturalist.org/taxa/42240
 Base Torres,Fauna,Dormilona ceja blanca,Muscisaxicola albilora,4,Posible,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/16159
 Base Torres,Fauna,Lechera Patagónica,Phulia theodice,4,Posible,oct nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1552116
-Base Torres,Fauna,Caburé grande,Glaucidium nana,4,Posible,ene oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/144595
+Base Torres,Fauna,Caburé grande,Glaucidium nana,4,Posible,ene oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/144595
 Base Torres,Flora,,Adesmia corymbosa,4,Posible,dic,,inaturalist,,,https://www.inaturalist.org/taxa/791357
 Base Torres,Flora,Injerto,Misodendrum linearifolium,4,Posible,ene feb dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/527649
 Base Torres,Flora,,Baccharis nivalis,4,Posible,ene feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/980919
-Base Torres,Flora,Coigüe blanco,Nothofagus betuloides,4,Posible,ene feb sep,sí,inaturalist,,,https://www.inaturalist.org/taxa/447545
+Base Torres,Flora,Coigüe blanco,Nothofagus betuloides,4,Posible,ene feb sep,,inaturalist,,,https://www.inaturalist.org/taxa/447545
 Base Torres,Flora,Flor de chocolate,Nassauvia magellanica,4,Posible,ene nov,,inaturalist,,,https://www.inaturalist.org/taxa/704947
 Base Torres,Fauna,,Chauliognathus magellanicus,4,Posible,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/959853
 Base Torres,Flora,,Petrorhagia dubia,4,Posible,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/60602
@@ -81,16 +81,16 @@ Base Torres,Fauna,lagartija de sarmiento,Liolaemus sarmientoi,4,Posible,ene feb,
 Base Torres,Fauna,Ratón oliváceo,Abrothrix olivacea,4,Posible,ene feb mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/882920
 Base Torres,Flora,Orocoipo,Myoschilos oblongus,3,Posible,mar abr dic,,inaturalist,,,https://www.inaturalist.org/taxa/741593
 Base Torres,Fauna,,Trichophthalma jaffueli,3,Posible,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/490645
-Base Torres,Fauna,Pato Overo,Mareca sibilatrix,3,Posible,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/558442
+Base Torres,Fauna,Pato Overo,Mareca sibilatrix,3,Posible,nov,,inaturalist,,,https://www.inaturalist.org/taxa/558442
 Base Torres,Flora,Estrellita,Perezia recurvata,3,Posible,ene,,equipo,estrellita,,https://www.inaturalist.org/taxa/490592
 Base Torres,Flora,,Marsippospermum grandiflorum,3,Posible,ene feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/545792
-Base Torres,Fauna,Golondrina patagónica,Tachycineta leucopyga,3,Posible,ene nov,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/558526
+Base Torres,Fauna,Golondrina patagónica,Tachycineta leucopyga,3,Posible,ene nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/558526
 Base Torres,Fauna,Comesebo andino,Phrygilus gayi,3,Posible,nov,,inaturalist,,,https://www.inaturalist.org/taxa/10087
 Base Torres,Fauna,,Homoeonympha boisduvalii,3,Posible,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/867946
 Base Torres,Fauna,Saltapared Común Sureño,Troglodytes musculus,3,Posible,mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1578442
-Base Torres,Fauna,Sátiro del Coirón,Cosmosatyrus leptoneuroides,3,Posible,feb,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/423997
+Base Torres,Fauna,Sátiro del Coirón,Cosmosatyrus leptoneuroides,3,Posible,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/423997
 Base Torres,Flora,,Geum magellanicum,3,Posible,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/732719
-Base Torres,Flora,Leña de piedra,Azorella monantha,3,Posible,jun nov dic,sí,app,azorella,,https://www.inaturalist.org/taxa/569081
+Base Torres,Flora,Leña de piedra,Azorella monantha,3,Posible,jun nov dic,,app,azorella,,https://www.inaturalist.org/taxa/569081
 Base Torres,Flora,Garbancillo,Lupinus polyphyllus,3,Posible,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/59549
 Base Torres,Flora,Siempre viva,Armeria curvifolia,3,Posible,ene nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1138435
 Base Torres,Flora,Saxifraga,Saxifraga magellanica,3,Posible,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/624845
@@ -107,8 +107,8 @@ Base Torres,Flora,,Nassauvia dentata,2,Rara,mar dic,,inaturalist-nc,,,https://ww
 Base Torres,Fauna,Remolinera chica,Cinclodes oustaleti,2,Rara,mar abr,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11392
 Base Torres,Flora,gallo,Dactylis glomerata,2,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/52720
 Base Torres,Flora,Lengua de pájaro,Rumex acetosella,2,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/53195
-Base Torres,Flora,,Gaultheria pumila,2,Rara,ene dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/465356
-Base Torres,Fauna,Chimango,Daptrius chimango,2,Rara,feb dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/1432781
+Base Torres,Flora,,Gaultheria pumila,2,Rara,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465356
+Base Torres,Fauna,Chimango,Daptrius chimango,2,Rara,feb dic,,inaturalist,,,https://www.inaturalist.org/taxa/1432781
 Base Torres,Fungi,Dihueñe,Cyttaria darwinii,2,Rara,mar jun,,inaturalist,dihuene,,https://www.inaturalist.org/taxa/64583
 Base Torres,Flora,Maytén enano,Maytenus disticha,2,Rara,ene jun,,inaturalist,,,https://www.inaturalist.org/taxa/490879
 Base Torres,Fungi,Roya,Puccinia magellanica,2,Rara,ene nov,,inaturalist,,,https://www.inaturalist.org/taxa/1096606
@@ -122,7 +122,7 @@ Base Torres,Fauna,,Gomphomacromia paradoxa,2,Rara,nov dic,,inaturalist,,,https:/
 Base Torres,Fauna,Esparvero Araucano,Astur chilensis,2,Rara,feb mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1579013
 Base Torres,Fungi,Cáscara de naranja,Aleuria aurantia,2,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/48716
 Base Torres,Flora,Pegajosa,Adenocaulon chilense,2,Rara,feb mar,,inaturalist,,,https://www.inaturalist.org/taxa/735369
-Base Torres,Fauna,Becasina Patagónica,Gallinago magellanica,2,Rara,sep oct,sí,inaturalist,,,https://www.inaturalist.org/taxa/1286949
+Base Torres,Fauna,Becasina Patagónica,Gallinago magellanica,2,Rara,sep oct,,inaturalist,,,https://www.inaturalist.org/taxa/1286949
 Base Torres,Fauna,,Calydon submetallicum,2,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/569339
 Base Torres,Fauna,Carpinterito bataráz austral,Veniliornis lignarius,2,Rara,ene mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/73551
 Base Torres,Flora,,Carex caduca,2,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/633239
@@ -134,7 +134,7 @@ Base Torres,Flora,Parrillita,Ribes cucullatum,1,Rara,mar,,inaturalist,,,https://
 Base Torres,Flora,Cardo común,Cirsium vulgare,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/52989
 Base Torres,Flora,"Siete males, Nancú-Lahuen o Llanca-Lahue",Valeriana carnosa,1,Rara,oct,,equipo,siete-males,,https://www.inaturalist.org/taxa/742012
 Base Torres,Flora,,Senecio argyreus,1,Rara,ene,,falta,,,https://www.inaturalist.org/taxa/861645
-Base Torres,Fungi,Lengua de vaca,Fistulina antarctica,1,Rara,mar,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/1074029
+Base Torres,Fungi,Lengua de vaca,Fistulina antarctica,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1074029
 Base Torres,Fauna,Flamenco chileno,Phoenicopterus chilensis,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/4258
 Base Torres,Flora,Alhelí,Erysimum × cheiri,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/55892
 Base Torres,Fauna,Mariposita pintada de altura,Yramea lathonioides,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/1030706
@@ -160,11 +160,11 @@ Base Torres,Flora,Canelo,Drimys winteri,1,Rara,ene,,inaturalist-nc,,,https://www
 Base Torres,Flora,,Azorella lycopodioides,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465342
 Base Torres,Fauna,Lechuza bataraz,Strix rufipes,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/19948
 Base Torres,Fauna,Ratón colorado,Abrothrix lanosa,1,Rara,nov,,falta,,,https://www.inaturalist.org/taxa/882921
-Base Torres,Flora,Mogote,Bolax gummifera,1,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/636174
+Base Torres,Flora,Mogote,Bolax gummifera,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/636174
 Base Torres,Fauna,,Conognatha germaini,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/932464
 Base Torres,Flora,Trebillo,Trifolium dubium,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/53313
 Base Torres,Flora,margarita,Leucanthemum vulgare,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/56057
-Base Torres,Fauna,Caracara araucano,Daptrius albogularis,1,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/1432784
+Base Torres,Fauna,Caracara araucano,Daptrius albogularis,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/1432784
 Base Torres,Flora,Verónica,Veronica serpyllifolia,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/55749
 Base Torres,Fauna,,Chrysis subfoveolata,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1099097
 Base Torres,Flora,Milenrama eurasiática,Achillea millefolium,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/52821
@@ -182,8 +182,8 @@ Base Torres,Fungi,Matacandil,Coprinus comatus,1,Rara,mar,,inaturalist,,,https://
 Base Torres,Flora,hierba gallinera,Stellaria media,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/53298
 Base Torres,Flora,,Gamochaeta nivalis,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465355
 Base Torres,Flora,,Austrolycopodium alboffii,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1023178
-Base Torres,Flora,,Calceolaria tenella,1,Rara,mar,sí,inaturalist,,,https://www.inaturalist.org/taxa/712411
-Base Torres,Fauna,Macá grande,Podiceps major,1,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4229
+Base Torres,Flora,,Calceolaria tenella,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/712411
+Base Torres,Fauna,Macá grande,Podiceps major,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/4229
 Base Torres,Flora,,Gavilea gladysiae,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/791001
 Base Torres,Flora,hierba del cuchillo,Sanguisorba minor,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/55736
 Base Torres,Flora,,Cystopteris apiiformis,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1579430
@@ -192,52 +192,52 @@ Base Torres,Fungi,,Geomorium fuegianum,1,Rara,feb,,inaturalist-nc,,,https://www.
 Base Torres,Fauna,,Phanacis hypochoeridis,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/129082
 Base Torres,Flora,,Primula magellanica,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/635475
 Base Torres,Fauna,Hormigón Negro,Camponotus morosus,1,Rara,nov,,falta,,,https://www.inaturalist.org/taxa/780149
-Mirador Cuernos y Salto Grande,Flora,Orquidea Porcelana,Chloraea magellanica,80,Frecuente,ene nov dic,sí,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
+Mirador Cuernos y Salto Grande,Flora,Orquidea Porcelana,Chloraea magellanica,80,Frecuente,ene nov dic,,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
 Mirador Cuernos y Salto Grande,Flora,Zapatito de la virgen,Calceolaria uniflora,55,Frecuente,ene nov dic,,equipo,zapatito,,https://www.inaturalist.org/taxa/489666
-Mirador Cuernos y Salto Grande,Flora,Notro o Ciruelillo,Embothrium coccineum,50,Frecuente,ene feb mar oct nov dic,sí,equipo,notro,,https://www.inaturalist.org/taxa/319327
-Mirador Cuernos y Salto Grande,Fauna,Guanaco,Lama guanicoe,33,Frecuente,ene feb mar abr oct nov dic,sí,app,guanaco,,https://www.inaturalist.org/taxa/42240
+Mirador Cuernos y Salto Grande,Flora,Notro o Ciruelillo,Embothrium coccineum,50,Frecuente,ene feb mar oct nov dic,,equipo,notro,,https://www.inaturalist.org/taxa/319327
+Mirador Cuernos y Salto Grande,Fauna,Guanaco,Lama guanicoe,33,Frecuente,ene feb mar abr oct nov dic,,app,guanaco,,https://www.inaturalist.org/taxa/42240
 Mirador Cuernos y Salto Grande,Flora,Hierba negra,Azorella prolifera,32,Frecuente,ene feb mar abr dic,,inaturalist,,,https://www.inaturalist.org/taxa/797147
-Mirador Cuernos y Salto Grande,Flora,Calafate,Berberis microphylla,31,Frecuente,ene mar oct nov dic,sí,equipo,calafate,,https://www.inaturalist.org/taxa/84707
+Mirador Cuernos y Salto Grande,Flora,Calafate,Berberis microphylla,31,Frecuente,ene mar oct nov dic,,equipo,calafate,,https://www.inaturalist.org/taxa/84707
 Mirador Cuernos y Salto Grande,Flora,Paramela,Adesmia boronioides,30,Frecuente,ene mar nov dic,,equipo,paramela,,https://www.inaturalist.org/taxa/823355
-Mirador Cuernos y Salto Grande,Fauna,Loica,Leistes loyca,24,Frecuente,ene feb mar oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/793313
+Mirador Cuernos y Salto Grande,Fauna,Loica,Leistes loyca,24,Frecuente,ene feb mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/793313
 Mirador Cuernos y Salto Grande,Flora,Campanilla,Olsynium biflorum,22,Frecuente,nov dic,,equipo,campanilla,,https://www.inaturalist.org/taxa/346964
 Mirador Cuernos y Salto Grande,Flora,Chaura,Gaultheria mucronata,19,Frecuente,ene mar abr may ago sep nov dic,,equipo,chaura,,https://www.inaturalist.org/taxa/366916
-Mirador Cuernos y Salto Grande,Flora,Chilco de Magallanes,Baccharis magellanica,19,Frecuente,ene mar abr ago dic,sí,falta,,,https://www.inaturalist.org/taxa/965470
-Mirador Cuernos y Salto Grande,Fauna,Gorrión Chingolo,Zonotrichia capensis,16,Frecuente,ene feb mar sep oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/9183
+Mirador Cuernos y Salto Grande,Flora,Chilco de Magallanes,Baccharis magellanica,19,Frecuente,ene mar abr ago dic,,falta,,,https://www.inaturalist.org/taxa/965470
+Mirador Cuernos y Salto Grande,Fauna,Gorrión Chingolo,Zonotrichia capensis,16,Frecuente,ene feb mar sep oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/9183
 Mirador Cuernos y Salto Grande,Flora,Haya antártica,Nothofagus antarctica,15,Frecuente,ene feb mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/407502
-Mirador Cuernos y Salto Grande,Fauna,Mariposita pintada común,Yramea cytheris,13,Frecuente,ene feb mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/469884
+Mirador Cuernos y Salto Grande,Fauna,Mariposita pintada común,Yramea cytheris,13,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/469884
 Mirador Cuernos y Salto Grande,Flora,Flor del viento,Anemone multifida,10,Frecuente,ene oct nov dic,,equipo,flor-viento,,https://www.inaturalist.org/taxa/75442
-Mirador Cuernos y Salto Grande,Flora,Leña de piedra,Azorella monantha,10,Frecuente,ene feb abr jul ago dic,sí,app,azorella,,https://www.inaturalist.org/taxa/569081
+Mirador Cuernos y Salto Grande,Flora,Leña de piedra,Azorella monantha,10,Frecuente,ene feb abr jul ago dic,,app,azorella,,https://www.inaturalist.org/taxa/569081
 Mirador Cuernos y Salto Grande,Flora,Parrilla,Ribes magellanicum,9,Frecuente,mar abr sep nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465229
 Mirador Cuernos y Salto Grande,Fauna,,Chauliognathus magellanicus,9,Frecuente,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/959853
-Mirador Cuernos y Salto Grande,Flora,Capachito,Calceolaria biflora,7,Frecuente,feb nov dic,sí,equipo,capachito,,https://www.inaturalist.org/taxa/806631
+Mirador Cuernos y Salto Grande,Flora,Capachito,Calceolaria biflora,7,Frecuente,feb nov dic,,equipo,capachito,,https://www.inaturalist.org/taxa/806631
 Mirador Cuernos y Salto Grande,Flora,,Discaria chacaye,7,Frecuente,ene abr oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/790234
-Mirador Cuernos y Salto Grande,Flora,Oreja de ratón,Cerastium arvense,7,Frecuente,ene feb nov dic,sí,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
+Mirador Cuernos y Salto Grande,Flora,Oreja de ratón,Cerastium arvense,7,Frecuente,ene feb nov dic,,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
 Mirador Cuernos y Salto Grande,Flora,Orquídea amarilla,Gavilea lutea,7,Frecuente,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/712404
 Mirador Cuernos y Salto Grande,Flora,Orquidea verde limón,Gavilea supralabellata,7,Frecuente,ene nov dic,,equipo,orq-verde-limon,,https://www.inaturalist.org/taxa/829621
 Mirador Cuernos y Salto Grande,Flora,,Escallonia alpina,7,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/571201
 Mirador Cuernos y Salto Grande,Fauna,Sobrepuesto austral,Lessonia rufa,7,Frecuente,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/17310
 Mirador Cuernos y Salto Grande,Fauna,Espartillero austral,Asthenes anthoides,6,Posible,ene feb nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11310
 Mirador Cuernos y Salto Grande,Flora,Siete camisas,Escallonia rubra,6,Estacional,ene mar nov dic,,equipo,siete-camisas,,https://www.inaturalist.org/taxa/162726
-Mirador Cuernos y Salto Grande,Fauna,Cóndor andino,Vultur gryphus,6,Posible,ene mar oct dic,sí,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
+Mirador Cuernos y Salto Grande,Fauna,Cóndor andino,Vultur gryphus,6,Posible,ene mar oct dic,,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
 Mirador Cuernos y Salto Grande,Flora,Hierba de la cuncuna,Phacelia secunda,6,Estacional,mar nov,,equipo,cuncuna,,https://www.inaturalist.org/taxa/715301
 Mirador Cuernos y Salto Grande,Flora,Cadillo,Acaena magellanica,6,Estacional,ene nov dic,,equipo,cadillo,,https://www.inaturalist.org/taxa/83487
-Mirador Cuernos y Salto Grande,Fauna,Chimango,Daptrius chimango,6,Posible,ene mar abr,sí,inaturalist,,,https://www.inaturalist.org/taxa/1432781
+Mirador Cuernos y Salto Grande,Fauna,Chimango,Daptrius chimango,6,Posible,ene mar abr,,inaturalist,,,https://www.inaturalist.org/taxa/1432781
 Mirador Cuernos y Salto Grande,Fauna,Saltapared Común Sureño,Troglodytes musculus,5,Posible,ene feb oct nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1578442
 Mirador Cuernos y Salto Grande,Fauna,,Phorbanta variabilis,5,Posible,ene feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/790537
 Mirador Cuernos y Salto Grande,Flora,Siempre viva,Armeria curvifolia,5,Estacional,ene nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1138435
 Mirador Cuernos y Salto Grande,Flora,"Siete males, Nancú-Lahuen o Llanca-Lahue",Valeriana carnosa,5,Estacional,mar ago oct nov,,equipo,siete-males,,https://www.inaturalist.org/taxa/742012
 Mirador Cuernos y Salto Grande,Fauna,Lechera Patagónica,Phulia theodice,5,Posible,ene nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1552116
-Mirador Cuernos y Salto Grande,Fauna,Carancho,Caracara plancus,5,Posible,ene sep nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4715
+Mirador Cuernos y Salto Grande,Fauna,Carancho,Caracara plancus,5,Posible,ene sep nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/4715
 Mirador Cuernos y Salto Grande,Flora,,Euphrasia officinalis,4,Posible,ene mar,,inaturalist,,,https://www.inaturalist.org/taxa/866675
 Mirador Cuernos y Salto Grande,Flora,Purpúrea,Leucheria purpurea,4,Posible,nov dic,,equipo,purpurea,,https://www.inaturalist.org/taxa/465362
-Mirador Cuernos y Salto Grande,Flora,Mata guanaco,Anarthrophyllum desideratum,4,Posible,oct nov,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/325607
+Mirador Cuernos y Salto Grande,Flora,Mata guanaco,Anarthrophyllum desideratum,4,Posible,oct nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/325607
 Mirador Cuernos y Salto Grande,Flora,,Perezia linearis,4,Posible,ene,,inaturalist,,,https://www.inaturalist.org/taxa/801717
 Mirador Cuernos y Salto Grande,Flora,,Lathyrus magellanicus,3,Posible,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/823367
 Mirador Cuernos y Salto Grande,Flora,,Noccaea magellanica,3,Posible,oct nov,,inaturalist,,,https://www.inaturalist.org/taxa/865009
 Mirador Cuernos y Salto Grande,Flora,Blanquita,Hypochaeris incana,3,Posible,nov dic,,equipo,blanquita,,https://www.inaturalist.org/taxa/624415
 Mirador Cuernos y Salto Grande,Flora,Calafate enano,Berberis empetrifolia,3,Posible,abr oct nov,,equipo,calafate-enano,,https://www.inaturalist.org/taxa/461583
-Mirador Cuernos y Salto Grande,Fauna,Diucón,Pyrope pyrope,3,Posible,ene oct,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
+Mirador Cuernos y Salto Grande,Fauna,Diucón,Pyrope pyrope,3,Posible,ene oct,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
 Mirador Cuernos y Salto Grande,Flora,Llantén menor,Plantago lanceolata,3,Posible,feb dic,,inaturalist,,,https://www.inaturalist.org/taxa/53178
 Mirador Cuernos y Salto Grande,Fauna,Dormilona cara negra,Muscisaxicola maclovianus,2,Rara,feb dic,,inaturalist,,,https://www.inaturalist.org/taxa/16156
 Mirador Cuernos y Salto Grande,Fauna,Remolinera araucana,Cinclodes patagonicus,2,Rara,oct dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11379
@@ -245,8 +245,8 @@ Mirador Cuernos y Salto Grande,Flora,Lengua de pájaro,Rumex acetosella,2,Rara,e
 Mirador Cuernos y Salto Grande,Fauna,Aguilucho vari,Circus cinereus,2,Rara,ene dic,,inaturalist,,,https://www.inaturalist.org/taxa/5166
 Mirador Cuernos y Salto Grande,Fauna,Pato vapor volador,Tachyeres patachonicus,2,Rara,feb nov,,inaturalist,,,https://www.inaturalist.org/taxa/7133
 Mirador Cuernos y Salto Grande,Fauna,,Hypodynerus vespiformis,2,Rara,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/886207
-Mirador Cuernos y Salto Grande,Fauna,Zorro gris,Lycalopex grisea,2,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/332338
-Mirador Cuernos y Salto Grande,Fauna,Comesebo patagónico,Phrygilus patagonicus,2,Rara,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/10089
+Mirador Cuernos y Salto Grande,Fauna,Zorro gris,Lycalopex grisea,2,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/332338
+Mirador Cuernos y Salto Grande,Fauna,Comesebo patagónico,Phrygilus patagonicus,2,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/10089
 Mirador Cuernos y Salto Grande,Fauna,Rara,Phytotoma rara,2,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/8901
 Mirador Cuernos y Salto Grande,Fauna,,Parajalla sanguineosignata,2,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/968347
 Mirador Cuernos y Salto Grande,Fauna,,Eremopachys bergii,2,Rara,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/760387
@@ -255,11 +255,11 @@ Mirador Cuernos y Salto Grande,Flora,Saxifraga,Saxifraga magellanica,2,Rara,oct 
 Mirador Cuernos y Salto Grande,Fauna,Pimpollo,Rollandia rolland,2,Rara,mar oct,,inaturalist,,,https://www.inaturalist.org/taxa/4251
 Mirador Cuernos y Salto Grande,Fauna,Mariposita pintada de altura,Yramea lathonioides,2,Rara,feb dic,,inaturalist,,,https://www.inaturalist.org/taxa/1030706
 Mirador Cuernos y Salto Grande,Flora,Teen,Arjona patagonica,2,Rara,dic,,equipo,arjona,,https://www.inaturalist.org/taxa/777159
-Mirador Cuernos y Salto Grande,Fauna,Sátiro del Coirón,Cosmosatyrus leptoneuroides,2,Rara,ene,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/423997
+Mirador Cuernos y Salto Grande,Fauna,Sátiro del Coirón,Cosmosatyrus leptoneuroides,2,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/423997
 Mirador Cuernos y Salto Grande,Flora,Trébol blanco,Trifolium repens,2,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/55745
 Mirador Cuernos y Salto Grande,Flora,,Solenomelus segethi,2,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/622773
-Mirador Cuernos y Salto Grande,Fauna,Caburé grande,Glaucidium nana,2,Rara,feb mar,sí,inaturalist,,,https://www.inaturalist.org/taxa/144595
-Mirador Cuernos y Salto Grande,Fauna,Peludo,Chaetophractus villosus,2,Rara,ene feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/47088
+Mirador Cuernos y Salto Grande,Fauna,Caburé grande,Glaucidium nana,2,Rara,feb mar,,inaturalist,,,https://www.inaturalist.org/taxa/144595
+Mirador Cuernos y Salto Grande,Fauna,Peludo,Chaetophractus villosus,2,Rara,ene feb,,inaturalist,,,https://www.inaturalist.org/taxa/47088
 Mirador Cuernos y Salto Grande,Fauna,,Macromphalia ancilla,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/1096650
 Mirador Cuernos y Salto Grande,Fauna,Golondrina Albiazul,Pygochelidon cyanoleuca,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/68826
 Mirador Cuernos y Salto Grande,Fungi,,Exobasidium gomezii,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1446993
@@ -276,7 +276,7 @@ Mirador Cuernos y Salto Grande,Fauna,,Tristira magellanica,1,Rara,feb,,falta,,,h
 Mirador Cuernos y Salto Grande,Fauna,,Caenurgia runica,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/942532
 Mirador Cuernos y Salto Grande,Flora,Capachito,Calceolaria corymbosa,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/780848
 Mirador Cuernos y Salto Grande,Fauna,Pato Crestón,Lophonetta specularioides,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/72994
-Mirador Cuernos y Salto Grande,Fauna,tordo patagón,Curaeus curaeus,1,Rara,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/10307
+Mirador Cuernos y Salto Grande,Fauna,tordo patagón,Curaeus curaeus,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/10307
 Mirador Cuernos y Salto Grande,Flora,Dedalera,Digitalis purpurea,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/53983
 Mirador Cuernos y Salto Grande,Flora,,Senecio smithii,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/336376
 Mirador Cuernos y Salto Grande,Flora,,Escallonia rosea,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1352713
@@ -294,71 +294,71 @@ Mirador Cuernos y Salto Grande,Fauna,Pato zambullidor chico,Oxyura vittata,1,Rar
 Mirador Cuernos y Salto Grande,Fauna,,Rhionaeschna variegata,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/562413
 Mirador Cuernos y Salto Grande,Fauna,,Trichophthalma jaffueli,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/490645
 Mirador Cuernos y Salto Grande,Flora,,Polystichum plicatum,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/855685
-Mirador Cuernos y Salto Grande,Fauna,Cisne de cuello negro,Cygnus melancoryphus,1,Rara,mar,sí,inaturalist,,,https://www.inaturalist.org/taxa/72789
-Mirador Cuernos y Salto Grande,Fauna,Avefría Tero,Vanellus chilensis,1,Rara,mar,sí,inaturalist,,,https://www.inaturalist.org/taxa/4867
+Mirador Cuernos y Salto Grande,Fauna,Cisne de cuello negro,Cygnus melancoryphus,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/72789
+Mirador Cuernos y Salto Grande,Fauna,Avefría Tero,Vanellus chilensis,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/4867
 Mirador Cuernos y Salto Grande,Flora,,Gavilea gladysiae,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/791001
 Mirador Cuernos y Salto Grande,Fauna,Hurón menor,Galictis cuja,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/41824
 Mirador Cuernos y Salto Grande,Fauna,,Gomphomacromia paradoxa,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/508293
-Mirador Cuernos y Salto Grande,Fauna,Zorro culpeo,Lycalopex culpaeus,1,Rara,oct,sí,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
+Mirador Cuernos y Salto Grande,Fauna,Zorro culpeo,Lycalopex culpaeus,1,Rara,oct,,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
 Mirador Cuernos y Salto Grande,Fauna,Vaquita de Magallanes,Eriopis magellanica,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/490743
 Mirador Cuernos y Salto Grande,Flora,,Gavilea chica,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/829617
-Mirador Cuernos y Salto Grande,Flora,,Gavilea litoralis,1,Rara,dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
+Mirador Cuernos y Salto Grande,Flora,,Gavilea litoralis,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
 Mirador Cuernos y Salto Grande,Flora,,Gavilea araucana,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/623234
 Mirador Cuernos y Salto Grande,Flora,Flor de chocolate,Nassauvia magellanica,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/704947
 Mirador Cuernos y Salto Grande,Fauna,,Hypodynerus labiatus,1,Rara,ene,,falta,,,https://www.inaturalist.org/taxa/1071873
 Mirador Cuernos y Salto Grande,Fauna,Mariquita de dos puntos,Adalia bipunctata,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/52506
 Mirador Cuernos y Salto Grande,Flora,,Valeriana lapathifolia,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/777986
-Mirador Cuernos y Salto Grande,Flora,Farolito Chino,Misodendrum punctulatum,1,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Mirador Cuernos y Salto Grande,Flora,Farolito Chino,Misodendrum punctulatum,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/403954
 Mirador Cuernos y Salto Grande,Fauna,Abejorro chileno,Bombus dahlbomii,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/497142
-Mirador Cuernos y Salto Grande,Flora,Pimpinela,Lysimachia amoena,1,Rara,dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/1526366
+Mirador Cuernos y Salto Grande,Flora,Pimpinela,Lysimachia amoena,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1526366
 Mirador Cuernos y Salto Grande,Flora,Vellosilla,Pilosella officinarum,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/402509
 Mirador Cuernos y Salto Grande,Flora,Cardo común,Cirsium vulgare,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/52989
-Mirador Cuernos y Salto Grande,Fauna,Zorzal patagónico,Turdus falcklandii,1,Rara,sep,sí,inaturalist,,,https://www.inaturalist.org/taxa/12751
-Mirador Cuernos y Salto Grande,Fauna,Cernícalo americano,Falco sparverius,1,Rara,abr,sí,inaturalist,,,https://www.inaturalist.org/taxa/4665
+Mirador Cuernos y Salto Grande,Fauna,Zorzal patagónico,Turdus falcklandii,1,Rara,sep,,inaturalist,,,https://www.inaturalist.org/taxa/12751
+Mirador Cuernos y Salto Grande,Fauna,Cernícalo americano,Falco sparverius,1,Rara,abr,,inaturalist,,,https://www.inaturalist.org/taxa/4665
 Mirador Cuernos y Salto Grande,Flora,Siempre viva,Armeria maritima,1,Rara,nov,,equipo,siempreviva,,https://www.inaturalist.org/taxa/60476
-Mirador Cóndor,Flora,Notro o Ciruelillo,Embothrium coccineum,26,Frecuente,ene feb abr nov dic,sí,equipo,notro,,https://www.inaturalist.org/taxa/319327
+Mirador Cóndor,Flora,Notro o Ciruelillo,Embothrium coccineum,26,Frecuente,ene feb abr nov dic,,equipo,notro,,https://www.inaturalist.org/taxa/319327
 Mirador Cóndor,Flora,Zapatito de la virgen,Calceolaria uniflora,20,Frecuente,ene nov dic,,equipo,zapatito,,https://www.inaturalist.org/taxa/489666
 Mirador Cóndor,Flora,Milenrama eurasiática,Achillea millefolium,19,Frecuente,ene feb mar abr may nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/52821
 Mirador Cóndor,Flora,Hierba negra,Azorella prolifera,18,Frecuente,ene feb mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/797147
 Mirador Cóndor,Flora,Chaura,Gaultheria mucronata,15,Frecuente,feb may ago nov dic,,equipo,chaura,,https://www.inaturalist.org/taxa/366916
-Mirador Cóndor,Fauna,Gorrión Chingolo,Zonotrichia capensis,10,Frecuente,ene feb mar oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/9183
-Mirador Cóndor,Fauna,Carancho,Caracara plancus,10,Frecuente,ene feb mar abr may jul dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4715
-Mirador Cóndor,Fauna,Zorzal patagónico,Turdus falcklandii,8,Frecuente,ene mar dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/12751
-Mirador Cóndor,Flora,Calafate,Berberis microphylla,8,Frecuente,mar ago oct dic,sí,equipo,calafate,,https://www.inaturalist.org/taxa/84707
+Mirador Cóndor,Fauna,Gorrión Chingolo,Zonotrichia capensis,10,Frecuente,ene feb mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/9183
+Mirador Cóndor,Fauna,Carancho,Caracara plancus,10,Frecuente,ene feb mar abr may jul dic,,inaturalist,,,https://www.inaturalist.org/taxa/4715
+Mirador Cóndor,Fauna,Zorzal patagónico,Turdus falcklandii,8,Frecuente,ene mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/12751
+Mirador Cóndor,Flora,Calafate,Berberis microphylla,8,Frecuente,mar ago oct dic,,equipo,calafate,,https://www.inaturalist.org/taxa/84707
 Mirador Cóndor,Flora,Blanquita,Hypochaeris incana,8,Frecuente,nov dic,,equipo,blanquita,,https://www.inaturalist.org/taxa/624415
-Mirador Cóndor,Fauna,Comesebo patagónico,Phrygilus patagonicus,7,Frecuente,ene mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/10089
+Mirador Cóndor,Fauna,Comesebo patagónico,Phrygilus patagonicus,7,Frecuente,ene mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/10089
 Mirador Cóndor,Flora,Orquidea verde limón,Gavilea supralabellata,7,Frecuente,dic,,equipo,orq-verde-limon,,https://www.inaturalist.org/taxa/829621
 Mirador Cóndor,Flora,Parrilla,Ribes magellanicum,6,Frecuente,ene feb oct nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465229
 Mirador Cóndor,Flora,Flor del viento,Anemone multifida,6,Frecuente,nov dic,,equipo,flor-viento,,https://www.inaturalist.org/taxa/75442
 Mirador Cóndor,Flora,,Lathyrus magellanicus,5,Frecuente,oct nov,,inaturalist,,,https://www.inaturalist.org/taxa/823367
 Mirador Cóndor,Flora,escoba rubia,Cytisus scoparius,5,Frecuente,oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/48538
-Mirador Cóndor,Fauna,Cóndor andino,Vultur gryphus,5,Frecuente,feb sep nov dic,sí,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
+Mirador Cóndor,Fauna,Cóndor andino,Vultur gryphus,5,Frecuente,feb sep nov dic,,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
 Mirador Cóndor,Flora,Saxifraga,Saxifraga magellanica,5,Frecuente,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/624845
 Mirador Cóndor,Flora,Siete camisas,Escallonia rubra,4,Posible,feb nov dic,,equipo,siete-camisas,,https://www.inaturalist.org/taxa/162726
 Mirador Cóndor,Flora,Estrellita,Perezia recurvata,4,Posible,dic,,equipo,estrellita,,https://www.inaturalist.org/taxa/490592
-Mirador Cóndor,Flora,Murtilla de Magallanes,Empetrum rubrum,4,Posible,mar nov dic,sí,falta,,,https://www.inaturalist.org/taxa/465349
-Mirador Cóndor,Flora,Leña de piedra,Azorella monantha,4,Posible,ene mar dic,sí,app,azorella,,https://www.inaturalist.org/taxa/569081
+Mirador Cóndor,Flora,Murtilla de Magallanes,Empetrum rubrum,4,Posible,mar nov dic,,falta,,,https://www.inaturalist.org/taxa/465349
+Mirador Cóndor,Flora,Leña de piedra,Azorella monantha,4,Posible,ene mar dic,,app,azorella,,https://www.inaturalist.org/taxa/569081
 Mirador Cóndor,Fauna,,Eremopachys bergii,4,Posible,feb dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/760387
-Mirador Cóndor,Fauna,Macá grande,Podiceps major,3,Posible,ene mar dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4229
+Mirador Cóndor,Fauna,Macá grande,Podiceps major,3,Posible,ene mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/4229
 Mirador Cóndor,Flora,Campanilla,Olsynium biflorum,3,Posible,oct nov,,equipo,campanilla,,https://www.inaturalist.org/taxa/346964
 Mirador Cóndor,Flora,Trébol blanco,Trifolium repens,3,Posible,feb nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/55745
 Mirador Cóndor,Flora,Trebillo,Trifolium dubium,3,Posible,feb nov,,inaturalist,,,https://www.inaturalist.org/taxa/53313
 Mirador Cóndor,Fauna,Pato vapor volador,Tachyeres patachonicus,3,Posible,ene mar sep,,inaturalist,,,https://www.inaturalist.org/taxa/7133
 Mirador Cóndor,Flora,"Siete males, Nancú-Lahuen o Llanca-Lahue",Valeriana carnosa,3,Posible,ene nov dic,,equipo,siete-males,,https://www.inaturalist.org/taxa/742012
-Mirador Cóndor,Flora,Chilco de Magallanes,Baccharis magellanica,3,Posible,feb nov dic,sí,falta,,,https://www.inaturalist.org/taxa/965470
+Mirador Cóndor,Flora,Chilco de Magallanes,Baccharis magellanica,3,Posible,feb nov dic,,falta,,,https://www.inaturalist.org/taxa/965470
 Mirador Cóndor,Fauna,,Hypodynerus vespiformis,3,Posible,feb nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/886207
-Mirador Cóndor,Flora,Orquidea Porcelana,Chloraea magellanica,3,Posible,dic,sí,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
+Mirador Cóndor,Flora,Orquidea Porcelana,Chloraea magellanica,3,Posible,dic,,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
 Mirador Cóndor,Fauna,Saltapared Común Sureño,Troglodytes musculus,2,Rara,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1578442
 Mirador Cóndor,Flora,Garbancillo,Lupinus polyphyllus,2,Rara,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/59549
 Mirador Cóndor,Flora,gallo,Dactylis glomerata,2,Rara,feb nov,,inaturalist,,,https://www.inaturalist.org/taxa/52720
 Mirador Cóndor,Flora,Teen,Arjona patagonica,2,Rara,nov,,equipo,arjona,,https://www.inaturalist.org/taxa/777159
 Mirador Cóndor,Flora,Hierba del chancho,Hypochaeris radicata,2,Rara,feb nov,,inaturalist,,,https://www.inaturalist.org/taxa/53104
 Mirador Cóndor,Flora,Mata negra,Chiliotrichum diffusum,2,Rara,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465345
-Mirador Cóndor,Fauna,Zorro culpeo,Lycalopex culpaeus,2,Rara,ene abr,sí,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
+Mirador Cóndor,Fauna,Zorro culpeo,Lycalopex culpaeus,2,Rara,ene abr,,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
 Mirador Cóndor,Flora,Gota de sangre,Ourisia ruellioides,2,Rara,oct nov,,equipo,,,https://www.inaturalist.org/taxa/570945
-Mirador Cóndor,Flora,Mata guanaco,Anarthrophyllum desideratum,2,Rara,nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/325607
-Mirador Cóndor,Flora,Oreja de ratón,Cerastium arvense,2,Rara,feb dic,sí,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
-Mirador Cóndor,Fauna,Mariposita pintada común,Yramea cytheris,2,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/469884
+Mirador Cóndor,Flora,Mata guanaco,Anarthrophyllum desideratum,2,Rara,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/325607
+Mirador Cóndor,Flora,Oreja de ratón,Cerastium arvense,2,Rara,feb dic,,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
+Mirador Cóndor,Fauna,Mariposita pintada común,Yramea cytheris,2,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/469884
 Mirador Cóndor,Flora,,Acaena splendens,2,Rara,feb abr,,inaturalist,,,https://www.inaturalist.org/taxa/805192
 Mirador Cóndor,Flora,,Escallonia alpina,2,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/571201
 Mirador Cóndor,Fauna,,Calydon submetallicum,2,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/569339
@@ -367,12 +367,12 @@ Mirador Cóndor,Flora,,Gavilea araucana,2,Rara,dic,,inaturalist-nc,,,https://www
 Mirador Cóndor,Flora,,Geum magellanicum,2,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/732719
 Mirador Cóndor,Flora,,Adesmia lotoides,2,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/858754
 Mirador Cóndor,Flora,,Solenomelus segethi,2,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/622773
-Mirador Cóndor,Fauna,tordo patagón,Curaeus curaeus,2,Rara,may dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/10307
+Mirador Cóndor,Fauna,tordo patagón,Curaeus curaeus,2,Rara,may dic,,inaturalist,,,https://www.inaturalist.org/taxa/10307
 Mirador Cóndor,Fauna,Rara,Phytotoma rara,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/8901
-Mirador Cóndor,Fauna,Fiofío silbón,Elaenia albiceps,1,Rara,ene,sí,inaturalist,,,https://www.inaturalist.org/taxa/16686
-Mirador Cóndor,Fauna,Chimango,Daptrius chimango,1,Rara,ene,sí,inaturalist,,,https://www.inaturalist.org/taxa/1432781
+Mirador Cóndor,Fauna,Fiofío silbón,Elaenia albiceps,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/16686
+Mirador Cóndor,Fauna,Chimango,Daptrius chimango,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/1432781
 Mirador Cóndor,Flora,,Hesperis matronalis,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/47697
-Mirador Cóndor,Flora,Capachito,Calceolaria biflora,1,Rara,dic,sí,equipo,capachito,,https://www.inaturalist.org/taxa/806631
+Mirador Cóndor,Flora,Capachito,Calceolaria biflora,1,Rara,dic,,equipo,capachito,,https://www.inaturalist.org/taxa/806631
 Mirador Cóndor,Flora,bolsa de pastor,Capsella bursa-pastoris,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/56121
 Mirador Cóndor,Fauna,,Butleriana oculata,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1273246
 Mirador Cóndor,Fauna,Gallareta ligas rojas,Fulica armillata,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/488
@@ -382,102 +382,102 @@ Mirador Cóndor,Fauna,Mosca florícola jardinera,Allograpta hortensis,1,Rara,ene
 Mirador Cóndor,Fauna,,Colletes cyanescens,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/851049
 Mirador Cóndor,Flora,,Myosotis stricta,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/127196
 Mirador Cóndor,Flora,Pan y quesillo,Draba verna,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/55823
-Mirador Cóndor,Flora,Farolito Chino,Misodendrum punctulatum,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Mirador Cóndor,Flora,Farolito Chino,Misodendrum punctulatum,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/403954
 Mirador Cóndor,Fauna,Abejorro europeo,Bombus terrestris,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/57516
-Mirador Cóndor,Fauna,Loica,Leistes loyca,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/793313
+Mirador Cóndor,Fauna,Loica,Leistes loyca,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/793313
 Mirador Cóndor,Fauna,Águila mora,Geranoaetus melanoleucus,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/5422
-Mirador Cóndor,Fauna,Peludo,Chaetophractus villosus,1,Rara,may,sí,inaturalist,,,https://www.inaturalist.org/taxa/47088
+Mirador Cóndor,Fauna,Peludo,Chaetophractus villosus,1,Rara,may,,inaturalist,,,https://www.inaturalist.org/taxa/47088
 Mirador Cóndor,Fauna,Remolinera araucana,Cinclodes patagonicus,1,Rara,oct,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11379
 Mirador Cóndor,Fauna,Cachaña,Enicognathus ferrugineus,1,Rara,nov,,inaturalist,cachana,,https://www.inaturalist.org/taxa/19262
-Mirador Cóndor,Fauna,Guanaco,Lama guanicoe,1,Rara,ene,sí,app,guanaco,,https://www.inaturalist.org/taxa/42240
-Mirador Cóndor,Fauna,Golondrina patagónica,Tachycineta leucopyga,1,Rara,ene,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/558526
+Mirador Cóndor,Fauna,Guanaco,Lama guanicoe,1,Rara,ene,,app,guanaco,,https://www.inaturalist.org/taxa/42240
+Mirador Cóndor,Fauna,Golondrina patagónica,Tachycineta leucopyga,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/558526
 Mirador Cóndor,Flora,Orquídea amarilla,Gavilea lutea,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/712404
-Mirador Cóndor,Fauna,Caburé grande,Glaucidium nana,1,Rara,mar,sí,inaturalist,,,https://www.inaturalist.org/taxa/144595
+Mirador Cóndor,Fauna,Caburé grande,Glaucidium nana,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/144595
 Mirador Cóndor,Flora,Rosa mosqueta,Rosa rubiginosa,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/78886
-Mirador Cóndor,Flora,Lenga,Nothofagus pumilio,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/465366
+Mirador Cóndor,Flora,Lenga,Nothofagus pumilio,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/465366
 Mirador Cóndor,Flora,Calafate enano,Berberis empetrifolia,1,Rara,feb,,equipo,calafate-enano,,https://www.inaturalist.org/taxa/461583
 Mirador Cóndor,Flora,,Nardophyllum bryoides,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/797048
 Mirador Cóndor,Fauna,,Rhionaeschna variegata,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/562413
 Mirador Cóndor,Flora,Maytén o leñadura,Maytenus magellanica,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/181910
-Mirador Cóndor,Flora,,Gavilea litoralis,1,Rara,dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
+Mirador Cóndor,Flora,,Gavilea litoralis,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
 Mirador Cóndor,Flora,Haya antártica,Nothofagus antarctica,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/407502
 Mirador Cóndor,Fauna,Lechera Patagónica,Phulia theodice,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1552116
 Mirador Cóndor,Flora,,Agoseris coronopifolia,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/1023182
 Mirador Cóndor,Flora,,Acaena integerrima,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/805194
 Paine Grande - Lago Grey,Flora,Dedalera,Digitalis purpurea,54,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/53983
-Paine Grande - Lago Grey,Fauna,Carancho,Caracara plancus,40,Frecuente,ene feb mar abr nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4715
-Paine Grande - Lago Grey,Fauna,Chimango,Daptrius chimango,33,Frecuente,ene feb mar oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/1432781
-Paine Grande - Lago Grey,Flora,Notro o Ciruelillo,Embothrium coccineum,23,Frecuente,ene feb mar nov dic,sí,equipo,notro,,https://www.inaturalist.org/taxa/319327
+Paine Grande - Lago Grey,Fauna,Carancho,Caracara plancus,40,Frecuente,ene feb mar abr nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/4715
+Paine Grande - Lago Grey,Fauna,Chimango,Daptrius chimango,33,Frecuente,ene feb mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/1432781
+Paine Grande - Lago Grey,Flora,Notro o Ciruelillo,Embothrium coccineum,23,Frecuente,ene feb mar nov dic,,equipo,notro,,https://www.inaturalist.org/taxa/319327
 Paine Grande - Lago Grey,Flora,"Siete males, Nancú-Lahuen o Llanca-Lahue",Valeriana carnosa,22,Frecuente,ene feb mar nov,,equipo,siete-males,,https://www.inaturalist.org/taxa/742012
-Paine Grande - Lago Grey,Fauna,Gorrión Chingolo,Zonotrichia capensis,22,Frecuente,ene mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/9183
+Paine Grande - Lago Grey,Fauna,Gorrión Chingolo,Zonotrichia capensis,22,Frecuente,ene mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/9183
 Paine Grande - Lago Grey,Flora,Chaura,Gaultheria mucronata,19,Frecuente,ene feb mar abr jul nov dic,,equipo,chaura,,https://www.inaturalist.org/taxa/366916
 Paine Grande - Lago Grey,Flora,Mata negra,Chiliotrichum diffusum,15,Frecuente,feb mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465345
 Paine Grande - Lago Grey,Flora,Gota de sangre,Ourisia ruellioides,14,Frecuente,mar oct nov dic,,equipo,,,https://www.inaturalist.org/taxa/570945
-Paine Grande - Lago Grey,Fauna,Zorro culpeo,Lycalopex culpaeus,14,Frecuente,ene feb mar oct nov,sí,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
+Paine Grande - Lago Grey,Fauna,Zorro culpeo,Lycalopex culpaeus,14,Frecuente,ene feb mar oct nov,,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
 Paine Grande - Lago Grey,Flora,Palomita,Codonorchis lessonii,13,Frecuente,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/346959
 Paine Grande - Lago Grey,Flora,Campanilla,Olsynium biflorum,11,Frecuente,ene nov dic,,equipo,campanilla,,https://www.inaturalist.org/taxa/346964
 Paine Grande - Lago Grey,Flora,Zapatito de la virgen,Calceolaria uniflora,11,Frecuente,ene nov dic,,equipo,zapatito,,https://www.inaturalist.org/taxa/489666
-Paine Grande - Lago Grey,Flora,Orquidea Porcelana,Chloraea magellanica,11,Frecuente,ene dic,sí,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
+Paine Grande - Lago Grey,Flora,Orquidea Porcelana,Chloraea magellanica,11,Frecuente,ene dic,,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
 Paine Grande - Lago Grey,Flora,Flor del viento,Anemone multifida,11,Frecuente,ene feb mar nov,,equipo,flor-viento,,https://www.inaturalist.org/taxa/75442
-Paine Grande - Lago Grey,Fauna,Zorzal patagónico,Turdus falcklandii,10,Frecuente,ene feb mar abr nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/12751
+Paine Grande - Lago Grey,Fauna,Zorzal patagónico,Turdus falcklandii,10,Frecuente,ene feb mar abr nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/12751
 Paine Grande - Lago Grey,Fauna,Caballito,Aegorhinus vitulus,10,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/346792
-Paine Grande - Lago Grey,Flora,,Calceolaria tenella,9,Frecuente,ene feb dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/712411
+Paine Grande - Lago Grey,Flora,,Calceolaria tenella,9,Frecuente,ene feb dic,,inaturalist,,,https://www.inaturalist.org/taxa/712411
 Paine Grande - Lago Grey,Flora,Estrellita,Perezia recurvata,8,Frecuente,ene dic,,equipo,estrellita,,https://www.inaturalist.org/taxa/490592
 Paine Grande - Lago Grey,Flora,Maytén o leñadura,Maytenus magellanica,8,Frecuente,ene feb mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/181910
-Paine Grande - Lago Grey,Flora,Leña de piedra,Azorella monantha,8,Frecuente,ene mar oct nov,sí,app,azorella,,https://www.inaturalist.org/taxa/569081
-Paine Grande - Lago Grey,Fauna,Cóndor andino,Vultur gryphus,7,Frecuente,feb mar oct nov,sí,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
+Paine Grande - Lago Grey,Flora,Leña de piedra,Azorella monantha,8,Frecuente,ene mar oct nov,,app,azorella,,https://www.inaturalist.org/taxa/569081
+Paine Grande - Lago Grey,Fauna,Cóndor andino,Vultur gryphus,7,Frecuente,feb mar oct nov,,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
 Paine Grande - Lago Grey,Flora,Cadillo,Acaena ovalifolia,7,Frecuente,feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/83488
-Paine Grande - Lago Grey,Fauna,Macá grande,Podiceps major,7,Frecuente,ene feb mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4229
+Paine Grande - Lago Grey,Fauna,Macá grande,Podiceps major,7,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/4229
 Paine Grande - Lago Grey,Flora,Parrilla,Ribes magellanicum,6,Frecuente,mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465229
 Paine Grande - Lago Grey,Fauna,Abejorro europeo,Bombus terrestris,6,Posible,feb mar oct nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/57516
 Paine Grande - Lago Grey,Flora,Canchalagua,Gentianella magellanica,6,Estacional,ene feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/859862
 Paine Grande - Lago Grey,Fauna,,Rhyephenes maillei,6,Posible,feb mar dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/469512
-Paine Grande - Lago Grey,Fauna,Fiofío silbón,Elaenia albiceps,6,Posible,ene feb mar dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/16686
-Paine Grande - Lago Grey,Fauna,Diucón,Pyrope pyrope,6,Posible,ene feb sep oct,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
-Paine Grande - Lago Grey,Fauna,Liebre europea,Lepus europaeus,5,Posible,ene mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/43128
+Paine Grande - Lago Grey,Fauna,Fiofío silbón,Elaenia albiceps,6,Posible,ene feb mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/16686
+Paine Grande - Lago Grey,Fauna,Diucón,Pyrope pyrope,6,Posible,ene feb sep oct,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
+Paine Grande - Lago Grey,Fauna,Liebre europea,Lepus europaeus,5,Posible,ene mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/43128
 Paine Grande - Lago Grey,Flora,Calafate enano,Berberis empetrifolia,5,Estacional,feb nov dic,,equipo,calafate-enano,,https://www.inaturalist.org/taxa/461583
 Paine Grande - Lago Grey,Flora,Frutilla del diablo,Gunnera magellanica,5,Estacional,feb mar nov,,inaturalist,,,https://www.inaturalist.org/taxa/465228
-Paine Grande - Lago Grey,Fauna,Mariposita pintada común,Yramea cytheris,5,Posible,ene feb mar nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/469884
-Paine Grande - Lago Grey,Fauna,Rayadito,Aphrastura spinicauda,5,Posible,feb mar abr dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
-Paine Grande - Lago Grey,Flora,Lenga,Nothofagus pumilio,5,Estacional,feb oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/465366
+Paine Grande - Lago Grey,Fauna,Mariposita pintada común,Yramea cytheris,5,Posible,ene feb mar nov,,inaturalist,,,https://www.inaturalist.org/taxa/469884
+Paine Grande - Lago Grey,Fauna,Rayadito,Aphrastura spinicauda,5,Posible,feb mar abr dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
+Paine Grande - Lago Grey,Flora,Lenga,Nothofagus pumilio,5,Estacional,feb oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/465366
 Paine Grande - Lago Grey,Flora,,Arenaria serpens,5,Estacional,ene feb,,inaturalist,,,https://www.inaturalist.org/taxa/316752
 Paine Grande - Lago Grey,Flora,Saxifraga,Saxifraga magellanica,5,Estacional,oct nov,,inaturalist,,,https://www.inaturalist.org/taxa/624845
-Paine Grande - Lago Grey,Flora,Calafate,Berberis microphylla,5,Estacional,feb nov,sí,equipo,calafate,,https://www.inaturalist.org/taxa/84707
+Paine Grande - Lago Grey,Flora,Calafate,Berberis microphylla,5,Estacional,feb nov,,equipo,calafate,,https://www.inaturalist.org/taxa/84707
 Paine Grande - Lago Grey,Flora,Orquidea verde limón,Gavilea supralabellata,5,Estacional,ene nov dic,,equipo,orq-verde-limon,,https://www.inaturalist.org/taxa/829621
 Paine Grande - Lago Grey,Fauna,Lechera Patagónica,Phulia theodice,5,Posible,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1552116
 Paine Grande - Lago Grey,Fauna,,Chauliognathus magellanicus,4,Posible,ene mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/959853
-Paine Grande - Lago Grey,Flora,Oreja de ratón,Cerastium arvense,4,Posible,mar nov dic,sí,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
-Paine Grande - Lago Grey,Flora,Murtilla de Magallanes,Empetrum rubrum,4,Posible,ene feb mar dic,sí,falta,,,https://www.inaturalist.org/taxa/465349
+Paine Grande - Lago Grey,Flora,Oreja de ratón,Cerastium arvense,4,Posible,mar nov dic,,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
+Paine Grande - Lago Grey,Flora,Murtilla de Magallanes,Empetrum rubrum,4,Posible,ene feb mar dic,,falta,,,https://www.inaturalist.org/taxa/465349
 Paine Grande - Lago Grey,Flora,,Escallonia alpina,4,Posible,ene mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/571201
 Paine Grande - Lago Grey,Flora,helecho pluma de mar,Blechnum penna-marina,4,Posible,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/218501
 Paine Grande - Lago Grey,Flora,Viola del bosque,Viola reichei,4,Posible,ene nov dic,,equipo,viola-bosque,,https://www.inaturalist.org/taxa/83009
 Paine Grande - Lago Grey,Flora,Orquídea amarilla,Gavilea lutea,4,Posible,feb dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/712404
 Paine Grande - Lago Grey,Flora,Siete camisas,Escallonia rubra,3,Posible,feb dic,,equipo,siete-camisas,,https://www.inaturalist.org/taxa/162726
-Paine Grande - Lago Grey,Fauna,Cabecitanegra austral,Spinus barbatus,3,Posible,ene feb dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
+Paine Grande - Lago Grey,Fauna,Cabecitanegra austral,Spinus barbatus,3,Posible,ene feb dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
 Paine Grande - Lago Grey,Flora,Cadillo,Acaena magellanica,3,Posible,ene feb dic,,equipo,cadillo,,https://www.inaturalist.org/taxa/83487
 Paine Grande - Lago Grey,Flora,,Polystichum plicatum,3,Posible,mar dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/855685
 Paine Grande - Lago Grey,Fauna,,Pareuxoa flavicosta,3,Posible,mar,,inaturalist,,,https://www.inaturalist.org/taxa/1156518
-Paine Grande - Lago Grey,Flora,Farolito Chino,Misodendrum punctulatum,3,Posible,ene nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Paine Grande - Lago Grey,Flora,Farolito Chino,Misodendrum punctulatum,3,Posible,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/403954
 Paine Grande - Lago Grey,Fungi,Roya,Puccinia magellanica,3,Posible,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/1096606
 Paine Grande - Lago Grey,Flora,,Lathyrus magellanicus,3,Posible,dic,,inaturalist,,,https://www.inaturalist.org/taxa/823367
-Paine Grande - Lago Grey,Fauna,Caburé grande,Glaucidium nana,2,Rara,mar dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/144595
+Paine Grande - Lago Grey,Fauna,Caburé grande,Glaucidium nana,2,Rara,mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/144595
 Paine Grande - Lago Grey,Flora,Maillico,Caltha sagittata,2,Rara,ene mar,,inaturalist,,,https://www.inaturalist.org/taxa/126392
 Paine Grande - Lago Grey,Flora,Asta de cabra,Osmorhiza berteroi,2,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/53166
 Paine Grande - Lago Grey,Fauna,,Ormiscodes cognata,2,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/1159005
-Paine Grande - Lago Grey,Fauna,tordo patagón,Curaeus curaeus,2,Rara,feb nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/10307
+Paine Grande - Lago Grey,Fauna,tordo patagón,Curaeus curaeus,2,Rara,feb nov,,inaturalist,,,https://www.inaturalist.org/taxa/10307
 Paine Grande - Lago Grey,Flora,Siempre viva,Armeria curvifolia,2,Rara,oct nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1138435
 Paine Grande - Lago Grey,Flora,,Valeriana lapathifolia,2,Rara,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/777986
-Paine Grande - Lago Grey,Flora,Chilco de Magallanes,Baccharis magellanica,2,Rara,mar nov,sí,falta,,,https://www.inaturalist.org/taxa/965470
-Paine Grande - Lago Grey,Flora,Capachito,Calceolaria biflora,2,Rara,nov dic,sí,equipo,capachito,,https://www.inaturalist.org/taxa/806631
+Paine Grande - Lago Grey,Flora,Chilco de Magallanes,Baccharis magellanica,2,Rara,mar nov,,falta,,,https://www.inaturalist.org/taxa/965470
+Paine Grande - Lago Grey,Flora,Capachito,Calceolaria biflora,2,Rara,nov dic,,equipo,capachito,,https://www.inaturalist.org/taxa/806631
 Paine Grande - Lago Grey,Fauna,Comesebo andino,Phrygilus gayi,2,Rara,feb abr,,inaturalist,,,https://www.inaturalist.org/taxa/10087
-Paine Grande - Lago Grey,Fauna,Comesebo patagónico,Phrygilus patagonicus,2,Rara,ene nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/10089
+Paine Grande - Lago Grey,Fauna,Comesebo patagónico,Phrygilus patagonicus,2,Rara,ene nov,,inaturalist,,,https://www.inaturalist.org/taxa/10089
 Paine Grande - Lago Grey,Fauna,,Sinopla perpunctatus,2,Rara,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/840332
 Paine Grande - Lago Grey,Fauna,Abejorro chileno,Bombus dahlbomii,2,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/497142
 Paine Grande - Lago Grey,Fauna,,Microplophorus magellanicus,2,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/469825
 Paine Grande - Lago Grey,Flora,,Perezia linearis,2,Rara,ene feb,,inaturalist,,,https://www.inaturalist.org/taxa/801717
-Paine Grande - Lago Grey,Fauna,Guanaco,Lama guanicoe,2,Rara,feb mar,sí,app,guanaco,,https://www.inaturalist.org/taxa/42240
+Paine Grande - Lago Grey,Fauna,Guanaco,Lama guanicoe,2,Rara,feb mar,,app,guanaco,,https://www.inaturalist.org/taxa/42240
 Paine Grande - Lago Grey,Fungi,Llao Llao,Cyttaria hariotii,2,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/802830
-Paine Grande - Lago Grey,Flora,Coigüe blanco,Nothofagus betuloides,2,Rara,feb nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/447545
+Paine Grande - Lago Grey,Flora,Coigüe blanco,Nothofagus betuloides,2,Rara,feb nov,,inaturalist,,,https://www.inaturalist.org/taxa/447545
 Paine Grande - Lago Grey,Flora,Trébol blanco,Trifolium repens,2,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/55745
 Paine Grande - Lago Grey,Flora,,Baccharis nivalis,2,Rara,feb dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/980919
 Paine Grande - Lago Grey,Flora,,Carex banksii,2,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/143534
@@ -497,8 +497,8 @@ Paine Grande - Lago Grey,Fauna,Gaucho serrano,Agriornis montanus,1,Rara,nov,,ina
 Paine Grande - Lago Grey,Flora,Botón de oro,Ranunculus peduncularis,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/451790
 Paine Grande - Lago Grey,Flora,Lengua de vaca eurasiática,Rumex crispus,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/53197
 Paine Grande - Lago Grey,Flora,Core-core,Geranium core-core,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/77254
-Paine Grande - Lago Grey,Fauna,Zorro gris,Lycalopex grisea,1,Rara,ene,sí,inaturalist,,,https://www.inaturalist.org/taxa/332338
-Paine Grande - Lago Grey,Fauna,Cernícalo americano,Falco sparverius,1,Rara,ene,sí,inaturalist,,,https://www.inaturalist.org/taxa/4665
+Paine Grande - Lago Grey,Fauna,Zorro gris,Lycalopex grisea,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/332338
+Paine Grande - Lago Grey,Fauna,Cernícalo americano,Falco sparverius,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/4665
 Paine Grande - Lago Grey,Fauna,Esparvero Araucano,Astur chilensis,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1579013
 Paine Grande - Lago Grey,Fauna,Cachaña,Enicognathus ferrugineus,1,Rara,oct,,inaturalist,cachana,,https://www.inaturalist.org/taxa/19262
 Paine Grande - Lago Grey,Flora,Hepática de las fuentes,Marchantia polymorpha,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/56406
@@ -514,7 +514,7 @@ Paine Grande - Lago Grey,Fauna,Aguilucho vari,Circus cinereus,1,Rara,feb,,inatur
 Paine Grande - Lago Grey,Fauna,Taquínido de Darwin,Pelycops darwini,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/1136664
 Paine Grande - Lago Grey,Fauna,,Tomopisthes horrendus,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/816900
 Paine Grande - Lago Grey,Fauna,Sobrepuesto austral,Lessonia rufa,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/17310
-Paine Grande - Lago Grey,Fauna,Carpintero pitío,Colaptes pitius,1,Rara,nov,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/18261
+Paine Grande - Lago Grey,Fauna,Carpintero pitío,Colaptes pitius,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/18261
 Paine Grande - Lago Grey,Fauna,Saltapared Común Sureño,Troglodytes musculus,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1578442
 Paine Grande - Lago Grey,Fauna,lagartija de sarmiento,Liolaemus sarmientoi,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/39122
 Paine Grande - Lago Grey,Flora,Calaguala,Rumohra adiantiformis,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/168255
@@ -527,69 +527,69 @@ Paine Grande - Lago Grey,Fauna,Picolezna patagónico,Pygarrhichas albogularis,1,
 Paine Grande - Lago Grey,Flora,Blanquita,Hypochaeris incana,1,Rara,dic,,equipo,blanquita,,https://www.inaturalist.org/taxa/624415
 Paine Grande - Lago Grey,Flora,,Gavilea gladysiae,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/791001
 Paine Grande - Lago Grey,Fauna,,Caenurgia runica,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/942532
-Paine Grande - Mirador Francés,Flora,Notro o Ciruelillo,Embothrium coccineum,34,Frecuente,ene feb mar nov dic,sí,equipo,notro,,https://www.inaturalist.org/taxa/319327
-Paine Grande - Mirador Francés,Fauna,Carancho,Caracara plancus,33,Frecuente,ene feb mar abr nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4715
-Paine Grande - Mirador Francés,Fauna,Chimango,Daptrius chimango,28,Frecuente,ene feb abr oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/1432781
-Paine Grande - Mirador Francés,Fauna,Gorrión Chingolo,Zonotrichia capensis,22,Frecuente,ene mar oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/9183
+Paine Grande - Mirador Francés,Flora,Notro o Ciruelillo,Embothrium coccineum,34,Frecuente,ene feb mar nov dic,,equipo,notro,,https://www.inaturalist.org/taxa/319327
+Paine Grande - Mirador Francés,Fauna,Carancho,Caracara plancus,33,Frecuente,ene feb mar abr nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/4715
+Paine Grande - Mirador Francés,Fauna,Chimango,Daptrius chimango,28,Frecuente,ene feb abr oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/1432781
+Paine Grande - Mirador Francés,Fauna,Gorrión Chingolo,Zonotrichia capensis,22,Frecuente,ene mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/9183
 Paine Grande - Mirador Francés,Flora,Palomita,Codonorchis lessonii,21,Frecuente,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/346959
 Paine Grande - Mirador Francés,Flora,Chaura,Gaultheria mucronata,17,Frecuente,ene feb mar jul oct nov dic,,equipo,chaura,,https://www.inaturalist.org/taxa/366916
-Paine Grande - Mirador Francés,Fauna,Zorro culpeo,Lycalopex culpaeus,15,Frecuente,ene feb mar oct nov dic,sí,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
-Paine Grande - Mirador Francés,Fauna,Diucón,Pyrope pyrope,13,Frecuente,ene feb mar abr nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
+Paine Grande - Mirador Francés,Fauna,Zorro culpeo,Lycalopex culpaeus,15,Frecuente,ene feb mar oct nov dic,,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
+Paine Grande - Mirador Francés,Fauna,Diucón,Pyrope pyrope,13,Frecuente,ene feb mar abr nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
 Paine Grande - Mirador Francés,Flora,Dedalera,Digitalis purpurea,11,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/53983
-Paine Grande - Mirador Francés,Flora,Farolito Chino,Misodendrum punctulatum,11,Frecuente,ene mar oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
-Paine Grande - Mirador Francés,Flora,Lenga,Nothofagus pumilio,11,Frecuente,ene feb mar abr nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/465366
-Paine Grande - Mirador Francés,Flora,Orquidea Porcelana,Chloraea magellanica,10,Frecuente,ene dic,sí,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
+Paine Grande - Mirador Francés,Flora,Farolito Chino,Misodendrum punctulatum,11,Frecuente,ene mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Paine Grande - Mirador Francés,Flora,Lenga,Nothofagus pumilio,11,Frecuente,ene feb mar abr nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/465366
+Paine Grande - Mirador Francés,Flora,Orquidea Porcelana,Chloraea magellanica,10,Frecuente,ene dic,,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
 Paine Grande - Mirador Francés,Flora,,Escallonia alpina,10,Frecuente,mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/571201
 Paine Grande - Mirador Francés,Flora,,Gavilea araucana,10,Frecuente,ene nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/623234
 Paine Grande - Mirador Francés,Flora,,Valeriana lapathifolia,10,Frecuente,ene mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/777986
 Paine Grande - Mirador Francés,Flora,helecho pluma de mar,Blechnum penna-marina,9,Frecuente,ene feb mar abr dic,,inaturalist,,,https://www.inaturalist.org/taxa/218501
-Paine Grande - Mirador Francés,Flora,Murtilla de Magallanes,Empetrum rubrum,9,Frecuente,ene feb mar dic,sí,falta,,,https://www.inaturalist.org/taxa/465349
+Paine Grande - Mirador Francés,Flora,Murtilla de Magallanes,Empetrum rubrum,9,Frecuente,ene feb mar dic,,falta,,,https://www.inaturalist.org/taxa/465349
 Paine Grande - Mirador Francés,Flora,Orquidea verde limón,Gavilea supralabellata,9,Frecuente,ene nov dic,,equipo,orq-verde-limon,,https://www.inaturalist.org/taxa/829621
 Paine Grande - Mirador Francés,Flora,Chilco,Fuchsia magellanica,8,Frecuente,ene feb dic,,equipo,chilco,,https://www.inaturalist.org/taxa/163112
 Paine Grande - Mirador Francés,Flora,,Senecio smithii,8,Frecuente,ene feb mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/336376
 Paine Grande - Mirador Francés,Flora,Flor del viento,Anemone multifida,8,Frecuente,mar nov dic,,equipo,flor-viento,,https://www.inaturalist.org/taxa/75442
-Paine Grande - Mirador Francés,Flora,Calafate,Berberis microphylla,7,Frecuente,mar dic,sí,equipo,calafate,,https://www.inaturalist.org/taxa/84707
-Paine Grande - Mirador Francés,Fauna,Macá grande,Podiceps major,7,Frecuente,ene feb mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4229
+Paine Grande - Mirador Francés,Flora,Calafate,Berberis microphylla,7,Frecuente,mar dic,,equipo,calafate,,https://www.inaturalist.org/taxa/84707
+Paine Grande - Mirador Francés,Fauna,Macá grande,Podiceps major,7,Frecuente,ene feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/4229
 Paine Grande - Mirador Francés,Flora,Frutilla del diablo,Gunnera magellanica,6,Frecuente,ene feb nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/465228
 Paine Grande - Mirador Francés,Flora,Haya antártica,Nothofagus antarctica,6,Frecuente,mar abr nov,,inaturalist,,,https://www.inaturalist.org/taxa/407502
 Paine Grande - Mirador Francés,Flora,Mata negra,Chiliotrichum diffusum,6,Frecuente,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465345
 Paine Grande - Mirador Francés,Flora,Cadillo,Acaena ovalifolia,5,Frecuente,ene feb,,inaturalist,,,https://www.inaturalist.org/taxa/83488
-Paine Grande - Mirador Francés,Fauna,Comesebo patagónico,Phrygilus patagonicus,5,Posible,ene feb mar dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/10089
-Paine Grande - Mirador Francés,Flora,Capachito,Calceolaria biflora,5,Estacional,ene nov dic,sí,equipo,capachito,,https://www.inaturalist.org/taxa/806631
+Paine Grande - Mirador Francés,Fauna,Comesebo patagónico,Phrygilus patagonicus,5,Posible,ene feb mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/10089
+Paine Grande - Mirador Francés,Flora,Capachito,Calceolaria biflora,5,Estacional,ene nov dic,,equipo,capachito,,https://www.inaturalist.org/taxa/806631
 Paine Grande - Mirador Francés,Flora,,Asplenium dareoides,4,Posible,ene feb mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/742130
-Paine Grande - Mirador Francés,Fauna,Liebre europea,Lepus europaeus,4,Posible,ene mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/43128
-Paine Grande - Mirador Francés,Fauna,Pato de torrente,Merganetta armata,4,Posible,mar nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/7168
+Paine Grande - Mirador Francés,Fauna,Liebre europea,Lepus europaeus,4,Posible,ene mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/43128
+Paine Grande - Mirador Francés,Fauna,Pato de torrente,Merganetta armata,4,Posible,mar nov,,inaturalist,,,https://www.inaturalist.org/taxa/7168
 Paine Grande - Mirador Francés,Flora,,Lathyrus magellanicus,4,Posible,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/823367
 Paine Grande - Mirador Francés,Flora,Parrilla,Ribes magellanicum,4,Posible,ene nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465229
-Paine Grande - Mirador Francés,Fauna,Mariposita pintada común,Yramea cytheris,4,Posible,ene nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/469884
-Paine Grande - Mirador Francés,Flora,Coigüe blanco,Nothofagus betuloides,4,Posible,feb mar dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/447545
+Paine Grande - Mirador Francés,Fauna,Mariposita pintada común,Yramea cytheris,4,Posible,ene nov,,inaturalist,,,https://www.inaturalist.org/taxa/469884
+Paine Grande - Mirador Francés,Flora,Coigüe blanco,Nothofagus betuloides,4,Posible,feb mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/447545
 Paine Grande - Mirador Francés,Fungi,Llao Llao,Cyttaria hariotii,4,Posible,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/802830
 Paine Grande - Mirador Francés,Flora,,Chloraea leptopetala,4,Posible,ene nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1380954
 Paine Grande - Mirador Francés,Flora,,Perezia linearis,4,Posible,ene feb dic,,inaturalist,,,https://www.inaturalist.org/taxa/801717
 Paine Grande - Mirador Francés,Flora,Calafate enano,Berberis empetrifolia,4,Posible,ene nov dic,,equipo,calafate-enano,,https://www.inaturalist.org/taxa/461583
 Paine Grande - Mirador Francés,Flora,Amancay,Alstroemeria aurea,3,Posible,ene,,inaturalist,,,https://www.inaturalist.org/taxa/410471
 Paine Grande - Mirador Francés,Flora,Zapatito de la virgen,Calceolaria uniflora,3,Posible,nov dic,,equipo,zapatito,,https://www.inaturalist.org/taxa/489666
-Paine Grande - Mirador Francés,Fauna,Carpintero pitío,Colaptes pitius,3,Posible,mar nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/18261
+Paine Grande - Mirador Francés,Fauna,Carpintero pitío,Colaptes pitius,3,Posible,mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/18261
 Paine Grande - Mirador Francés,Flora,Cadillo,Acaena magellanica,3,Posible,ene nov,,equipo,cadillo,,https://www.inaturalist.org/taxa/83487
 Paine Grande - Mirador Francés,Flora,,Carex banksii,3,Posible,ene nov,,inaturalist,,,https://www.inaturalist.org/taxa/143534
-Paine Grande - Mirador Francés,Flora,Oreja de ratón,Cerastium arvense,3,Posible,nov dic,sí,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
+Paine Grande - Mirador Francés,Flora,Oreja de ratón,Cerastium arvense,3,Posible,nov dic,,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
 Paine Grande - Mirador Francés,Fauna,Lechera Patagónica,Phulia theodice,3,Posible,ene nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1552116
 Paine Grande - Mirador Francés,Flora,Saxifraga,Saxifraga magellanica,3,Posible,oct nov,,inaturalist,,,https://www.inaturalist.org/taxa/624845
 Paine Grande - Mirador Francés,Flora,Orquídea amarilla,Gavilea lutea,3,Posible,ene dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/712404
 Paine Grande - Mirador Francés,Flora,coral patagónico,Luzuriaga marginata,3,Posible,ene feb mar,,inaturalist,,,https://www.inaturalist.org/taxa/636176
-Paine Grande - Mirador Francés,Fauna,Guanaco,Lama guanicoe,3,Posible,ene feb mar,sí,app,guanaco,,https://www.inaturalist.org/taxa/42240
+Paine Grande - Mirador Francés,Fauna,Guanaco,Lama guanicoe,3,Posible,ene feb mar,,app,guanaco,,https://www.inaturalist.org/taxa/42240
 Paine Grande - Mirador Francés,Flora,,Gavilea gladysiae,2,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/791001
-Paine Grande - Mirador Francés,Fauna,Cóndor andino,Vultur gryphus,2,Rara,nov dic,sí,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
+Paine Grande - Mirador Francés,Fauna,Cóndor andino,Vultur gryphus,2,Rara,nov dic,,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
 Paine Grande - Mirador Francés,Fauna,Comesebo andino,Phrygilus gayi,2,Rara,ene nov,,inaturalist,,,https://www.inaturalist.org/taxa/10087
 Paine Grande - Mirador Francés,Fauna,Pato vapor volador,Tachyeres patachonicus,2,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/7133
 Paine Grande - Mirador Francés,Flora,"Siete males, Nancú-Lahuen o Llanca-Lahue",Valeriana carnosa,2,Rara,nov dic,,equipo,siete-males,,https://www.inaturalist.org/taxa/742012
 Paine Grande - Mirador Francés,Fauna,,Rhionaeschna variegata,2,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/562413
 Paine Grande - Mirador Francés,Flora,Maytén o leñadura,Maytenus magellanica,2,Rara,oct dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/181910
 Paine Grande - Mirador Francés,Fauna,,Lycosa australis,2,Rara,feb mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/816618
-Paine Grande - Mirador Francés,Fauna,tordo patagón,Curaeus curaeus,2,Rara,ene nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/10307
+Paine Grande - Mirador Francés,Fauna,tordo patagón,Curaeus curaeus,2,Rara,ene nov,,inaturalist,,,https://www.inaturalist.org/taxa/10307
 Paine Grande - Mirador Francés,Flora,Teen,Arjona patagonica,2,Rara,ene nov,,equipo,arjona,,https://www.inaturalist.org/taxa/777159
 Paine Grande - Mirador Francés,Flora,Siete camisas,Escallonia rubra,2,Rara,ene feb,,equipo,siete-camisas,,https://www.inaturalist.org/taxa/162726
-Paine Grande - Mirador Francés,Fauna,Zorro gris,Lycalopex grisea,2,Rara,ene feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/332338
+Paine Grande - Mirador Francés,Fauna,Zorro gris,Lycalopex grisea,2,Rara,ene feb,,inaturalist,,,https://www.inaturalist.org/taxa/332338
 Paine Grande - Mirador Francés,Flora,Viola del bosque,Viola reichei,2,Rara,mar abr,,equipo,viola-bosque,,https://www.inaturalist.org/taxa/83009
 Paine Grande - Mirador Francés,Fauna,Dormilona cara negra,Muscisaxicola maclovianus,2,Rara,feb mar,,inaturalist,,,https://www.inaturalist.org/taxa/16156
 Paine Grande - Mirador Francés,Flora,,Iocenes virens,2,Rara,mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/1610436
@@ -597,14 +597,14 @@ Paine Grande - Mirador Francés,Fungi,,Exobasidium gomezii,2,Rara,feb dic,,inatu
 Paine Grande - Mirador Francés,Flora,Gota de sangre,Ourisia ruellioides,2,Rara,dic,,equipo,,,https://www.inaturalist.org/taxa/570945
 Paine Grande - Mirador Francés,Fauna,Saltapared Común Sureño,Troglodytes musculus,2,Rara,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1578442
 Paine Grande - Mirador Francés,Flora,Llantén menor,Plantago lanceolata,2,Rara,ene dic,,inaturalist,,,https://www.inaturalist.org/taxa/53178
-Paine Grande - Mirador Francés,Fauna,Rayadito,Aphrastura spinicauda,2,Rara,feb,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
+Paine Grande - Mirador Francés,Fauna,Rayadito,Aphrastura spinicauda,2,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
 Paine Grande - Mirador Francés,Fauna,Yal plomizo,Geospizopsis unicolor,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/558575
 Paine Grande - Mirador Francés,Fauna,,Eremopachys bergii,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/760387
 Paine Grande - Mirador Francés,Fauna,Abejorro europeo,Bombus terrestris,1,Rara,oct,,inaturalist-nc,,,https://www.inaturalist.org/taxa/57516
 Paine Grande - Mirador Francés,Flora,Frutilla de magallanes,Rubus geoides,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/465433
 Paine Grande - Mirador Francés,Flora,Asta de cabra,Osmorhiza berteroi,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/53166
 Paine Grande - Mirador Francés,Fauna,Gallareta ligas rojas,Fulica armillata,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/488
-Paine Grande - Mirador Francés,Flora,Mata guanaco,Anarthrophyllum desideratum,1,Rara,nov,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/325607
+Paine Grande - Mirador Francés,Flora,Mata guanaco,Anarthrophyllum desideratum,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/325607
 Paine Grande - Mirador Francés,Fauna,Picaflor rubí,Sephanoides sephaniodes,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/73388
 Paine Grande - Mirador Francés,Fauna,Remolinera chica,Cinclodes oustaleti,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11392
 Paine Grande - Mirador Francés,Fauna,Churrín andino,Scytalopus magellanicus,1,Rara,mar,,falta,,,https://www.inaturalist.org/taxa/14769
@@ -616,15 +616,15 @@ Paine Grande - Mirador Francés,Fauna,Rara,Phytotoma rara,1,Rara,ene,,inaturalis
 Paine Grande - Mirador Francés,Fauna,,Phorbanta variabilis,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/790537
 Paine Grande - Mirador Francés,Fauna,,Sinopla perpunctatus,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/840332
 Paine Grande - Mirador Francés,Fauna,,Coenypha ditissima,1,Rara,feb,,falta,,,https://www.inaturalist.org/taxa/1257348
-Paine Grande - Mirador Francés,Fauna,Cabecitanegra austral,Spinus barbatus,1,Rara,ene,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
-Paine Grande - Mirador Francés,Fauna,Fiofío silbón,Elaenia albiceps,1,Rara,ene,sí,inaturalist,,,https://www.inaturalist.org/taxa/16686
+Paine Grande - Mirador Francés,Fauna,Cabecitanegra austral,Spinus barbatus,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
+Paine Grande - Mirador Francés,Fauna,Fiofío silbón,Elaenia albiceps,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/16686
 Paine Grande - Mirador Francés,Flora,Estrellita,Perezia recurvata,1,Rara,ene,,equipo,estrellita,,https://www.inaturalist.org/taxa/490592
-Paine Grande - Mirador Francés,Flora,,Misodendrum quadriflorum,1,Rara,feb,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/804880
+Paine Grande - Mirador Francés,Flora,,Misodendrum quadriflorum,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/804880
 Paine Grande - Mirador Francés,Fauna,Ostrero austral,Haematopus leucopodus,1,Rara,oct,,inaturalist-nc,,,https://www.inaturalist.org/taxa/4850
 Paine Grande - Mirador Francés,Fauna,,Macromphalia ancilla,1,Rara,abr,,inaturalist,,,https://www.inaturalist.org/taxa/1096650
 Paine Grande - Mirador Francés,Flora,Siempre viva,Armeria curvifolia,1,Rara,oct,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1138435
 Paine Grande - Mirador Francés,Fauna,,Calydon submetallicum,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/569339
-Paine Grande - Mirador Francés,Fauna,Zorzal patagónico,Turdus falcklandii,1,Rara,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/12751
+Paine Grande - Mirador Francés,Fauna,Zorzal patagónico,Turdus falcklandii,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/12751
 Paine Grande - Mirador Francés,Flora,amor del hortelano,Galium aparine,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/53059
 Paine Grande - Mirador Francés,Flora,Helecho perejil,Cystopteris fragilis,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/58755
 Paine Grande - Mirador Francés,Flora,Chapel,Escallonia virgata,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/571199
@@ -636,11 +636,11 @@ Paine Grande - Mirador Francés,Fauna,Ratón oliváceo,Abrothrix olivacea,1,Rara
 Paine Grande - Mirador Francés,Fauna,Águila mora,Geranoaetus melanoleucus,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/5422
 Paine Grande - Mirador Francés,Fauna,Pato pico cuchara,Spatula platalea,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/558435
 Paine Grande - Mirador Francés,Fungi,Roya,Puccinia magellanica,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/1096606
-Paine Grande - Mirador Francés,Flora,,Gavilea litoralis,1,Rara,dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
-Paine Grande - Mirador Francés,Fauna,Golondrina patagónica,Tachycineta leucopyga,1,Rara,nov,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/558526
+Paine Grande - Mirador Francés,Flora,,Gavilea litoralis,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
+Paine Grande - Mirador Francés,Fauna,Golondrina patagónica,Tachycineta leucopyga,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/558526
 Paine Grande - Mirador Francés,Fauna,,Rhyephenes maillei,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/469512
 Paine Grande - Mirador Francés,Fauna,Cauquén real,Chloephaga poliocephala,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/7114
-Paine Grande - Mirador Francés,Flora,,Calceolaria tenella,1,Rara,ene,sí,inaturalist,,,https://www.inaturalist.org/taxa/712411
+Paine Grande - Mirador Francés,Flora,,Calceolaria tenella,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/712411
 Paine Grande - Mirador Francés,Flora,Canchalagua,Gentianella magellanica,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/859862
 Paine Grande - Mirador Francés,Flora,,Gavilea chica,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/829617
 Paine Grande - Mirador Francés,Fauna,,Ormiscodes amphimone,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/1410945
@@ -654,46 +654,46 @@ Paine Grande - Mirador Francés,Flora,Trébol blanco,Trifolium repens,1,Rara,dic
 Paine Grande - Mirador Francés,Fauna,,Chauliognathus magellanicus,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/959853
 Paine Grande - Mirador Francés,Fauna,Caballito,Aegorhinus vitulus,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/346792
 Paine Grande - Mirador Francés,Fauna,lagartija de sarmiento,Liolaemus sarmientoi,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/39122
-Paine Grande - Mirador Francés,Fauna,Caburé grande,Glaucidium nana,1,Rara,ene,sí,inaturalist,,,https://www.inaturalist.org/taxa/144595
+Paine Grande - Mirador Francés,Fauna,Caburé grande,Glaucidium nana,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/144595
 Paine Grande - Mirador Francés,Fauna,,Polydrusus nothofagi,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1164039
 Paine Grande - Mirador Francés,Flora,Cardo común,Cirsium vulgare,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/52989
-Paine Grande - Mirador Francés,Flora,,Pinguicula antarctica,1,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/816267
+Paine Grande - Mirador Francés,Flora,,Pinguicula antarctica,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/816267
 Paine Grande - Mirador Francés,Flora,,Notogrammitis crassior,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/411002
 Paine Grande - Mirador Francés,Fauna,,Caenurgia runica,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/942532
-Mirador Francés - Mirador Británico,Fauna,Gorrión Chingolo,Zonotrichia capensis,11,Frecuente,ene nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/9183
+Mirador Francés - Mirador Británico,Fauna,Gorrión Chingolo,Zonotrichia capensis,11,Frecuente,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/9183
 Mirador Francés - Mirador Británico,Flora,,Iocenes virens,11,Frecuente,feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/1610436
 Mirador Francés - Mirador Británico,Flora,Palomita,Codonorchis lessonii,11,Frecuente,ene nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/346959
-Mirador Francés - Mirador Británico,Flora,Lenga,Nothofagus pumilio,10,Frecuente,ene mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/465366
+Mirador Francés - Mirador Británico,Flora,Lenga,Nothofagus pumilio,10,Frecuente,ene mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/465366
 Mirador Francés - Mirador Británico,Fauna,Caballito,Aegorhinus vitulus,7,Frecuente,feb mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/346792
 Mirador Francés - Mirador Británico,Fungi,Dihueñe,Cyttaria darwinii,5,Frecuente,mar abr,,inaturalist,dihuene,,https://www.inaturalist.org/taxa/64583
 Mirador Francés - Mirador Británico,Flora,Frutilla del diablo,Gunnera magellanica,5,Frecuente,mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/465228
-Mirador Francés - Mirador Británico,Fauna,Pato de torrente,Merganetta armata,5,Frecuente,feb abr oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/7168
-Mirador Francés - Mirador Británico,Fauna,Rayadito,Aphrastura spinicauda,4,Posible,mar dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
+Mirador Francés - Mirador Británico,Fauna,Pato de torrente,Merganetta armata,5,Frecuente,feb abr oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/7168
+Mirador Francés - Mirador Británico,Fauna,Rayadito,Aphrastura spinicauda,4,Posible,mar dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
 Mirador Francés - Mirador Británico,Fauna,,Rhyephenes maillei,4,Posible,mar nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/469512
-Mirador Francés - Mirador Británico,Flora,Murtilla de Magallanes,Empetrum rubrum,4,Posible,feb nov,sí,falta,,,https://www.inaturalist.org/taxa/465349
-Mirador Francés - Mirador Británico,Flora,Notro o Ciruelillo,Embothrium coccineum,4,Posible,ene feb dic,sí,equipo,notro,,https://www.inaturalist.org/taxa/319327
+Mirador Francés - Mirador Británico,Flora,Murtilla de Magallanes,Empetrum rubrum,4,Posible,feb nov,,falta,,,https://www.inaturalist.org/taxa/465349
+Mirador Francés - Mirador Británico,Flora,Notro o Ciruelillo,Embothrium coccineum,4,Posible,ene feb dic,,equipo,notro,,https://www.inaturalist.org/taxa/319327
 Mirador Francés - Mirador Británico,Flora,Calafate enano,Berberis empetrifolia,4,Posible,mar dic,,equipo,calafate-enano,,https://www.inaturalist.org/taxa/461583
 Mirador Francés - Mirador Británico,Flora,Saxifraga,Saxifraga magellanica,3,Posible,mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/624845
 Mirador Francés - Mirador Británico,Fauna,Picolezna patagónico,Pygarrhichas albogularis,3,Posible,feb mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/11819
-Mirador Francés - Mirador Británico,Flora,Coigüe blanco,Nothofagus betuloides,3,Posible,feb nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/447545
-Mirador Francés - Mirador Británico,Fauna,Chimango,Daptrius chimango,3,Posible,ene mar oct,sí,inaturalist,,,https://www.inaturalist.org/taxa/1432781
-Mirador Francés - Mirador Británico,Fauna,Diucón,Pyrope pyrope,3,Posible,nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
-Mirador Francés - Mirador Británico,Flora,Mogote,Bolax gummifera,2,Rara,mar dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/636174
+Mirador Francés - Mirador Británico,Flora,Coigüe blanco,Nothofagus betuloides,3,Posible,feb nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/447545
+Mirador Francés - Mirador Británico,Fauna,Chimango,Daptrius chimango,3,Posible,ene mar oct,,inaturalist,,,https://www.inaturalist.org/taxa/1432781
+Mirador Francés - Mirador Británico,Fauna,Diucón,Pyrope pyrope,3,Posible,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
+Mirador Francés - Mirador Británico,Flora,Mogote,Bolax gummifera,2,Rara,mar dic,,inaturalist,,,https://www.inaturalist.org/taxa/636174
 Mirador Francés - Mirador Británico,Flora,Pegajosa,Adenocaulon chilense,2,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/735369
-Mirador Francés - Mirador Británico,Fauna,Cóndor andino,Vultur gryphus,2,Rara,dic,sí,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
-Mirador Francés - Mirador Británico,Fauna,Comesebo patagónico,Phrygilus patagonicus,2,Rara,ago dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/10089
-Mirador Francés - Mirador Británico,Flora,Capachito,Calceolaria biflora,2,Rara,ene,sí,equipo,capachito,,https://www.inaturalist.org/taxa/806631
+Mirador Francés - Mirador Británico,Fauna,Cóndor andino,Vultur gryphus,2,Rara,dic,,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
+Mirador Francés - Mirador Británico,Fauna,Comesebo patagónico,Phrygilus patagonicus,2,Rara,ago dic,,inaturalist,,,https://www.inaturalist.org/taxa/10089
+Mirador Francés - Mirador Británico,Flora,Capachito,Calceolaria biflora,2,Rara,ene,,equipo,capachito,,https://www.inaturalist.org/taxa/806631
 Mirador Francés - Mirador Británico,Flora,biércol,Calluna vulgaris,2,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/119450
 Mirador Francés - Mirador Británico,Fauna,Ratón oliváceo,Abrothrix olivacea,2,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/882920
 Mirador Francés - Mirador Británico,Fungi,Llao Llao,Cyttaria hariotii,2,Rara,ene dic,,inaturalist,,,https://www.inaturalist.org/taxa/802830
-Mirador Francés - Mirador Británico,Flora,Farolito Chino,Misodendrum punctulatum,2,Rara,ene mar,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Mirador Francés - Mirador Británico,Flora,Farolito Chino,Misodendrum punctulatum,2,Rara,ene mar,,inaturalist,,,https://www.inaturalist.org/taxa/403954
 Mirador Francés - Mirador Británico,Flora,Orquídea amarilla,Gavilea lutea,2,Rara,ene feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/712404
-Mirador Francés - Mirador Británico,Fauna,Zorzal patagónico,Turdus falcklandii,2,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/12751
+Mirador Francés - Mirador Británico,Fauna,Zorzal patagónico,Turdus falcklandii,2,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/12751
 Mirador Francés - Mirador Británico,Flora,Chilco,Fuchsia magellanica,1,Rara,mar,,equipo,chilco,,https://www.inaturalist.org/taxa/163112
 Mirador Francés - Mirador Británico,Flora,Frutilla de magallanes,Rubus geoides,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/465433
 Mirador Francés - Mirador Británico,Flora,Zapatito de la virgen,Calceolaria uniflora,1,Rara,ene,,equipo,zapatito,,https://www.inaturalist.org/taxa/489666
-Mirador Francés - Mirador Británico,Flora,,Misodendrum quadriflorum,1,Rara,feb,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/804880
-Mirador Francés - Mirador Británico,Fauna,Cabecitanegra austral,Spinus barbatus,1,Rara,ene,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
+Mirador Francés - Mirador Británico,Flora,,Misodendrum quadriflorum,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/804880
+Mirador Francés - Mirador Británico,Fauna,Cabecitanegra austral,Spinus barbatus,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
 Mirador Francés - Mirador Británico,Fauna,Comesebo andino,Phrygilus gayi,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/10087
 Mirador Francés - Mirador Británico,Flora,coral patagónico,Luzuriaga marginata,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/636176
 Mirador Francés - Mirador Británico,Flora,,Senecio smithii,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/336376
@@ -703,67 +703,67 @@ Mirador Francés - Mirador Británico,Flora,,Macrachaenium gracile,1,Rara,mar,,i
 Mirador Francés - Mirador Británico,Flora,Pinpinela,Austrolycopodium magellanicum,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/776842
 Mirador Francés - Mirador Británico,Fauna,Cachaña,Enicognathus ferrugineus,1,Rara,sep,,inaturalist,cachana,,https://www.inaturalist.org/taxa/19262
 Mirador Francés - Mirador Británico,Fauna,Gaucho serrano,Agriornis montanus,1,Rara,ago,,inaturalist,,,https://www.inaturalist.org/taxa/16644
-Mirador Francés - Mirador Británico,Flora,Chilco de Magallanes,Baccharis magellanica,1,Rara,mar,sí,falta,,,https://www.inaturalist.org/taxa/965470
+Mirador Francés - Mirador Británico,Flora,Chilco de Magallanes,Baccharis magellanica,1,Rara,mar,,falta,,,https://www.inaturalist.org/taxa/965470
 Mirador Francés - Mirador Británico,Flora,,Escallonia alpina,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/571201
 Mirador Francés - Mirador Británico,Flora,Dedalera,Digitalis purpurea,1,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/53983
 Mirador Francés - Mirador Británico,Flora,Botón de oro europeo,Ranunculus repens,1,Rara,mar,,inaturalist-nc,,,https://www.inaturalist.org/taxa/48229
-Mirador Francés - Mirador Británico,Fauna,Zorro culpeo,Lycalopex culpaeus,1,Rara,nov,sí,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
+Mirador Francés - Mirador Británico,Fauna,Zorro culpeo,Lycalopex culpaeus,1,Rara,nov,,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
 Mirador Francés - Mirador Británico,Fauna,Saltapared Común Sureño,Troglodytes musculus,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1578442
-Mirador Francés - Mirador Británico,Fauna,Carancho,Caracara plancus,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/4715
-Mirador Francés - Mirador Británico,Fauna,Mariposita pintada común,Yramea cytheris,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/469884
+Mirador Francés - Mirador Británico,Fauna,Carancho,Caracara plancus,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/4715
+Mirador Francés - Mirador Británico,Fauna,Mariposita pintada común,Yramea cytheris,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/469884
 Mirador Francés - Mirador Británico,Flora,Gota de sangre,Ourisia ruellioides,1,Rara,ene,,equipo,,,https://www.inaturalist.org/taxa/570945
 Mirador Francés - Mirador Británico,Flora,,Gavilea araucana,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/623234
 Mirador Ferrier,Flora,Palomita,Codonorchis lessonii,21,Frecuente,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/346959
-Mirador Ferrier,Flora,Lenga,Nothofagus pumilio,15,Frecuente,ene feb mar oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/465366
-Mirador Ferrier,Fauna,tordo patagón,Curaeus curaeus,14,Frecuente,ene feb mar jun ago sep nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/10307
-Mirador Ferrier,Flora,Notro o Ciruelillo,Embothrium coccineum,10,Frecuente,feb oct nov dic,sí,equipo,notro,,https://www.inaturalist.org/taxa/319327
+Mirador Ferrier,Flora,Lenga,Nothofagus pumilio,15,Frecuente,ene feb mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/465366
+Mirador Ferrier,Fauna,tordo patagón,Curaeus curaeus,14,Frecuente,ene feb mar jun ago sep nov,,inaturalist,,,https://www.inaturalist.org/taxa/10307
+Mirador Ferrier,Flora,Notro o Ciruelillo,Embothrium coccineum,10,Frecuente,feb oct nov dic,,equipo,notro,,https://www.inaturalist.org/taxa/319327
 Mirador Ferrier,Flora,helecho pluma de mar,Blechnum penna-marina,10,Frecuente,ene feb mar abr oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/218501
 Mirador Ferrier,Fauna,Cachaña,Enicognathus ferrugineus,9,Frecuente,feb nov dic,,inaturalist,cachana,,https://www.inaturalist.org/taxa/19262
-Mirador Ferrier,Fauna,Gorrión Chingolo,Zonotrichia capensis,7,Frecuente,ene mar nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/9183
+Mirador Ferrier,Fauna,Gorrión Chingolo,Zonotrichia capensis,7,Frecuente,ene mar nov,,inaturalist,,,https://www.inaturalist.org/taxa/9183
 Mirador Ferrier,Flora,Orquídea amarilla,Gavilea lutea,7,Frecuente,ene feb dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/712404
 Mirador Ferrier,Flora,Chaura,Gaultheria mucronata,6,Frecuente,feb mar nov dic,,equipo,chaura,,https://www.inaturalist.org/taxa/366916
 Mirador Ferrier,Flora,,Escallonia alpina,6,Frecuente,feb mar nov,,inaturalist,,,https://www.inaturalist.org/taxa/571201
 Mirador Ferrier,Fauna,Saltapared Común Sureño,Troglodytes musculus,6,Frecuente,feb oct nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1578442
 Mirador Ferrier,Fauna,Abejorro chileno,Bombus dahlbomii,6,Frecuente,ene feb mar nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/497142
-Mirador Ferrier,Flora,Calafate,Berberis microphylla,6,Frecuente,feb nov dic,sí,equipo,calafate,,https://www.inaturalist.org/taxa/84707
-Mirador Ferrier,Fauna,Rayadito,Aphrastura spinicauda,5,Frecuente,feb sep nov dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
-Mirador Ferrier,Flora,Farolito Chino,Misodendrum punctulatum,5,Frecuente,ene feb nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
-Mirador Ferrier,Fauna,Comesebo patagónico,Phrygilus patagonicus,4,Posible,feb mar,sí,inaturalist,,,https://www.inaturalist.org/taxa/10089
-Mirador Ferrier,Fauna,Cóndor andino,Vultur gryphus,4,Posible,ene feb nov dic,sí,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
+Mirador Ferrier,Flora,Calafate,Berberis microphylla,6,Frecuente,feb nov dic,,equipo,calafate,,https://www.inaturalist.org/taxa/84707
+Mirador Ferrier,Fauna,Rayadito,Aphrastura spinicauda,5,Frecuente,feb sep nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
+Mirador Ferrier,Flora,Farolito Chino,Misodendrum punctulatum,5,Frecuente,ene feb nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Mirador Ferrier,Fauna,Comesebo patagónico,Phrygilus patagonicus,4,Posible,feb mar,,inaturalist,,,https://www.inaturalist.org/taxa/10089
+Mirador Ferrier,Fauna,Cóndor andino,Vultur gryphus,4,Posible,ene feb nov dic,,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
 Mirador Ferrier,Flora,Viola del bosque,Viola reichei,4,Posible,feb nov dic,,equipo,viola-bosque,,https://www.inaturalist.org/taxa/83009
 Mirador Ferrier,Fungi,Roya,Puccinia magellanica,4,Posible,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/1096606
 Mirador Ferrier,Flora,Mata negra,Chiliotrichum diffusum,4,Posible,feb nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465345
 Mirador Ferrier,Flora,Siete camisas,Escallonia rubra,4,Posible,feb dic,,equipo,siete-camisas,,https://www.inaturalist.org/taxa/162726
-Mirador Ferrier,Flora,Oreja de ratón,Cerastium arvense,4,Posible,feb nov dic,sí,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
+Mirador Ferrier,Flora,Oreja de ratón,Cerastium arvense,4,Posible,feb nov dic,,equipo,cerastium,,https://www.inaturalist.org/taxa/50851
 Mirador Ferrier,Flora,Maytén o leñadura,Maytenus magellanica,4,Posible,feb nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/181910
-Mirador Ferrier,Fauna,Fiofío silbón,Elaenia albiceps,4,Posible,ene mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/16686
-Mirador Ferrier,Fauna,Caburé grande,Glaucidium nana,3,Posible,ene jun nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/144595
+Mirador Ferrier,Fauna,Fiofío silbón,Elaenia albiceps,4,Posible,ene mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/16686
+Mirador Ferrier,Fauna,Caburé grande,Glaucidium nana,3,Posible,ene jun nov,,inaturalist,,,https://www.inaturalist.org/taxa/144595
 Mirador Ferrier,Flora,Parrilla,Ribes magellanicum,3,Posible,feb oct nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465229
 Mirador Ferrier,Flora,Flor del viento,Anemone multifida,3,Posible,feb nov dic,,equipo,flor-viento,,https://www.inaturalist.org/taxa/75442
 Mirador Ferrier,Flora,Haya antártica,Nothofagus antarctica,3,Posible,feb nov,,inaturalist,,,https://www.inaturalist.org/taxa/407502
 Mirador Ferrier,Flora,Pegajosa,Adenocaulon chilense,3,Posible,feb dic,,inaturalist,,,https://www.inaturalist.org/taxa/735369
-Mirador Ferrier,Flora,Murtilla de Magallanes,Empetrum rubrum,3,Posible,ene feb,sí,falta,,,https://www.inaturalist.org/taxa/465349
-Mirador Ferrier,Fauna,Carancho,Caracara plancus,3,Posible,feb jul nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/4715
+Mirador Ferrier,Flora,Murtilla de Magallanes,Empetrum rubrum,3,Posible,ene feb,,falta,,,https://www.inaturalist.org/taxa/465349
+Mirador Ferrier,Fauna,Carancho,Caracara plancus,3,Posible,feb jul nov,,inaturalist,,,https://www.inaturalist.org/taxa/4715
 Mirador Ferrier,Fauna,Abejorro europeo,Bombus terrestris,3,Posible,ene nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/57516
 Mirador Ferrier,Flora,Pinpinela,Austrolycopodium magellanicum,3,Posible,feb dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/776842
 Mirador Ferrier,Flora,Orquidea verde limón,Gavilea supralabellata,2,Rara,dic,,equipo,orq-verde-limon,,https://www.inaturalist.org/taxa/829621
-Mirador Ferrier,Fauna,Zorro culpeo,Lycalopex culpaeus,2,Rara,abr nov,sí,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
+Mirador Ferrier,Fauna,Zorro culpeo,Lycalopex culpaeus,2,Rara,abr nov,,inaturalist-nc,culpeo,,https://www.inaturalist.org/taxa/516126
 Mirador Ferrier,Fauna,,Rhyephenes maillei,2,Rara,ene nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/469512
 Mirador Ferrier,Flora,Chilco,Fuchsia magellanica,2,Rara,feb,,equipo,chilco,,https://www.inaturalist.org/taxa/163112
 Mirador Ferrier,Flora,Frutilla del diablo,Gunnera magellanica,2,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/465228
-Mirador Ferrier,Flora,Chilco de Magallanes,Baccharis magellanica,2,Rara,feb,sí,falta,,,https://www.inaturalist.org/taxa/965470
-Mirador Ferrier,Flora,Leña de piedra,Azorella monantha,2,Rara,feb,sí,app,azorella,,https://www.inaturalist.org/taxa/569081
+Mirador Ferrier,Flora,Chilco de Magallanes,Baccharis magellanica,2,Rara,feb,,falta,,,https://www.inaturalist.org/taxa/965470
+Mirador Ferrier,Flora,Leña de piedra,Azorella monantha,2,Rara,feb,,app,azorella,,https://www.inaturalist.org/taxa/569081
 Mirador Ferrier,Flora,Trébol blanco,Trifolium repens,2,Rara,feb mar,,inaturalist,,,https://www.inaturalist.org/taxa/55745
-Mirador Ferrier,Flora,Coigüe blanco,Nothofagus betuloides,2,Rara,feb dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/447545
+Mirador Ferrier,Flora,Coigüe blanco,Nothofagus betuloides,2,Rara,feb dic,,inaturalist,,,https://www.inaturalist.org/taxa/447545
 Mirador Ferrier,Flora,Hierba del chancho,Hypochaeris radicata,2,Rara,ene feb,,inaturalist,,,https://www.inaturalist.org/taxa/53104
 Mirador Ferrier,Flora,,Euphrasia officinalis,2,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/866675
-Mirador Ferrier,Fauna,Diucón,Pyrope pyrope,2,Rara,oct nov,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
-Mirador Ferrier,Fauna,Golondrina patagónica,Tachycineta leucopyga,2,Rara,ene nov,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/558526
+Mirador Ferrier,Fauna,Diucón,Pyrope pyrope,2,Rara,oct nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1289529
+Mirador Ferrier,Fauna,Golondrina patagónica,Tachycineta leucopyga,2,Rara,ene nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/558526
 Mirador Ferrier,Fauna,Gaviota capucho café,Chroicocephalus maculipennis,2,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/144504
 Mirador Ferrier,Fauna,Carpinterito bataráz austral,Veniliornis lignarius,2,Rara,jun jul,,inaturalist-nc,,,https://www.inaturalist.org/taxa/73551
 Mirador Ferrier,Flora,,Valeriana lapathifolia,2,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/777986
 Mirador Ferrier,Flora,Cadillo,Acaena magellanica,2,Rara,nov dic,,equipo,cadillo,,https://www.inaturalist.org/taxa/83487
-Mirador Ferrier,Fauna,Pato de torrente,Merganetta armata,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/7168
+Mirador Ferrier,Fauna,Pato de torrente,Merganetta armata,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/7168
 Mirador Ferrier,Flora,Violeta amarilla,Viola maculata,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/475490
 Mirador Ferrier,Flora,,Viola magellanica,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/346966
 Mirador Ferrier,Flora,Campanilla,Olsynium biflorum,1,Rara,ene,,equipo,campanilla,,https://www.inaturalist.org/taxa/346964
@@ -771,7 +771,7 @@ Mirador Ferrier,Flora,,Senecio smithii,1,Rara,ene,,inaturalist-nc,,,https://www.
 Mirador Ferrier,Fauna,,Trichophthalma jaffueli,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/490645
 Mirador Ferrier,Flora,,Gavilea gladysiae,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/791001
 Mirador Ferrier,Flora,Argentina plateada,Argentina anserina,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/158615
-Mirador Ferrier,Fauna,Carpintero pitío,Colaptes pitius,1,Rara,nov,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/18261
+Mirador Ferrier,Fauna,Carpintero pitío,Colaptes pitius,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/18261
 Mirador Ferrier,Fauna,,Ditomotarsus hyadesi,1,Rara,dic,,falta,,,https://www.inaturalist.org/taxa/886917
 Mirador Ferrier,Fauna,,Sinopla perpunctatus,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/840332
 Mirador Ferrier,Flora,,Acaena pinnatifida,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/61230
@@ -791,10 +791,10 @@ Mirador Ferrier,Flora,,Geranium sessiliflorum,1,Rara,dic,,inaturalist-nc,,,https
 Mirador Ferrier,Flora,Llantén menor,Plantago lanceolata,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/53178
 Mirador Ferrier,Fauna,Comesebo andino,Phrygilus gayi,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/10087
 Mirador Ferrier,Fauna,Lechera Patagónica,Phulia theodice,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1552116
-Mirador Ferrier,Fauna,Zorzal patagónico,Turdus falcklandii,1,Rara,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/12751
+Mirador Ferrier,Fauna,Zorzal patagónico,Turdus falcklandii,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/12751
 Mirador Ferrier,Fungi,Dihueñe mohoso del ñirre,Cyttaria hookeri,1,Rara,oct,,inaturalist-nc,,,https://www.inaturalist.org/taxa/515920
 Mirador Ferrier,Flora,,Lathyrus magellanicus,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/823367
-Mirador Ferrier,Flora,Mogote,Bolax gummifera,1,Rara,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/636174
+Mirador Ferrier,Flora,Mogote,Bolax gummifera,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/636174
 Mirador Ferrier,Fauna,,Chauliognathus magellanicus,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/959853
 Mirador Ferrier,Fungi,Llao Llao,Cyttaria hariotii,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/802830
 Mirador Ferrier,Flora,manzanilla marítima,Tripleurospermum inodorum,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/79441
@@ -805,7 +805,7 @@ Mirador Ferrier,Flora,Milenrama eurasiática,Achillea millefolium,1,Rara,mar,,in
 Mirador Ferrier,Fauna,Picolezna patagónico,Pygarrhichas albogularis,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/11819
 Mirador Ferrier,Flora,gallo,Dactylis glomerata,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/52720
 Mirador Ferrier,Flora,,Perezia linearis,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/801717
-Mirador Ferrier,Flora,,Gavilea litoralis,1,Rara,dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
+Mirador Ferrier,Flora,,Gavilea litoralis,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
 Mirador Ferrier,Fauna,Halcón Peregrino,Falco peregrinus,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/4647
 Mirador Ferrier,Fauna,,Dotocryptus bellicosus,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/894047
 Mirador Ferrier,Fauna,Cauquén real,Chloephaga poliocephala,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/7114
@@ -814,29 +814,29 @@ Mirador Ferrier,Flora,,Cystopteris apiiformis,1,Rara,nov,,inaturalist-nc,,,https
 Valle Pingo,Flora,Chilco,Fuchsia magellanica,3,Posible,ene feb mar,,equipo,chilco,,https://www.inaturalist.org/taxa/163112
 Valle Pingo,Fungi,Sombrero Violeta,Thaxterogaster magellanicus,2,Rara,may,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1636371
 Valle Pingo,Flora,Campanilla,Olsynium biflorum,2,Rara,ene dic,,equipo,campanilla,,https://www.inaturalist.org/taxa/346964
-Valle Pingo,Fauna,Cabecitanegra austral,Spinus barbatus,1,Rara,ene,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
+Valle Pingo,Fauna,Cabecitanegra austral,Spinus barbatus,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/145321
 Valle Pingo,Fauna,Cachaña,Enicognathus ferrugineus,1,Rara,ene,,inaturalist,cachana,,https://www.inaturalist.org/taxa/19262
 Valle Pingo,Flora,,Gavilea araucana,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/623234
 Valle Pingo,Flora,helecho pluma de mar,Blechnum penna-marina,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/218501
-Valle Pingo,Fauna,Peludo,Chaetophractus villosus,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/47088
+Valle Pingo,Fauna,Peludo,Chaetophractus villosus,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/47088
 Valle Pingo,Flora,Frutilla del diablo,Gunnera magellanica,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/465228
 Valle Pingo,Flora,Canelo,Drimys winteri,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/278781
 Valle Pingo,Flora,Orquídea amarilla,Gavilea lutea,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/712404
-Valle Pingo,Flora,Notro o Ciruelillo,Embothrium coccineum,1,Rara,nov,sí,equipo,notro,,https://www.inaturalist.org/taxa/319327
+Valle Pingo,Flora,Notro o Ciruelillo,Embothrium coccineum,1,Rara,nov,,equipo,notro,,https://www.inaturalist.org/taxa/319327
 Valle Pingo,Flora,Cadillo,Acaena magellanica,1,Rara,nov,,equipo,cadillo,,https://www.inaturalist.org/taxa/83487
 Valle Pingo,Fungi,Digueñe enano,Cyttaria exigua,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/742917
 Valle Pingo,Fungi,Chicharrón de monte,Gyromitra antarctica,1,Rara,oct,,inaturalist,,,https://www.inaturalist.org/taxa/951587
-Valle Pingo,Fauna,tordo patagón,Curaeus curaeus,1,Rara,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/10307
+Valle Pingo,Fauna,tordo patagón,Curaeus curaeus,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/10307
 Valle Pingo,Fauna,Abejorro europeo,Bombus terrestris,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/57516
 Valle Pingo,Fauna,Abejorro chileno,Bombus dahlbomii,1,Rara,feb,,inaturalist-nc,,,https://www.inaturalist.org/taxa/497142
 Valle Pingo,Fauna,,Ceroglossus suturalis,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/886206
 Valle Pingo,Flora,Flor del viento,Anemone multifida,1,Rara,dic,,equipo,flor-viento,,https://www.inaturalist.org/taxa/75442
-Valle Pingo,Flora,Orquidea Porcelana,Chloraea magellanica,1,Rara,dic,sí,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
+Valle Pingo,Flora,Orquidea Porcelana,Chloraea magellanica,1,Rara,dic,,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
 Valle Pingo,Fungi,Llao Llao,Cyttaria hariotii,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/802830
 Valle Pingo,Flora,Mata negra,Chiliotrichum diffusum,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465345
 Valle Pingo,Flora,,Euphrasia officinalis,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/866675
-Valle Pingo,Flora,Farolito Chino,Misodendrum punctulatum,1,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
-Valle Pingo,Flora,,Gavilea litoralis,1,Rara,dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
+Valle Pingo,Flora,Farolito Chino,Misodendrum punctulatum,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Valle Pingo,Flora,,Gavilea litoralis,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/829619
 Valle Pingo,Flora,Calafate enano,Berberis empetrifolia,1,Rara,dic,,equipo,calafate-enano,,https://www.inaturalist.org/taxa/461583
 Valle Pingo,Fauna,Lechera Patagónica,Phulia theodice,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1552116
 Valle Pingo,Flora,Bacaris,Baccharis patagonica,1,Rara,dic,,equipo,baccharis,,https://www.inaturalist.org/taxa/790418
@@ -844,39 +844,39 @@ Valle Pingo,Flora,Violeta amarilla,Viola maculata,1,Rara,dic,,inaturalist-nc,,,h
 Mirador Zapata,Flora,Saxifraga,Saxifraga magellanica,1,Rara,oct,,inaturalist,,,https://www.inaturalist.org/taxa/624845
 Mirador Zapata,Flora,Palomita,Codonorchis lessonii,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/346959
 Mirador Zapata,Flora,,Botrychium dusenii,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1002056
-Mirador Zapata,Fauna,Caburé grande,Glaucidium nana,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/144595
-Laguna Azul,Fauna,Carancho,Caracara plancus,7,Frecuente,ene mar oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4715
-Laguna Azul,Flora,Orquidea Porcelana,Chloraea magellanica,5,Frecuente,ene dic,sí,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
+Mirador Zapata,Fauna,Caburé grande,Glaucidium nana,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/144595
+Laguna Azul,Fauna,Carancho,Caracara plancus,7,Frecuente,ene mar oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/4715
+Laguna Azul,Flora,Orquidea Porcelana,Chloraea magellanica,5,Frecuente,ene dic,,equipo,orq-porcelana,,https://www.inaturalist.org/taxa/474124
 Laguna Azul,Flora,Garbancillo,Lupinus polyphyllus,5,Frecuente,feb nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/59549
 Laguna Azul,Flora,Hierba negra,Azorella prolifera,5,Frecuente,ene dic,,inaturalist,,,https://www.inaturalist.org/taxa/797147
 Laguna Azul,Flora,Campanilla,Olsynium biflorum,4,Posible,nov dic,,equipo,campanilla,,https://www.inaturalist.org/taxa/346964
-Laguna Azul,Fauna,Gorrión Chingolo,Zonotrichia capensis,4,Posible,oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/9183
+Laguna Azul,Fauna,Gorrión Chingolo,Zonotrichia capensis,4,Posible,oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/9183
 Laguna Azul,Flora,,Papaver orientale,4,Posible,nov dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/166114
-Laguna Azul,Fauna,Avefría Tero,Vanellus chilensis,3,Posible,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/4867
-Laguna Azul,Fauna,Zorzal patagónico,Turdus falcklandii,3,Posible,oct nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/12751
+Laguna Azul,Fauna,Avefría Tero,Vanellus chilensis,3,Posible,dic,,inaturalist,,,https://www.inaturalist.org/taxa/4867
+Laguna Azul,Fauna,Zorzal patagónico,Turdus falcklandii,3,Posible,oct nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/12751
 Laguna Azul,Flora,Haya antártica,Nothofagus antarctica,3,Posible,mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/407502
-Laguna Azul,Fauna,Pato Overo,Mareca sibilatrix,3,Posible,mar nov dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/558442
-Laguna Azul,Fauna,Macá grande,Podiceps major,3,Posible,mar abr nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/4229
+Laguna Azul,Fauna,Pato Overo,Mareca sibilatrix,3,Posible,mar nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/558442
+Laguna Azul,Fauna,Macá grande,Podiceps major,3,Posible,mar abr nov,,inaturalist,,,https://www.inaturalist.org/taxa/4229
 Laguna Azul,Fauna,Ostrero austral,Haematopus leucopodus,2,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/4850
 Laguna Azul,Fauna,Gallareta de alas blancas,Fulica leucoptera,2,Rara,sep dic,,inaturalist,,,https://www.inaturalist.org/taxa/486
-Laguna Azul,Fauna,Loica,Leistes loyca,2,Rara,ene oct,sí,inaturalist,,,https://www.inaturalist.org/taxa/793313
-Laguna Azul,Flora,Capachito,Calceolaria biflora,2,Rara,nov dic,sí,equipo,capachito,,https://www.inaturalist.org/taxa/806631
+Laguna Azul,Fauna,Loica,Leistes loyca,2,Rara,ene oct,,inaturalist,,,https://www.inaturalist.org/taxa/793313
+Laguna Azul,Flora,Capachito,Calceolaria biflora,2,Rara,nov dic,,equipo,capachito,,https://www.inaturalist.org/taxa/806631
 Laguna Azul,Flora,Zapatito de la virgen,Calceolaria uniflora,2,Rara,nov dic,,equipo,zapatito,,https://www.inaturalist.org/taxa/489666
 Laguna Azul,Flora,Flor del viento,Anemone multifida,2,Rara,nov dic,,equipo,flor-viento,,https://www.inaturalist.org/taxa/75442
 Laguna Azul,Flora,,Geum magellanicum,2,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/732719
 Laguna Azul,Fauna,Pato Crestón,Lophonetta specularioides,2,Rara,nov dic,,inaturalist,,,https://www.inaturalist.org/taxa/72994
-Laguna Azul,Flora,Calafate,Berberis microphylla,2,Rara,dic,sí,equipo,calafate,,https://www.inaturalist.org/taxa/84707
-Laguna Azul,Fauna,Guanaco,Lama guanicoe,2,Rara,mar dic,sí,app,guanaco,,https://www.inaturalist.org/taxa/42240
+Laguna Azul,Flora,Calafate,Berberis microphylla,2,Rara,dic,,equipo,calafate,,https://www.inaturalist.org/taxa/84707
+Laguna Azul,Fauna,Guanaco,Lama guanicoe,2,Rara,mar dic,,app,guanaco,,https://www.inaturalist.org/taxa/42240
 Laguna Azul,Fauna,Pato maicero,Anas georgica,2,Rara,mar sep,,inaturalist,,,https://www.inaturalist.org/taxa/6988
 Laguna Azul,Fauna,Macá plateado,Podiceps occipitalis,2,Rara,sep nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/4227
-Laguna Azul,Flora,Lenga,Nothofagus pumilio,2,Rara,mar,sí,inaturalist,,,https://www.inaturalist.org/taxa/465366
-Laguna Azul,Fauna,Bandurria austral,Theristicus melanopis,2,Rara,mar oct,sí,inaturalist,,,https://www.inaturalist.org/taxa/980018
-Laguna Azul,Fauna,Caburé grande,Glaucidium nana,2,Rara,mar nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/144595
+Laguna Azul,Flora,Lenga,Nothofagus pumilio,2,Rara,mar,,inaturalist,,,https://www.inaturalist.org/taxa/465366
+Laguna Azul,Fauna,Bandurria austral,Theristicus melanopis,2,Rara,mar oct,,inaturalist,,,https://www.inaturalist.org/taxa/980018
+Laguna Azul,Fauna,Caburé grande,Glaucidium nana,2,Rara,mar nov,,inaturalist,,,https://www.inaturalist.org/taxa/144595
 Laguna Azul,Fauna,Isoca Patagónica,Colias vauthierii,2,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/429536
-Laguna Azul,Fauna,Zorro gris,Lycalopex grisea,1,Rara,feb,sí,inaturalist,,,https://www.inaturalist.org/taxa/332338
+Laguna Azul,Fauna,Zorro gris,Lycalopex grisea,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/332338
 Laguna Azul,Fauna,,Nyctelia confusa,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/782146
-Laguna Azul,Fauna,Rayadito,Aphrastura spinicauda,1,Rara,dic,sí,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
-Laguna Azul,Flora,Murtilla de Magallanes,Empetrum rubrum,1,Rara,ene,sí,falta,,,https://www.inaturalist.org/taxa/465349
+Laguna Azul,Fauna,Rayadito,Aphrastura spinicauda,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/11766
+Laguna Azul,Flora,Murtilla de Magallanes,Empetrum rubrum,1,Rara,ene,,falta,,,https://www.inaturalist.org/taxa/465349
 Laguna Azul,Fauna,Abejorro europeo,Bombus terrestris,1,Rara,ene,,inaturalist-nc,,,https://www.inaturalist.org/taxa/57516
 Laguna Azul,Flora,"Siete males, Nancú-Lahuen o Llanca-Lahue",Valeriana carnosa,1,Rara,nov,,equipo,siete-males,,https://www.inaturalist.org/taxa/742012
 Laguna Azul,Fauna,Sapo De Cuatro Ojos Grandes,Pleurodema bufoninum,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/66509
@@ -884,18 +884,18 @@ Laguna Azul,Flora,Purpúrea,Leucheria purpurea,1,Rara,nov,,equipo,purpurea,,http
 Laguna Azul,Fauna,Rara,Phytotoma rara,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/8901
 Laguna Azul,Flora,Milenrama eurasiática,Achillea millefolium,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/52821
 Laguna Azul,Flora,Trebillo,Trifolium dubium,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/53313
-Laguna Azul,Fauna,Cisne de cuello negro,Cygnus melancoryphus,1,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/72789
+Laguna Azul,Fauna,Cisne de cuello negro,Cygnus melancoryphus,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/72789
 Laguna Azul,Flora,Panceta de vaca,Azorella trifurcata,1,Rara,ene,,inaturalist,,,https://www.inaturalist.org/taxa/473032
 Laguna Azul,Flora,,Microsteris gracilis,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/61210
 Laguna Azul,Fauna,Cachaña,Enicognathus ferrugineus,1,Rara,nov,,inaturalist,cachana,,https://www.inaturalist.org/taxa/19262
-Laguna Azul,Flora,Farolito Chino,Misodendrum punctulatum,1,Rara,dic,sí,inaturalist,,,https://www.inaturalist.org/taxa/403954
+Laguna Azul,Flora,Farolito Chino,Misodendrum punctulatum,1,Rara,dic,,inaturalist,,,https://www.inaturalist.org/taxa/403954
 Laguna Azul,Flora,Mata negra,Chiliotrichum diffusum,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/465345
 Laguna Azul,Fauna,Pimpollo,Rollandia rolland,1,Rara,feb,,inaturalist,,,https://www.inaturalist.org/taxa/4251
 Laguna Azul,Fauna,,Chauliognathus magellanicus,1,Rara,dic,,inaturalist-nc,,,https://www.inaturalist.org/taxa/959853
-Laguna Azul,Fauna,Cernícalo americano,Falco sparverius,1,Rara,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/4665
+Laguna Azul,Fauna,Cernícalo americano,Falco sparverius,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/4665
 Laguna Azul,Flora,Saxifraga,Saxifraga magellanica,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/624845
-Laguna Azul,Fauna,Fiofío silbón,Elaenia albiceps,1,Rara,nov,sí,inaturalist,,,https://www.inaturalist.org/taxa/16686
-Laguna Azul,Fauna,tordo patagón,Curaeus curaeus,1,Rara,oct,sí,inaturalist,,,https://www.inaturalist.org/taxa/10307
+Laguna Azul,Fauna,Fiofío silbón,Elaenia albiceps,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/16686
+Laguna Azul,Fauna,tordo patagón,Curaeus curaeus,1,Rara,oct,,inaturalist,,,https://www.inaturalist.org/taxa/10307
 Laguna Azul,Fauna,Carpinterito bataráz austral,Veniliornis lignarius,1,Rara,oct,,inaturalist-nc,,,https://www.inaturalist.org/taxa/73551
 Laguna Azul,Fauna,Dormilona fraile,Muscisaxicola flavinucha,1,Rara,oct,,inaturalist,,,https://www.inaturalist.org/taxa/16160
 Laguna Azul,Fauna,Cauquén real,Chloephaga poliocephala,1,Rara,oct,,inaturalist,,,https://www.inaturalist.org/taxa/7114
@@ -903,4 +903,4 @@ Laguna Azul,Fauna,Sobrepuesto austral,Lessonia rufa,1,Rara,oct,,inaturalist,,,ht
 Laguna Azul,Flora,,Oxalis laciniata,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/792678
 Laguna Azul,Fauna,Lechera Patagónica,Phulia theodice,1,Rara,nov,,inaturalist-nc,,,https://www.inaturalist.org/taxa/1552116
 Laguna Azul,Fauna,Gallareta ligas rojas,Fulica armillata,1,Rara,nov,,inaturalist,,,https://www.inaturalist.org/taxa/488
-Laguna Azul,Fauna,Cóndor andino,Vultur gryphus,1,Rara,nov,sí,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
+Laguna Azul,Fauna,Cóndor andino,Vultur gryphus,1,Rara,nov,,inaturalist,condor,,https://www.inaturalist.org/taxa/4747
