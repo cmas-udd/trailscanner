@@ -235,27 +235,32 @@ def taxones(parque: str) -> None:
         lote = faltan[k : k + 30]
         r = api(f"taxa/{','.join(map(str, lote))}", {"locale": "es"})
         for t in r["results"]:
-            foto = t.get("default_photo") or {}
-            lic = (foto.get("license_code") or "").lower()
             previos[str(t["id"])] = {
                 "cientifico": t["name"],
                 "comun": t.get("preferred_common_name"),
                 "grupo_inat": t.get("iconic_taxon_name"),
                 "amenazada": bool(t.get("threatened")),
-                "foto": (
-                    {
-                        "url": (foto.get("medium_url") or foto.get("url", "").replace("square", "medium")),
-                        "licencia": LICENCIAS_OK[lic],
-                        "autor": foto.get("attribution"),
-                        "fuente": f"https://www.inaturalist.org/photos/{foto.get('id')}",
-                    }
-                    if lic in LICENCIAS_OK
-                    else None
-                ),
+                "foto": elegir_foto(t),
                 "wikipedia": t.get("wikipedia_url"),
             }
         print(f"  {min(k + 30, len(faltan))} / {len(faltan)}", flush=True)
     destino.write_text(json.dumps(previos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def elegir_foto(t: dict) -> dict | None:
+    """La primera foto con licencia libre: la por defecto o alguna otra del taxón. Prefiere las que permiten uso comercial."""
+    candidatas = [t.get("default_photo") or {}] + [tp.get("photo") or {} for tp in t.get("taxon_photos") or []]
+    libres = [f for f in candidatas if (f.get("license_code") or "").lower() in LICENCIAS_OK]
+    if not libres:
+        return None
+    foto = next((f for f in libres if f["license_code"].lower() != "cc-by-nc"), libres[0])
+    url = foto.get("medium_url") or (foto.get("url") or "").replace("square", "medium")
+    return {
+        "url": url,
+        "licencia": LICENCIAS_OK[foto["license_code"].lower()],
+        "autor": foto.get("attribution"),
+        "fuente": f"https://www.inaturalist.org/photos/{foto.get('id')}",
+    }
 
 
 def _norm(nombre: str) -> str:
@@ -265,18 +270,24 @@ def _norm(nombre: str) -> str:
     return " ".join(partes[:2])
 
 
+def _distancia(a: str, b: str) -> int:
+    """Distancia de edición (Levenshtein)."""
+    previa = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        actual = [i]
+        for j, cb in enumerate(b, 1):
+            actual.append(min(previa[j] + 1, actual[j - 1] + 1, previa[j - 1] + (ca != cb)))
+        previa = actual
+    return previa[-1]
+
+
 def _parecido(a: str, b: str) -> bool:
-    """Mismo género y epíteto con a lo más una letra distinta (p. ej. coccineun / coccineum)."""
+    """Mismo nombre con errores de tipeo menores (Gautheria/Gaultheria, boronoides/boronioides)."""
     ga, ea = (a.split() + [""])[:2]
     gb, eb = (b.split() + [""])[:2]
-    if ga != gb or not ea or not eb:
+    if not ea or not eb:
         return False
-    if ea == eb:
-        return True
-    if abs(len(ea) - len(eb)) > 1:
-        return False
-    distintas = sum(1 for x, y in zip(ea, eb) if x != y) + abs(len(ea) - len(eb))
-    return distintas <= 1
+    return _distancia(ga, gb) <= 1 and _distancia(ea, eb) <= 2 and _distancia(a, b) <= 2
 
 
 def fotos_conocidas() -> tuple[dict, dict]:
@@ -290,7 +301,8 @@ def fotos_conocidas() -> tuple[dict, dict]:
                     equipo[_norm(fila["nombre_cientifico"])] = fila
     app = {}
     datos = (RAIZ / "src" / "data.ts").read_text(encoding="utf-8")
-    for m in re.finditer(r'id: "([^"]+)", name: "([^"]+)", scientific: "([^"]+)"', datos):
+    patrones = [r'id: "([^"]+)", name: "([^"]+)", scientific: "([^"]+)"', r'flora\(\s*"([^"]+)",\s*"([^"]+)",\s*"([^"]+)"']
+    for m in (m for patron in patrones for m in re.finditer(patron, datos)):
         id_app, nombre, cientifico = m.groups()
         foto = RAIZ / "public" / "assets" / "species" / f"{id_app}.jpg"
         app[_norm(cientifico)] = {"id_app": id_app, "nombre": nombre, "foto": foto.exists()}
