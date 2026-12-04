@@ -1,4 +1,4 @@
-package cl.elun.trailscanner;
+package com.estepalabs.trailscanner;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;

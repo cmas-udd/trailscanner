@@ -1,5 +1,5 @@
 {
-	"appId": "cl.elun.trailscanner",
+	"appId": "com.estepalabs.trailscanner",
 	"appName": "Trail Scanner",
 	"webDir": "dist",
 	"android": {

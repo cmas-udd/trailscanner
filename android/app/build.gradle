@@ -8,10 +8,10 @@ def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
 android {
-    namespace = "cl.elun.trailscanner"
+    namespace = "com.estepalabs.trailscanner"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "cl.elun.trailscanner"
+        applicationId "com.estepalabs.trailscanner"
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode 1
         versionName "1.0"

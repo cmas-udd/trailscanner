@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: "cl.elun.trailscanner",
+  appId: "com.estepalabs.trailscanner",
   appName: "Trail Scanner",
   webDir: "dist",
   android: { allowMixedContent: false },
