@@ -3,13 +3,13 @@ import { getTrail } from "./data";
 import { archivosGuia } from "./guia";
 
 export type Route =
-  | { name: "splash" } | { name: "language" } | { name: "login" } | { name: "permissions" }
+  | { name: "splash" } | { name: "language" } | { name: "login" } | { name: "consent" } | { name: "permissions" }
   | { name: "home" } | { name: "explore"; view?: "Lista" | "Mapa" } | { name: "park"; id: string } | { name: "downloads" }
   | { name: "trail"; id: string } | { name: "guide"; trailId?: string; group?: "Fauna" | "Flora" | "Fungi" }
   | { name: "species"; id: string; trailId?: string }
   | { name: "tracking" } | { name: "camera" } | { name: "result" } | { name: "sighting"; speciesId: string; unsure?: boolean; answer?: Answer; aiSpeciesId?: string } | { name: "summary" }
   | { name: "journal" } | { name: "observation"; id: string } | { name: "profile" } | { name: "saved" }
-  | { name: "publish"; id: string } | { name: "ranking" } | { name: "highlights" } | { name: "collaborators" } | { name: "settings" } | { name: "sources" };
+  | { name: "publish"; id: string } | { name: "settings" } | { name: "sources" };
 
 export type Observation = {
   id: string;
@@ -23,6 +23,8 @@ export type Observation = {
   notes: string;
   approx: boolean;
   shared?: boolean;
+  /** "en-cola": enviado o por enviar a Firestore cuando haya señal; "local": solo en el teléfono. */
+  envio?: "en-cola" | "local";
   /** confirmada: dijo que sí; sin-confirmar: "no sé"; corregida: dijo que no e indicó otra especie;
    *  descartada: dijo que no sin indicar cuál; validada: revisada por el equipo. */
   status: "validada" | "confirmada" | "sin-confirmar" | "corregida" | "descartada";
@@ -64,29 +66,19 @@ type Persisted = {
   wifiOnly: boolean;
 };
 
-const day = 86_400_000;
-const now = Date.now();
 const seed: Persisted = {
   onboarded: false,
   language: "es",
-  userName: "Javier",
-  downloads: { "torres-del-paine": true },
+  userName: "",
+  downloads: {},
   unlocked: [],
   wifiOnly: true,
   active: null,
-  observations: [
-    { id: "o1", speciesId: "guanaco", trailId: "mirador-cuernos", date: now - 9 * day, confidence: 0.97, count: 6, behavior: "Alimentándose", notes: "Manada cerca de la orilla.", approx: false, status: "validada" },
-    { id: "o2", speciesId: "mata-barrosa", trailId: "mirador-cuernos", date: now - 9 * day, confidence: 0.91, count: 1, behavior: "En flor", notes: "", approx: false, status: "validada" },
-    { id: "o3", speciesId: "notro", trailId: "base-torres", date: now - 4 * day, confidence: 0.88, count: 3, behavior: "En flor", notes: "Junto al puente.", approx: false, status: "confirmada" },
-    { id: "o4", speciesId: "orq-porcelana", trailId: "base-torres", date: now - 4 * day, confidence: 0.74, count: 1, behavior: "En flor", notes: "Varias plantas en el borde del sendero.", approx: false, status: "sin-confirmar" },
-  ],
-  routes: [
-    { id: "r1", trailId: "mirador-cuernos", date: now - 9 * day, km: 3.4, seconds: 4100, observationIds: ["o1", "o2"], state: "publicada", title: "Mañana en Mirador Cuernos" },
-    { id: "r2", trailId: "base-torres", date: now - 4 * day, km: 20.1, seconds: 29400, observationIds: ["o3", "o4"], state: "local" },
-  ],
+  observations: [],
+  routes: [],
 };
 
-const KEY = "elun-state-v2";
+const KEY = "trailscanner-v3";
 function load(): Persisted {
   try {
     const raw = localStorage.getItem(KEY);

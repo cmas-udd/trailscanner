@@ -49,7 +49,7 @@ export function TopBar({
 const tabOf: Partial<Record<Route["name"], string>> = {
   home: "home", explore: "explore", park: "explore", trail: "explore", guide: "explore", species: "explore", downloads: "explore",
   journal: "journal", observation: "journal",
-  profile: "profile", saved: "profile", publish: "profile", ranking: "profile", highlights: "profile", collaborators: "profile", settings: "profile",
+  profile: "profile", saved: "profile", publish: "profile", settings: "profile",
 };
 
 export const withTabs = (name: Route["name"]) => name in tabOf;

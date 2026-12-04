@@ -7,6 +7,7 @@ import { getSpecies, getTrail, parks, species as allSpecies, trails } from "../d
 import { formatClock, routeProgress, uid, useApp, useTick, type Answer, type Observation } from "../store";
 import { FreqTag, Illustration, Photo, Sheet, TrailMap } from "../ui";
 import { recognize, warmUp } from "../ai/recognizer";
+import { enviarAvistamiento } from "../sync";
 
 export function Tracking() {
   const { state, push, back, depth, reset, replace } = useApp();
@@ -355,15 +356,20 @@ export function Sighting({ speciesId, unsure, answer = "si", aiSpeciesId }: { sp
 
   const save = () => {
     const id = uid();
+    const obs: Observation = {
+      id, speciesId, trailId, date: Date.now(), photo: capture?.photo, confidence: score, count, behavior, notes, approx: approx || !!s.sensitive, shared, status,
+      answer, aiSpeciesId: aiSpeciesId ?? speciesId, aiCandidates: capture?.candidates.slice(0, 3).map((c) => ({ id: c.id, score: Math.round(c.score * 1000) / 1000 })),
+      ...(where ? { lat: where.lat, lon: where.lon, accuracy: where.accuracy } : {}),
+    };
     update((st) => ({
       ...st,
-      observations: [...st.observations, {
-        id, speciesId, trailId, date: Date.now(), photo: capture?.photo, confidence: score, count, behavior, notes, approx: approx || !!s.sensitive, shared, status,
-        answer, aiSpeciesId: aiSpeciesId ?? speciesId, aiCandidates: capture?.candidates.slice(0, 3).map((c) => ({ id: c.id, score: Math.round(c.score * 1000) / 1000 })),
-        ...(where ? { lat: where.lat, lon: where.lon, accuracy: where.accuracy } : {}),
-      }],
+      observations: [...st.observations, obs],
       active: st.active ? { ...st.active, observationIds: [...st.active.observationIds, id] } : null,
     }));
+    // Solo viaja el punto; la foto y las notas se quedan en el teléfono.
+    void enviarAvistamiento(obs).then((envio) =>
+      update((st) => ({ ...st, observations: st.observations.map((o) => (o.id === id ? { ...o, envio } : o)) })),
+    );
     setCapture(null);
     notify("Avistamiento guardado en tu bitácora");
     if (active) reset({ name: "tracking" });

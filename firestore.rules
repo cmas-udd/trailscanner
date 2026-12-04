@@ -1,0 +1,61 @@
+rules_version = '2';
+
+// Reglas de Firestore de Trail Scanner.
+// - Cada persona crea avistamientos solo a su nombre y nadie los puede borrar.
+// - El único cambio permitido es anonimizar los propios al eliminar la cuenta.
+// - El equipo (documentos en /equipo/{uid}, creados desde la consola) lee todo.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function conSesion() {
+      return request.auth != null;
+    }
+
+    function esEquipo() {
+      return conSesion() && exists(/databases/$(database)/documents/equipo/$(request.auth.uid));
+    }
+
+    function avistamientoValido(d) {
+      return d.keys().hasOnly(['uid', 'especie', 'cientifico', 'especieIA', 'candidatas', 'respuesta', 'estado',
+                               'confianza', 'cantidad', 'sendero', 'parque', 'lat', 'lon', 'precision', 'aproximada',
+                               'fecha', 'creado', 'modelo', 'app', 'anonimizado'])
+        && d.keys().hasAll(['uid', 'especie', 'especieIA', 'respuesta', 'estado', 'parque', 'lat', 'lon', 'fecha', 'creado'])
+        && d.especie is string && d.especie.size() <= 120
+        && d.especieIA is string && d.especieIA.size() <= 120
+        && d.respuesta in ['si', 'no', 'nose']
+        && d.estado in ['confirmada', 'sin-confirmar', 'corregida', 'descartada']
+        && d.lat is number && d.lat >= -90 && d.lat <= 90
+        && d.lon is number && d.lon >= -180 && d.lon <= 180
+        && d.parque is string && d.parque.size() <= 80
+        && d.candidatas is list && d.candidatas.size() <= 3
+        && d.fecha is timestamp
+        && d.creado == request.time
+        && d.anonimizado == false;
+    }
+
+    match /usuarios/{uid} {
+      allow read, delete: if conSesion() && request.auth.uid == uid;
+      allow create, update: if conSesion() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['consentimiento', 'consentimientoFecha'])
+        && request.resource.data.consentimiento is int;
+    }
+
+    match /avistamientos/{id} {
+      allow create: if conSesion()
+        && request.resource.data.uid == request.auth.uid
+        && avistamientoValido(request.resource.data);
+      allow read: if esEquipo() || (conSesion() && resource.data.uid == request.auth.uid);
+      allow update: if conSesion()
+        && resource.data.uid == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uid', 'anonimizado'])
+        && request.resource.data.uid == 'anonimo'
+        && request.resource.data.anonimizado == true;
+      allow delete: if false;
+    }
+
+    match /equipo/{uid} {
+      allow read: if conSesion() && request.auth.uid == uid;
+      allow write: if false;
+    }
+  }
+}

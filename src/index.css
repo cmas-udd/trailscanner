@@ -669,3 +669,32 @@
 .credit-list em { color: var(--muted); }
 .credit-list small { color: var(--muted); font-size: 12px; }
 
+
+/* Inicio de sesión con Firebase */
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #fff;
+  color: #1f1f1f;
+  border: 1px solid #d0d5d2;
+}
+.google-btn:disabled,
+.block-btn:disabled {
+  opacity: 0.6;
+}
+.start__error {
+  margin: 8px 0 0;
+  color: #b3261e;
+  font-size: 0.85rem;
+  text-align: center;
+}
+.start__intro--small {
+  font-size: 0.78rem;
+  opacity: 0.85;
+}
+.start__intro--small a {
+  color: inherit;
+  text-decoration: underline;
+}

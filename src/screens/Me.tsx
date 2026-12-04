@@ -1,13 +1,15 @@
 import { useState } from "react";
 import {
-  BadgeCheck, BookMarked, BookOpen, Bug, ChevronRight, CloudUpload, Code2, Crown, Download, Globe, HandHeart, HardDrive, ImageIcon, Languages, LogOut,
-  MapPin, RefreshCw, Route as RouteIcon, RotateCcw, Settings, Star, Timer, Trash2, Users, Wifi, WifiOff,
+  BadgeCheck, BookMarked, BookOpen, ChevronRight, CloudUpload, Code2, Download, HardDrive, Languages, LogOut,
+  MapPin, ShieldCheck, UserX, Route as RouteIcon, Settings, Trash2, Wifi, WifiOff,
 } from "lucide-react";
-import { collaborators, getSpecies, getTrail, ranking, species as allSpecies, trails, type Group } from "../data";
+import { getSpecies, getTrail, species as allSpecies, trails, type Group } from "../data";
 import { formatClock, formatDate, useApp, type Observation, type Route } from "../store";
 import { screenIndex } from "../screenIndex";
 import { fuentesGuias } from "../guia";
-import { Illustration, Photo, SectionHead, Segmented, Sheet, TopBar, TrailMap } from "../ui";
+import { cerrarSesion, eliminarCuenta, mensajeError, useUsuario } from "../cuenta";
+import { VERSION_APP } from "../sync";
+import { Illustration, Photo, Segmented, Sheet, TopBar, TrailMap } from "../ui";
 
 const statusLabel: Record<Observation["status"], string> = { validada: "Validada", confirmada: "Confirmada", "sin-confirmar": "Por confirmar", corregida: "Corregida por ti", descartada: "IA descartada" };
 const statusTone: Record<Observation["status"], string> = { validada: "ok", confirmada: "info", "sin-confirmar": "warn", corregida: "info", descartada: "warn" };
@@ -119,7 +121,7 @@ export function ObservationScreen({ id }: { id: string }) {
           <div><span>Individuos</span><strong>{o.count}</strong></div>
           <div><span>Estado</span><strong>{o.behavior}</strong></div>
           <div><span>Ubicación</span><strong>{o.approx ? "Aproximada (1 km)" : "Exacta · GPS"}</strong></div>
-          <div><span>Compartir</span><strong>{o.shared === false ? "Privado" : "Con ciencia al sincronizar"}</strong></div>
+          <div><span>Compartir</span><strong>{o.envio === "en-cola" ? "Compartido (solo el punto)" : o.shared === false ? "Privado" : "Solo en este teléfono"}</strong></div>
         </div>
         {o.notes && <p className="note-box">“{o.notes}”</p>}
         <button className="btn btn--ghost" onClick={() => push({ name: "species", id: s.id })}>Ver ficha de la especie</button>
@@ -129,7 +131,7 @@ export function ObservationScreen({ id }: { id: string }) {
         <div className="dialog">
           <Illustration tone="orange"><Trash2 size={28} /></Illustration>
           <h3>¿Eliminar avistamiento?</h3>
-          <p>Se borrará de tu bitácora en este teléfono.</p>
+          <p>Se borrará de tu bitácora en este teléfono. Si ya lo compartiste, el punto se mantiene en la base científica.</p>
           <button className="btn btn--danger" onClick={() => {
             update((st) => ({ ...st, observations: st.observations.filter((x) => x.id !== id) }));
             notify("Avistamiento eliminado");
@@ -142,35 +144,27 @@ export function ObservationScreen({ id }: { id: string }) {
   );
 }
 
-function syncNow(update: ReturnType<typeof useApp>["update"]) {
-  update((s) => ({
-    ...s,
-    routes: s.routes.map((r) => (r.state === "en-cola" ? { ...r, state: "publicada" } : r)),
-    observations: s.observations.map((o) => (o.status === "confirmada" && o.shared !== false ? { ...o, status: "validada" } : o)),
-  }));
-}
-
 export function Profile() {
-  const { state, push, online, update, notify } = useApp();
+  const { state, push, online } = useApp();
+  const usuario = useUsuario();
   const km = state.routes.reduce((n, r) => n + r.km, 0);
-  const queued = state.routes.filter((r) => r.state !== "publicada").length + state.observations.filter((o) => o.status === "confirmada").length;
-  const menu: { icon: typeof Star; label: string; sub?: string; route: Route }[] = [
+  const compartidos = state.observations.filter((o) => o.envio === "en-cola").length;
+  const menu: { icon: typeof Settings; label: string; sub?: string; route: Route }[] = [
     { icon: RouteIcon, label: "Recorridos guardados", sub: `${state.routes.filter((r) => r.state === "local").length} sin publicar`, route: { name: "saved" } },
-    { icon: ImageIcon, label: "Fotos destacadas", route: { name: "highlights" } },
-    { icon: Crown, label: "Ranking", route: { name: "ranking" } },
     { icon: HardDrive, label: "Mis guías offline", route: { name: "downloads" } },
-    { icon: Users, label: "Colaboradores", route: { name: "collaborators" } },
+    { icon: BookMarked, label: "Fuentes y créditos", route: { name: "sources" } },
     { icon: Settings, label: "Ajustes", route: { name: "settings" } },
   ];
+  const nombre = state.userName || usuario?.displayName || "Observador";
   return (
     <div className="screen has-tabs">
-      <TopBar title="Perfil" right={<button className="round-btn" onClick={() => push({ name: "ranking" })} aria-label="Ranking"><Crown size={18} /></button>} />
+      <TopBar title="Perfil" />
       <main className="pad">
         <section className="profile-card">
-          <span className="avatar">{state.userName.slice(0, 1).toUpperCase()}</span>
+          <span className="avatar">{nombre.slice(0, 1).toUpperCase()}</span>
           <div>
-            <h1>{state.userName}</h1>
-            <p>Observador de la Patagonia · nivel 3</p>
+            <h1>{nombre}</h1>
+            <p>{usuario?.email ?? "Ciencia ciudadana en la Patagonia"}</p>
           </div>
         </section>
         <div className="stat-row stat-row--4">
@@ -183,11 +177,12 @@ export function Profile() {
           {online ? <Wifi size={20} /> : <WifiOff size={20} />}
           <span>
             <strong>{online ? "Con conexión" : "Sin señal"}</strong>
-            <small>{queued ? `${queued} elemento${queued > 1 ? "s" : ""} esperando sincronización` : "Todo sincronizado"}</small>
+            <small>
+              {compartidos
+                ? `${compartidos} avistamiento${compartidos > 1 ? "s" : ""} compartido${compartidos > 1 ? "s" : ""}. ${online ? "Se envían solos." : "Se enviarán cuando vuelva la señal."}`
+                : "Tus avistamientos en los parques se comparten solos cuando hay señal."}
+            </small>
           </span>
-          {online && queued > 0 && (
-            <button className="btn btn--sm btn--primary" onClick={() => { syncNow(update); notify("Sincronización completa"); }}><RefreshCw size={15} /> Sincronizar</button>
-          )}
         </div>
         <div className="menu">
           {menu.map(({ icon: Icon, label, sub, route }) => (
@@ -285,98 +280,32 @@ export function Publish({ id }: { id: string }) {
   );
 }
 
-export function Ranking() {
-  const { state } = useApp();
-  const mine = state.observations.filter((o) => o.status === "validada").length + 120;
-  const list = [...ranking, { name: `${state.userName} (tú)`, count: mine, me: true }].sort((a, b) => b.count - a.count);
-  return (
-    <div className="screen has-tabs">
-      <TopBar title="Ranking" sub="Se actualiza al sincronizar" />
-      <main className="pad">
-        <div className="rank-hero">
-          <Crown size={34} />
-          <p>Por avistamientos validados, no por cantidad de fotos. La calidad de los datos es lo que más ayuda.</p>
-        </div>
-        <div className="list-card">
-          {list.map((u, i) => (
-            <div key={u.name} className={`rank-row ${"me" in u ? "is-me" : ""}`}>
-              <b className={i < 3 ? `medal medal--${i + 1}` : "medal"}>{i + 1}</b>
-              <span className="avatar avatar--sm">{u.name.slice(0, 1)}</span>
-              <strong>{u.name}</strong>
-              <small>{u.count} validados</small>
-            </div>
-          ))}
-        </div>
-      </main>
-    </div>
-  );
-}
-
-export function Highlights() {
-  const { state, push } = useApp();
-  const mine = [...state.observations].sort((a, b) => b.confidence - a.confidence).slice(0, 6);
-  return (
-    <div className="screen has-tabs">
-      <TopBar title="Fotos destacadas" />
-      <main className="pad">
-        <SectionHead title="Tus mejores fotos" />
-        <div className="photo-grid">
-          {mine.map((o) => (
-            <button key={o.id} onClick={() => push({ name: "observation", id: o.id })}>
-              <Photo img={getSpecies(o.speciesId).img} src={o.photo} className="photo-grid__img"><span>{getSpecies(o.speciesId).name}</span></Photo>
-            </button>
-          ))}
-        </div>
-        <SectionHead eyebrow="Descargadas con tu guía" title="De la comunidad" />
-        <div className="photo-grid">
-          {[...allSpecies].reverse().slice(0, 9).map((s, i) => (
-            <button key={s.id} onClick={() => push({ name: "species", id: s.id })}>
-              <Photo img={s.img} className="photo-grid__img"><span>{ranking[i % ranking.length].name}</span></Photo>
-            </button>
-          ))}
-        </div>
-      </main>
-    </div>
-  );
-}
-
-export function Collaborators() {
-  const [soon, setSoon] = useState(false);
-  return (
-    <div className="screen has-tabs">
-      <TopBar title="Colaboradores" />
-      <main className="pad">
-        <div className="rank-hero">
-          <HandHeart size={32} />
-          <p>Esto no sería posible sin ustedes. ¡Muchas gracias!</p>
-        </div>
-        <div className="collab-grid">
-          {collaborators.map((c) => (
-            <div key={c.name} className="collab">
-              <span>{c.name.split(" ").filter((w) => w.length > 2).map((w) => w[0]).join("").slice(0, 3)}</span>
-              <strong>{c.name}</strong>
-              <small>{c.role}</small>
-            </div>
-          ))}
-        </div>
-        <button className="btn btn--primary" onClick={() => setSoon(true)}><Globe size={17} /> Sitio web</button>
-        <button className="btn btn--ghost" onClick={() => setSoon(true)}><HandHeart size={17} /> Donar al proyecto</button>
-      </main>
-      <Sheet open={soon} onClose={() => setSoon(false)} tone="center">
-        <div className="dialog">
-          <Illustration tone="orange"><Bug size={28} /></Illustration>
-          <h3>Próximamente</h3>
-          <p>Estamos trabajando para habilitar esta sección. Necesitará conexión a internet.</p>
-          <button className="btn btn--primary" onClick={() => setSoon(false)}>Aceptar</button>
-        </div>
-      </Sheet>
-    </div>
-  );
-}
-
 export function SettingsScreen({ onOpen }: { onOpen: (r: Route) => void }) {
-  const { state, update, push, reset } = useApp();
+  const { state, update, push, reset, notify } = useApp();
+  const usuario = useUsuario();
   const [devOpen, setDevOpen] = useState(false);
+  const [delOpen, setDelOpen] = useState(false);
+  const [delBusy, setDelBusy] = useState(false);
+  const [delError, setDelError] = useState("");
+  const salir = async () => {
+    await cerrarSesion();
+    reset({ name: "login" });
+  };
+  const eliminar = async () => {
+    setDelBusy(true);
+    setDelError("");
+    try {
+      await eliminarCuenta();
+      update((s) => ({ ...s, userName: "", observations: [], routes: [], active: null }));
+      setDelOpen(false);
+      notify("Tu cuenta fue eliminada");
+      reset({ name: "login" });
+    } catch (e) {
+      setDelError(mensajeError(e));
+    } finally {
+      setDelBusy(false);
+    }
+  };
   return (
     <div className="screen has-tabs">
       <TopBar title="Ajustes" />
@@ -406,27 +335,40 @@ export function SettingsScreen({ onOpen }: { onOpen: (r: Route) => void }) {
             <span><strong>Fuentes y créditos</strong><small>Bibliografía, datos y autores de las fotos</small></span>
             <ChevronRight size={18} className="muted" />
           </button>
-          <button onClick={() => setDevOpen(true)}>
-            <span className="qi qi--sand"><Code2 size={18} /></span>
-            <span><strong>Mapa de pantallas</strong><small>Para revisión del desarrollador</small></span>
+          {import.meta.env.DEV && (
+            <button onClick={() => setDevOpen(true)}>
+              <span className="qi qi--sand"><Code2 size={18} /></span>
+              <span><strong>Mapa de pantallas</strong><small>Para revisión del desarrollador</small></span>
+              <ChevronRight size={18} className="muted" />
+            </button>
+          )}
+          <a href={`${import.meta.env.BASE_URL}privacidad.html`}>
+            <span className="qi qi--green"><ShieldCheck size={18} /></span>
+            <span><strong>Política de privacidad</strong><small>Qué datos se comparten y para qué</small></span>
             <ChevronRight size={18} className="muted" />
-          </button>
-          <a href={`${import.meta.env.BASE_URL}downloads/trail-scanner-codigo.zip`} download>
-            <span className="qi qi--sand"><Download size={18} /></span>
-            <span><strong>Descargar código (ZIP)</strong><small>Para el desarrollador</small></span>
           </a>
-          <button onClick={() => { localStorage.removeItem("elun-state-v1"); location.reload(); }}>
-            <span className="qi qi--sand"><RotateCcw size={18} /></span>
-            <span><strong>Restablecer datos de prueba</strong><small>Vuelve al estado inicial</small></span>
-          </button>
-          <button onClick={() => { update((s) => ({ ...s, onboarded: false })); reset({ name: "splash" }); }}>
+          <button onClick={salir}>
             <span className="qi qi--sand"><LogOut size={18} /></span>
-            <span><strong>Cerrar sesión</strong></span>
+            <span><strong>Cerrar sesión</strong><small>{usuario?.email ?? ""}</small></span>
+          </button>
+          <button onClick={() => { setDelError(""); setDelOpen(true); }}>
+            <span className="qi qi--sand"><UserX size={18} /></span>
+            <span><strong>Eliminar mi cuenta</strong><small>Tus avistamientos quedan anónimos</small></span>
           </button>
         </div>
-        <p className="muted small center">Trail Scanner · prototipo 0.1 · funciona sin conexión</p>
+        <p className="muted small center">Trail Scanner {VERSION_APP} · Estepa Labs · funciona sin conexión</p>
         <p className="muted small center">Senderos de parques nacionales: © colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> (ODbL)</p>
       </main>
+      <Sheet open={delOpen} onClose={() => setDelOpen(false)} tone="center">
+        <div className="dialog">
+          <Illustration tone="orange"><UserX size={28} /></Illustration>
+          <h3>¿Eliminar tu cuenta?</h3>
+          <p>Se borra tu cuenta y tu perfil. Los puntos que compartiste quedan en la base científica sin ningún dato tuyo. Tu bitácora de este teléfono también se borra. No se puede deshacer.</p>
+          {delError && <p className="start__error">{delError}</p>}
+          <button className="btn btn--danger" onClick={eliminar} disabled={delBusy}>{delBusy ? "Eliminando…" : "Eliminar cuenta"}</button>
+          <button className="btn btn--ghost" onClick={() => setDelOpen(false)}>Cancelar</button>
+        </div>
+      </Sheet>
       <Sheet open={devOpen} onClose={() => setDevOpen(false)} title="Todas las pantallas">
         <div className="screen-index">
           {screenIndex.map((g) => (

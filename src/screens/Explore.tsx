@@ -69,7 +69,7 @@ export function Home() {
         <section className="greet">
           <div>
             <p className="eyebrow">Guía de campo offline</p>
-            <h1>{greet}, {state.userName}</h1>
+            <h1>{state.userName ? `${greet}, ${state.userName}` : greet}</h1>
           </div>
           <span className="weather"><CloudSun size={18} /> 8°</span>
         </section>

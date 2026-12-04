@@ -5,11 +5,11 @@ import { screenIndex } from "./screenIndex";
 import { AppProvider, useApp, type Route } from "./store";
 import { isStandalone } from "./pwa";
 import { TabBar, withTabs } from "./ui";
-import { Language, Login, Logo, Permissions, Splash } from "./screens/Start";
+import { Consent, Language, Login, Logo, Permissions, Splash } from "./screens/Start";
 import { Downloads, Explore, Home, ParkScreen } from "./screens/Explore";
 import { Guide, SpeciesScreen, TrailScreen } from "./screens/Trail";
 import { CameraScreen, Result, Sighting, Summary, Tracking } from "./screens/Field";
-import { Collaborators, Highlights, Journal, ObservationScreen, Profile, Publish, Ranking, Saved, SettingsScreen, Sources } from "./screens/Me";
+import { Journal, ObservationScreen, Profile, Publish, Saved, SettingsScreen, Sources } from "./screens/Me";
 
 /** Jumps straight to any screen, preparing the demo state it needs (developer review). */
 function useOpenScreen() {
@@ -21,7 +21,7 @@ function useOpenScreen() {
     if ((r.name === "result" || r.name === "sighting") && !capture) {
       setCapture({ candidates: [{ id: "orq-porcelana", score: 0.91, source: "detector" }, { id: "orq-verde-limon", score: 0.05, source: "similitud" }, { id: "blanquita", score: 0.02, source: "similitud" }] });
     }
-    if (["splash", "language", "login", "permissions", "home"].includes(r.name)) reset(r);
+    if (["splash", "language", "login", "consent", "permissions", "home"].includes(r.name)) reset(r);
     else {
       reset({ name: "home" });
       push(r);
@@ -36,6 +36,7 @@ function CurrentScreen() {
     case "splash": return <Splash />;
     case "language": return <Language />;
     case "login": return <Login />;
+    case "consent": return <Consent />;
     case "permissions": return <Permissions />;
     case "home": return <Home />;
     case "explore": return <Explore key={route.view ?? "Lista"} view={route.view} />;
@@ -54,9 +55,6 @@ function CurrentScreen() {
     case "profile": return <Profile />;
     case "saved": return <Saved />;
     case "publish": return <Publish id={route.id} />;
-    case "ranking": return <Ranking />;
-    case "highlights": return <Highlights />;
-    case "collaborators": return <Collaborators />;
     case "settings": return <SettingsScreen onOpen={open} />;
     case "sources": return <Sources />;
   }

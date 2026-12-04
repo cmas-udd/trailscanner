@@ -1,1 +1,9 @@
 __pycache__/
+node_modules/
+dist/
+# Configuración y llaves privadas: van como secretos de GitHub, nunca al repo
+android/app/google-services.json
+ios/App/App/GoogleService-Info.plist
+*.jks
+*.keystore
+keystore.properties
