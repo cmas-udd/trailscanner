@@ -12,6 +12,8 @@ Pasos:
               (data/inat/senderos/<parque>.geojson) y genera:
                 - data/inat/<parque>/especies_por_sendero.json (para la app)
                 - data/inat/<parque>/revision.csv (para que el equipo revise)
+  app         Arma lo que lee la app: public/data/guia/<parque>.json y las fotos
+              (achicadas a 480 px) en public/data/guia/fotos/<parque>/.
 
 Uso:
   python3 scripts/inat/especies_senderos.py todo --parque torres-del-paine
@@ -20,9 +22,9 @@ Reglas (se pueden ajustar con las opciones):
   - Una observación es "del sendero" si está a --buffer metros o menos del trazado
     (300 m). Si el sendero tiene menos de --minimo observaciones, se amplía a
     --buffer-amplio (1000 m) y queda marcado.
-  - Las observaciones con ubicación difuminada (especies sensibles) no se
-    asignan a senderos; la especie queda en la lista del parque marcada como
-    sensible.
+  - Las observaciones con ubicación difuminada no se asignan a senderos. Una
+    especie es sensible si iNaturalist difumina el 80 % o más de sus
+    observaciones, o si está amenazada.
   - Frecuencia: Frecuente si está en el 20 % de especies más observadas del
     sendero (con al menos 5 observaciones); Rara si tiene 1 o 2; Estacional si es
     planta y el 80 % de sus observaciones cae en 3 meses; Posible el resto.
@@ -361,7 +363,13 @@ def construir(parque: str, buffer_m: float, buffer_amplio_m: float, minimo: int)
     por_taxon = defaultdict(list)
     for o in obs:
         por_taxon[o["taxon"]].append(o)
-    sensibles = {t for t, lista in por_taxon.items() if any(o["difuminada"] for o in lista) or tax.get(str(t), {}).get("amenazada")}
+    # Sensible: iNaturalist difumina casi todas sus observaciones (por la especie, no por decisión de
+    # cada usuario) o la especie está amenazada.
+    sensibles = {
+        t
+        for t, lista in por_taxon.items()
+        if sum(o["difuminada"] for o in lista) >= 0.8 * len(lista) or tax.get(str(t), {}).get("amenazada")
+    }
 
     resultado = {
         "parque": parque,
@@ -428,9 +436,126 @@ def construir(parque: str, buffer_m: float, buffer_amplio_m: float, minimo: int)
     print(f"Parque: {len(resultado['parque_especies'])} especies, {len(sensibles)} sensibles, {faltan} sin foto utilizable.")
 
 
+def _slug(texto: str) -> str:
+    texto = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", texto).strip("-")
+
+
+def _bajar_foto(url: str, destino: Path, lado: int = 480) -> bool:
+    """Baja una foto y la achica a `lado` px por el lado mayor (si Pillow está instalado)."""
+    if destino.exists():
+        return True
+    if "res.cloudinary.com" in url and "/upload/" in url:
+        url = url.replace("/upload/", f"/upload/c_limit,w_{lado},h_{lado}/", 1)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENTE}), timeout=60) as r:
+            datos = r.read()
+    except (urllib.error.URLError, TimeoutError) as e:
+        print(f"    no se pudo bajar {url}: {e}")
+        return False
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        from io import BytesIO
+
+        from PIL import Image
+
+        img = Image.open(BytesIO(datos)).convert("RGB")
+        img.thumbnail((lado, lado))
+        img.save(destino, "JPEG", quality=80, optimize=True, progressive=True)
+    except ImportError:
+        destino.write_bytes(datos)
+    time.sleep(0.5)
+    return True
+
+
+def _ruta_svg(segmentos: list[list[list[float]]], ancho: int = 360, alto: int = 200, margen: int = 22) -> tuple[str, list[float]]:
+    """Proyecta el trazado al lienzo del mapa de la app (360 x 200) y devuelve el path SVG."""
+    pts = [p for s in segmentos for p in s]
+    lat0 = sum(p[1] for p in pts) / len(pts)
+    kx = math.cos(math.radians(lat0))
+    xs = [p[0] * kx for p in pts]
+    ys = [p[1] for p in pts]
+    escala = min((ancho - 2 * margen) / ((max(xs) - min(xs)) or 1e-9), (alto - 2 * margen) / ((max(ys) - min(ys)) or 1e-9))
+    dx = (ancho - (max(xs) - min(xs)) * escala) / 2
+    dy = (alto - (max(ys) - min(ys)) * escala) / 2
+    partes = []
+    for s in segmentos:
+        coords = [((lon * kx - min(xs)) * escala + dx, (max(ys) - lat) * escala + dy) for lon, lat in s]
+        partes.append("M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in coords))
+    inicio = segmentos[0][0]
+    return " ".join(partes), [round(inicio[1], 5), round(inicio[0], 5)]
+
+
+def exportar_app(parque: str) -> None:
+    """Guía compacta para la app más las fotos locales, para que funcione sin señal."""
+    datos = json.loads((INAT / parque / "especies_por_sendero.json").read_text(encoding="utf-8"))
+    obs = leer_observaciones(parque)
+    meses_parque = defaultdict(Counter)
+    for o in obs:
+        if o["mes"]:
+            meses_parque[o["taxon"]][o["mes"]] += 1
+    trazados = {f["properties"]["id"]: f for f in leer_senderos(parque)}
+    destino = RAIZ / "public" / "data" / "guia"
+    fotos = destino / "fotos" / parque
+    ids = {}
+    especies = []
+    for e in datos["parque_especies"]:
+        if e["grupo"] not in ("Flora", "Fauna", "Fungi"):
+            continue
+        sid = e["id_app"] or _slug(e["cientifico"])
+        ids[e["taxon_id"]] = sid
+        foto = None
+        f = e.get("foto") or {}
+        if e["origen_foto"] == "app":
+            foto = {"archivo": f["archivo"]}
+        elif f.get("url"):
+            archivo = fotos / f"{sid}.jpg"
+            if _bajar_foto(f["url"], archivo):
+                credito = "Equipo Trail Scanner" if e["origen_foto"] == "equipo" else f"{f.get('autor') or 'Autor en iNaturalist'} · {f['licencia']} · iNaturalist"
+                foto = {"archivo": str(archivo.relative_to(RAIZ / "public")), "credito": credito}
+        conteo = meses_parque[e["taxon_id"]]
+        total = sum(conteo.values())
+        especies.append(
+            {
+                "id": sid,
+                "n": e["comun"] or e["cientifico"],
+                "s": e["cientifico"],
+                "g": e["grupo"],
+                "k": e["tipo"],
+                "obs": e["observaciones"],
+                "sens": e["sensible"],
+                "m": [m for m in range(1, 13) if conteo.get(m, 0) >= max(1, 0.05 * total)],
+                **({"foto": foto} if foto else {}),
+            }
+        )
+    senderos = []
+    for s in datos["senderos"]:
+        lista = [[ids[e["taxon_id"]], e["frecuencia"]] for e in s["especies"] if e["taxon_id"] in ids]
+        sendero = {"id": s["id_app"] or s["id"], "nombre": s["nombre"], "km": s["km"], "observaciones": s["observaciones"], "especies": lista}
+        if not s["id_app"]:
+            path, inicio = _ruta_svg(trazados[s["id"]]["geometry"]["coordinates"])
+            km = s["km"] or 0
+            sendero.update(
+                {
+                    "nuevo": True,
+                    "path": path,
+                    "inicio": inicio,
+                    "horas": round(km / 2.5 + 0.25, 1),
+                    "dificultad": "Fácil" if km < 4 else "Moderado" if km < 10 else "Difícil",
+                }
+            )
+        senderos.append(sendero)
+    destino.mkdir(parents=True, exist_ok=True)
+    salida = {"parque": parque, "fuente": datos["fuente"], "especies": especies, "senderos": senderos}
+    (destino / f"{parque}.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    con_foto = sum(1 for e in especies if "foto" in e)
+    peso = sum(f.stat().st_size for f in fotos.glob("*.jpg")) if fotos.exists() else 0
+    print(f"Guía de la app: {len(especies)} especies ({con_foto} con foto, {peso / 1e6:.1f} MB de fotos), {len(senderos)} senderos.")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("paso", choices=["descargar", "taxones", "construir", "todo"])
+    ap.add_argument("paso", choices=["descargar", "taxones", "construir", "app", "todo"])
     ap.add_argument("--parque", default="torres-del-paine")
     ap.add_argument("--buffer", type=float, default=300)
     ap.add_argument("--buffer-amplio", type=float, default=1000)
@@ -442,6 +567,8 @@ def main() -> int:
         taxones(a.parque)
     if a.paso in ("construir", "todo"):
         construir(a.parque, a.buffer, a.buffer_amplio, a.minimo)
+    if a.paso in ("app", "todo"):
+        exportar_app(a.parque)
     return 0
 
 

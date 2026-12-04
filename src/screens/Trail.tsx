@@ -56,7 +56,7 @@ export function TrailScreen({ id }: { id: string }) {
           <span><RouteIcon size={17} /><strong>{trail.km.toLocaleString("es-CL")} km</strong><small>Distancia</small></span>
           <span><Timer size={17} /><strong>{formatDuration(trail.hours)}</strong><small>Duración</small></span>
           <span><Mountain size={17} /><strong>{trail.difficulty}</strong><small>Dificultad</small></span>
-          <span><Footprints size={17} /><strong>{trail.climb} m</strong><small>Desnivel</small></span>
+          <span><Footprints size={17} /><strong>{trail.climb == null ? "s/d" : `${trail.climb} m`}</strong><small>Desnivel</small></span>
         </div>
 
         <div className="map-card">
@@ -188,6 +188,7 @@ export function SpeciesScreen({ id, trailId }: { id: string; trailId?: string })
           </div>
           <h1>{s.name}</h1>
           <em>{s.scientific}</em>
+          {"credit" in s.img && s.img.credit && <p className="photo-credit">Foto: {s.img.credit}</p>}
           {count > 0 && <p className="seen-line"><Check size={14} /> La has observado {count} {count === 1 ? "vez" : "veces"}</p>}
         </div>
 
@@ -200,15 +201,21 @@ export function SpeciesScreen({ id, trailId }: { id: string; trailId?: string })
 
         <p className="body-text">{s.summary}</p>
 
-        <SectionHead title="Cómo reconocerla" />
-        <ul className="features">
-          {s.features.map((f, i) => <li key={f}><span>{i + 1}</span>{f}</li>)}
-        </ul>
+        {s.features.length > 0 && (
+          <>
+            <SectionHead title="Cómo reconocerla" />
+            <ul className="features">
+              {s.features.map((f, i) => <li key={f}><span>{i + 1}</span>{f}</li>)}
+            </ul>
+          </>
+        )}
 
-        <div className="facts">
-          <div><Trees size={17} /><small>Hábitat</small><strong>{s.habitat}</strong></div>
-          <div><Ruler size={17} /><small>Tamaño</small><strong>{s.size}</strong></div>
-        </div>
+        {(s.habitat || s.size) && (
+          <div className="facts">
+            <div><Trees size={17} /><small>Hábitat</small><strong>{s.habitat || "Por completar"}</strong></div>
+            <div><Ruler size={17} /><small>Tamaño</small><strong>{s.size || "Por completar"}</strong></div>
+          </div>
+        )}
 
         <SectionHead title="Cuándo observarla" />
         <div className="months">

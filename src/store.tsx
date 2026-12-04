@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { getTrail } from "./data";
+import { archivosGuia } from "./guia";
 
 export type Route =
   | { name: "splash" } | { name: "language" } | { name: "login" } | { name: "permissions" }
@@ -195,6 +196,35 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const download = useCallback((parkId: string) => {
     let value = 0;
     setProgress((p) => ({ ...p, [parkId]: 0 }));
+    const files = archivosGuia(parkId);
+    if (files.length > 0) {
+      // Guía real: cada archivo pasa por el service worker, que lo guarda para usarlo sin señal.
+      (async () => {
+        let done = 0;
+        let failed = 0;
+        const queue = [...files];
+        const worker = async () => {
+          for (let file = queue.shift(); file; file = queue.shift()) {
+            try {
+              const res = await fetch(file);
+              if (!res.ok) failed++;
+            } catch {
+              failed++;
+            }
+            done++;
+            setProgress((p) => ({ ...p, [parkId]: done / files.length }));
+          }
+        };
+        await Promise.all(Array.from({ length: 6 }, worker));
+        setProgress((p) => {
+          const next = { ...p };
+          delete next[parkId];
+          return next;
+        });
+        if (failed < files.length) setState((s) => ({ ...s, downloads: { ...s.downloads, [parkId]: true } }));
+      })();
+      return;
+    }
     const timer = window.setInterval(() => {
       value = Math.min(1, value + 0.04 + Math.random() * 0.05);
       setProgress((p) => ({ ...p, [parkId]: value }));

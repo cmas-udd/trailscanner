@@ -20,7 +20,7 @@ Listas de especies de cada sendero armadas con observaciones de [iNaturalist](ht
 El workflow **Especies por sendero (iNaturalist)** lo corre solo cuando cambia el script, un trazado o las fotos del equipo, y deja el resultado en la misma rama.
 
 - Una observación cuenta para un sendero si está a 300 m o menos del trazado. Si el sendero tiene menos de 30 observaciones, se amplía a 1 km y queda anotado en `buffer_usado_m`.
-- Las observaciones con ubicación difuminada (especies sensibles o amenazadas) no se asignan a senderos. La especie aparece en la lista del parque marcada como sensible.
+- Las observaciones con ubicación difuminada no se asignan a senderos. Una especie queda como sensible si iNaturalist difumina el 80 % o más de sus observaciones (lo hace con especies amenazadas o perseguidas) o si está amenazada.
 - Frecuencia: **Frecuente** si está en el 20 % de especies más observadas del sendero (mínimo 5 observaciones); **Rara** con 1 o 2; **Estacional** si es planta y el 80 % de sus observaciones cae en 3 meses; **Posible** el resto. En iNaturalist casi todas las observaciones son de verano porque es cuando hay visitantes, así que los meses indican cuándo se ha visto, no cuándo existe.
 - Foto: primero la del equipo, después la que ya tiene la app y por último la foto por defecto de la especie en iNaturalist si su licencia es CC0, CC BY o CC BY-NC. Las CC BY-NC sirven mientras la app sea gratuita; si en algún momento se cobra, hay que reemplazarlas (`origen_foto = inaturalist-nc`).
 

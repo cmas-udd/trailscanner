@@ -73,6 +73,8 @@ function elunPwaPrecache(): Plugin {
           // Park trail files are cached one park at a time when the user downloads that guide;
           // only their index ships with the app.
           if (prefix === 'data/parques/' && rel !== 'data/parques/index.json') continue
+          // Field guide photos are saved when the user downloads that park's guide.
+          if (rel === 'data/guia/fotos') continue
           if (entry.isDirectory()) walk(path.join(dir, entry.name), rel + '/')
           else if (rel !== 'sw.js') files.add(rel)
         }

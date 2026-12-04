@@ -5,7 +5,7 @@ const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`;
 export type Group = "Fauna" | "Flora" | "Fungi";
 export type Freq = "Frecuente" | "Posible" | "Estacional" | "Rara";
 /** Solo fotos propias del proyecto. Si una especie aun no tiene foto se muestra un icono de Elun. */
-export type Img = { file: string } | { icon: Group };
+export type Img = { file: string; credit?: string } | { icon: Group };
 
 /** Fotos de terreno del proyecto (public/assets/species), generadas con scripts/build_assets.py. */
 export const speciesPhoto = (id: string): Img => ({ file: asset(`species/${id}.jpg`) });
@@ -180,7 +180,8 @@ export type Trail = {
   km: number;
   hours: number;
   difficulty: "Fácil" | "Moderado" | "Difícil";
-  climb: number;
+  /** Desnivel en metros; null si aún no se conoce. */
+  climb: number | null;
   habitats: string[];
   description: string;
   path: string;
