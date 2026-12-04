@@ -1,0 +1,2073 @@
+{
+ "fuente": "Domínguez, E. (2012). Flora Nativa Torres del Paine. Ocho Libros Editores. ISBN 978-956-335-103-3.",
+ "nota": "Solo datos (familia, forma de vida, meses de floración y fructificación, altura máxima, ambientes y endemismo) extraídos de las fichas del libro. No incluye textos ni fotografías del libro, que tienen derechos reservados.",
+ "especies": [
+  {
+   "cientifico": "Bolax gummifera",
+   "comun": "llareta austral",
+   "familia": "Apiaceae",
+   "forma": "Planta en cojín",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "80 cm",
+   "ambientes": [
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Mulinum spinosum",
+   "comun": "mata barrosa",
+   "familia": "Apiaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    1
+   ],
+   "fructifica": [
+    2,
+    3
+   ],
+   "altura": "1 m",
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Baccharis nivalis",
+   "comun": "bacaris enano",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Baccharis patagonica",
+   "comun": "bacaris",
+   "familia": "Asteraceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "fructifica": [],
+   "altura": null,
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Chiliotrichum diffusum",
+   "comun": "romerillo",
+   "familia": "Asteraceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Hypochaeris incana",
+   "comun": "blanquita",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    2
+   ],
+   "fructifica": [
+    3,
+    4
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Leucheria purpurea",
+   "comun": "purpúrea",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "fructifica": [
+    3,
+    4
+   ],
+   "altura": "15 cm",
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Alta montaña"
+   ],
+   "endemica": true
+  },
+  {
+   "cientifico": "Nardophyllum bryoides",
+   "comun": "nardófilo",
+   "familia": "Asteraceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    2,
+    3
+   ],
+   "altura": "10 cm",
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": true
+  },
+  {
+   "cientifico": "Nassauvia glomerulosa",
+   "comun": "nasauvia de la estepa",
+   "familia": "Asteraceae",
+   "forma": "Planta en cojín",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "5 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Nassauvia magellanica",
+   "comun": "nasauvia chocolate",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    2,
+    3
+   ],
+   "altura": null,
+   "ambientes": [
+    "Roquerío"
+   ],
+   "endemica": true
+  },
+  {
+   "cientifico": "Perezia magellanica",
+   "comun": "perezia de la turbera",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Perezia pilifera",
+   "comun": "clarinete",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "5 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Perezia recurvata",
+   "comun": "estrellita",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    1,
+    2
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Senecio argyreus",
+   "comun": "rayo de sol",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Senecio trifurcatus",
+   "comun": "copos de nieve",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Taraxacum gilliesii",
+   "comun": "diente de león nativo",
+   "familia": "Asteraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Raukaua laetevirens",
+   "comun": "sauco del diablo, sauco cimarrón",
+   "familia": "Araliaceae",
+   "forma": "Árbol",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "6 m",
+   "ambientes": [
+    "Bosque",
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Berberis empetrifolia",
+   "comun": "calafate enano",
+   "familia": "Berberidaceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    1,
+    2
+   ],
+   "altura": "15 cm",
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Berberis ilicifolia",
+   "comun": "michay",
+   "familia": "Berberidaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    1,
+    2
+   ],
+   "altura": "2 m",
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Berberis microphylla",
+   "comun": "calafate",
+   "familia": "Berberidaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12,
+    1,
+    3
+   ],
+   "fructifica": [],
+   "altura": "1,5 m",
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Calceolaria biflora",
+   "comun": "capachito",
+   "familia": "Calceolariaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "40 cm",
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Calceolaria polyrrhiza",
+   "comun": "falso zapatito de la virgen",
+   "familia": "Calceolariaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Calceolaria tenella",
+   "comun": "capachito enano",
+   "familia": "Calceolariaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Roquerío",
+    "Orilla de lagos y ríos"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Calceolaria uniflora",
+   "comun": "zapatito de la virgen",
+   "familia": "Calceolariaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    1,
+    4
+   ],
+   "altura": "28 cm",
+   "ambientes": [
+    "Estepa",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Silene magellanica",
+   "comun": "solene",
+   "familia": "Caryophyllaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "28 cm",
+   "ambientes": [
+    "Estepa",
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Maytenus magellanica",
+   "comun": "leñadura o maitén",
+   "familia": "Celastraceae",
+   "forma": "Árbol",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "5 m",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Desfontainia fulgens",
+   "comun": "taique, muérdago austral",
+   "familia": "Desfontainiaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "2 m",
+   "ambientes": [
+    "Bosque",
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Donatia fascicularis",
+   "comun": "donatia",
+   "familia": "Donatiaceae",
+   "forma": "Planta en cojín",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Drosera uniflora",
+   "comun": "rocío del sol",
+   "familia": "Droseraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "2,5 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Empetrum rubrum",
+   "comun": "murtilla",
+   "familia": "Empetraceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    1,
+    2
+   ],
+   "altura": null,
+   "ambientes": [
+    "Bosque",
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Gaultheria antarctica",
+   "comun": "chaura de la turbera",
+   "familia": "Ericaceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false,
+   "revisar": "La descripción del PDF no calza con la forma de vida."
+  },
+  {
+   "cientifico": "Gaultheria mucronata",
+   "comun": "chaura",
+   "familia": "Ericaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    2,
+    3
+   ],
+   "altura": "2 m",
+   "ambientes": [
+    "Matorral",
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Gaultheria pumila",
+   "comun": "chaura de la montaña",
+   "familia": "Ericaceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "3 cm",
+   "ambientes": [
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Escallonia alpina",
+   "comun": "escalonia alpina",
+   "familia": "Escalloniaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "1,5 m",
+   "ambientes": [
+    "Matorral",
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Escallonia rubra",
+   "comun": "siete camisas",
+   "familia": "Escalloniaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "2 m",
+   "ambientes": [
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Escallonia serrata",
+   "comun": "serrata",
+   "familia": "Ericaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Roquerío",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Escallonia virgata",
+   "comun": "siete camisas blancas",
+   "familia": "Escalloniaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Adesmia boronioides",
+   "comun": "paramela",
+   "familia": "Fabaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    1,
+    2
+   ],
+   "altura": "1 m",
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Adesmia corymbosa",
+   "comun": "yramea",
+   "familia": "Fabaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    1,
+    2
+   ],
+   "altura": "5 cm",
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Adesmia lotoides",
+   "comun": "adesmia gris",
+   "familia": "Fabaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Adesmia pumila",
+   "comun": "chinita dorada",
+   "familia": "Fabaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Adesmia salicornioides",
+   "comun": "cuerno de cuero",
+   "familia": "Fabaceae",
+   "forma": "Planta en cojín",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": true
+  },
+  {
+   "cientifico": "Adesmia villosa",
+   "comun": "adesmia peluda",
+   "familia": "Fabaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "5 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Adesmia volckmannii",
+   "comun": "adesmia espinosa",
+   "familia": "Fabaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Anarthrophyllum desideratum",
+   "comun": "neneo macho o mataguanaco",
+   "familia": "Fabaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    10,
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Astragalus palenae",
+   "comun": "huesito o nuditos",
+   "familia": "Fabaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Lathyrus nervosus",
+   "comun": "arvejilla",
+   "familia": "Fabaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    2,
+    3
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Gunnera lobata",
+   "comun": "gunnera chica o de la turbera",
+   "familia": "Gunneraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "5 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Gunnera magellanica",
+   "comun": "frutilla del diablo",
+   "familia": "Gunneraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "12 cm",
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Phacelia secunda",
+   "comun": "hierba de la cuncuna",
+   "familia": "Hydrophyllaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "fructifica": [
+    2,
+    3,
+    4
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Roquerío",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Satureja darwinii",
+   "comun": "té pampa, tomillo",
+   "familia": "Labiatae",
+   "forma": "Arbusto enano",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "5 cm",
+   "ambientes": [
+    "Estepa",
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Scutellaria nummulariifolia",
+   "comun": "flor de la arena",
+   "familia": "Labiatae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Pinguicula antarctica",
+   "comun": "carnívora de turbera pulvinada",
+   "familia": "Lentibulariaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "10 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Misodendrum punctulatum",
+   "comun": "candelero chino",
+   "familia": "Misodendraceae",
+   "forma": "Planta hemiparásita",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Myrteola nummularia",
+   "comun": "té de turbera",
+   "familia": "Myrtaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Nothofagus antarctica",
+   "comun": "ñirre",
+   "familia": "Nothofagaceae",
+   "forma": "Árbol",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "15 m",
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Nothofagus betuloides",
+   "comun": "coigüe de magallanes o guindo",
+   "familia": "Nothofagaceae",
+   "forma": "Árbol",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "15 m",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Nothofagus pumilio",
+   "comun": "lenga o roble",
+   "familia": "Nothofagaceae",
+   "forma": "Árbol",
+   "florece": [
+    10,
+    11
+   ],
+   "fructifica": [
+    11,
+    12
+   ],
+   "altura": "15 m",
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Fuchsia magellanica",
+   "comun": "fuchsia, chilco o chilko",
+   "familia": "Onagraceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "4 m",
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Oenothera magellanica",
+   "comun": "don diego de la noche",
+   "familia": "Onagraceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12,
+    1
+   ],
+   "fructifica": [
+    2,
+    3
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Oxalis enneaphylla",
+   "comun": "ojo de agua",
+   "familia": "Oxalidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12,
+    1
+   ],
+   "fructifica": [
+    2,
+    3
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Plantago uniglumis",
+   "comun": "plantago de la estepa",
+   "familia": "Plantaginaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Armeria maritima",
+   "comun": "siempreviva",
+   "familia": "Hydrophyllaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11
+   ],
+   "fructifica": [
+    12
+   ],
+   "altura": "20 cm",
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Polygala darwiniana",
+   "comun": "arañita blanca",
+   "familia": "Polygalaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Primula magellanica",
+   "comun": "primula",
+   "familia": "Primulaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "40 cm",
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Samolus spathulatus",
+   "comun": "hierba de la vega",
+   "familia": "Primulaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Bosque",
+    "Mallín"
+   ],
+   "endemica": true
+  },
+  {
+   "cientifico": "Embothrium coccineum",
+   "comun": "ciruelillo o notro",
+   "familia": "Proteaceae",
+   "forma": "Árbol",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "10 m",
+   "ambientes": [
+    "Estepa",
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Lomatia ferruginea",
+   "comun": "fiunque",
+   "familia": "Proteaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Anemone multifida",
+   "comun": "flor del viento",
+   "familia": "Ranunculaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    1
+   ],
+   "fructifica": [
+    12,
+    3
+   ],
+   "altura": "30 cm",
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Caltha appendiculata",
+   "comun": "calta de turbera",
+   "familia": "Ranunculaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Caltha sagittata",
+   "comun": "calta de los mallines",
+   "familia": "Ranunculaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Ranunculus peduncularis",
+   "comun": "botón de oro o kiél (en lengua ona)",
+   "familia": "Ranunculaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "fructifica": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "altura": "55 cm",
+   "ambientes": [
+    "Bosque",
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Discaria chacaye",
+   "comun": "espino blanco",
+   "familia": "Rhamnaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Acaena integerrima",
+   "comun": "cadillo de la pampa",
+   "familia": "Rosaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Acaena pumila",
+   "comun": "cadillo de turbera",
+   "familia": "Rosaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Geum magellanicum",
+   "comun": "llalante",
+   "familia": "Rosaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12,
+    1
+   ],
+   "fructifica": [
+    1,
+    2,
+    3
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Matorral",
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Rubus geoides",
+   "comun": "frutilla silvestre",
+   "familia": "Rosaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Oreopolus glacialis",
+   "comun": "molinos de viento",
+   "familia": "Rubiaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Roquerío"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Arjona patagonica",
+   "comun": "téen (en lengua ona)",
+   "familia": "Santalaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "fructifica": [
+    12,
+    1,
+    2
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Myoschilos oblonga",
+   "comun": "orocoipo",
+   "familia": "Santalaceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "1 m",
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Nanodea muscosa",
+   "comun": "manzanilla de la turbera",
+   "familia": "Santalaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "8 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Saxifraga magellanica",
+   "comun": "saxifraga",
+   "familia": "Saxifragaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Roquerío",
+    "Alta montaña"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Phyllachne uliginosa",
+   "comun": "cojín blanco",
+   "familia": "Stylidiaceae",
+   "forma": "Planta en cojín",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Tribeles australis",
+   "comun": "tres puntas de turbera",
+   "familia": "Saxifragaceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "3 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Valeriana carnosa",
+   "comun": "siete males, nancú-lahuen o llanca-lahuen",
+   "familia": "Valerianaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "60 cm",
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Valeriana lapathifolia",
+   "comun": "guahuilque, valeriana del bosque",
+   "familia": "Valerianaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "40 cm",
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Junellia odonellii",
+   "comun": "estrellita",
+   "familia": "Verbenaceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Mulguraea tridens",
+   "comun": "mata negra",
+   "familia": "Verbenaceae",
+   "forma": "Arbusto alto",
+   "florece": [
+    1
+   ],
+   "fructifica": [
+    2
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa",
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Viola reichei",
+   "comun": "viola del bosque",
+   "familia": "Violaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Drimys winteri",
+   "comun": "canelo",
+   "familia": "Winteraceae",
+   "forma": "Árbol",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "25 m",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Alstroemeria patagonica",
+   "comun": "mariposa de campo",
+   "familia": "Alstroemeriaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    10,
+    11,
+    12
+   ],
+   "fructifica": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "altura": "6 cm",
+   "ambientes": [
+    "Estepa",
+    "Matorral"
+   ],
+   "endemica": true
+  },
+  {
+   "cientifico": "Carex magellanica",
+   "comun": "ciperácea de turbera",
+   "familia": "Cyperaceae",
+   "forma": "Graminoide",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Olsynium biflorum",
+   "comun": "campanilla",
+   "familia": "Iridaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12,
+    1
+   ],
+   "fructifica": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "altura": "70 cm",
+   "ambientes": [
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Sisyrinchium arenarium",
+   "comun": "huilmo amarillo, trompa de cerso",
+   "familia": "Iridaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Solenomelus segethii",
+   "comun": "mirameinometoques o clavelillo azul",
+   "familia": "Iridaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Juncus scheuchzerioides",
+   "comun": "junco enano",
+   "familia": "Juncaceae",
+   "forma": "Graminoide",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": "8 cm",
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Marsippospermum grandiflorum",
+   "comun": "táiu, junco de turbera",
+   "familia": "Juncaceae",
+   "forma": "Graminoide",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Astelia pumila",
+   "comun": "pasto duro de turbera",
+   "familia": "Liliaceae",
+   "forma": "Planta en cojín",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Chloraea chica",
+   "comun": "chloraea chica",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "40 cm",
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Chloraea gaudichaudii",
+   "comun": "vara gris",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "50 cm",
+   "ambientes": [
+    "Matorral"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Chloraea leptopetala",
+   "comun": "orquídea de pétalos angostos",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Chloraea magellanica",
+   "comun": "orquídea porcelana",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    11,
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "60 cm",
+   "ambientes": [
+    "Estepa",
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Codonorchis lessonii",
+   "comun": "palomita",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Gavilea araucana",
+   "comun": "orquídea araucana",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "70 cm",
+   "ambientes": [
+    "Bosque",
+    "Orilla de lagos y ríos"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Gavilea kingii",
+   "comun": "gavilea kingi",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "60 cm",
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Gavilea lutea",
+   "comun": "varita de oro",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "60 cm",
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Gavilea supralabellata",
+   "comun": "orquídea verde limón",
+   "familia": "Orchidaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    12,
+    1
+   ],
+   "altura": "30 cm",
+   "ambientes": [
+    "Bosque"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Luzuriaga marginata",
+   "comun": "flor de almendra",
+   "familia": "Philesiaceae",
+   "forma": "Hierba perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Philesia magellanica",
+   "comun": "coicopihue",
+   "familia": "Philesiaceae",
+   "forma": "Arbusto enano",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Anthoxanthum redolens",
+   "comun": "pasto de dulce turbera",
+   "familia": "Poaceae",
+   "forma": "Gramínea perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [],
+   "endemica": false
+  },
+  {
+   "cientifico": "Alopecurus magellanicus",
+   "comun": "cola de zorro",
+   "familia": "Poaceae",
+   "forma": "Gramínea perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Bosque",
+    "Mallín"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Festuca gracillima",
+   "comun": "coirón",
+   "familia": "Poaceae",
+   "forma": "Gramínea perenne",
+   "florece": [
+    12
+   ],
+   "fructifica": [
+    1
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  },
+  {
+   "cientifico": "Poa alopecurus",
+   "comun": "poa cola de zorro",
+   "familia": "Poaceae",
+   "forma": "Gramínea perenne",
+   "florece": [
+    11
+   ],
+   "fructifica": [
+    12
+   ],
+   "altura": null,
+   "ambientes": [
+    "Estepa"
+   ],
+   "endemica": false
+  }
+ ]
+}

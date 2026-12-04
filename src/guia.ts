@@ -13,6 +13,14 @@ type GuiaEspecie = {
   sens: boolean;
   m: number[];
   foto?: { archivo: string; credito?: string };
+  /** Datos del libro de flora del parque (familia, forma de vida, floración, altura, ambientes, endémica). */
+  fam?: string;
+  forma?: string;
+  flor?: number[];
+  alt?: string;
+  amb?: string[];
+  end?: boolean;
+  lib?: boolean;
 };
 
 type GuiaSendero = {
@@ -28,7 +36,28 @@ type GuiaSendero = {
   dificultad?: Trail["difficulty"];
 };
 
-export type Guia = { parque: string; fuente: string; especies: GuiaEspecie[]; senderos: GuiaSendero[] };
+export type Guia = { parque: string; fuente: string; fuente_libro?: string | null; especies: GuiaEspecie[]; senderos: GuiaSendero[] };
+
+const nombresMes = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+const listaMeses = (m: number[]) => {
+  const n = m.map((i) => nombresMes[i - 1]);
+  return n.length > 1 ? `${n.slice(0, -1).join(", ")} y ${n[n.length - 1]}` : n[0];
+};
+
+/** Resumen escrito con los datos de la especie (no copia textos del libro). */
+function resumen(e: GuiaEspecie, parque: string, libro?: string | null) {
+  const partes: string[] = [];
+  if (e.forma || e.fam) {
+    const forma = e.forma ?? e.k;
+    const femenino = /^(Hierba|Planta|Gramínea)/.test(forma);
+    const origen = e.end ? (femenino ? " endémica" : " endémico") : femenino ? " nativa" : " nativo";
+    partes.push(`${forma}${origen}${e.fam ? ` de la familia ${e.fam}` : ""}.`);
+  }
+  if (e.flor?.length) partes.push(`Florece en ${listaMeses(e.flor)}.`);
+  partes.push(`Observada ${e.obs} ${e.obs === 1 ? "vez" : "veces"} en ${parque} según registros confirmados de iNaturalist.`);
+  if (e.lib && libro) partes.push("Floración, altura y ambientes según Domínguez (2012), Flora Nativa Torres del Paine.");
+  return partes.join(" ");
+}
 
 /** Parques que tienen guía generada. */
 export const parquesConGuia = ["torres-del-paine"];
@@ -51,9 +80,11 @@ function aplicar(g: Guia) {
     const img: Img | null = e.foto ? { file: base + e.foto.archivo, credit: e.foto.credito } : null;
     const actual = species.find((s) => s.id === e.id);
     if (actual) {
-      // Las fotos propias del equipo mandan; solo se completa lo que falta.
+      // Lo escrito por el equipo manda; solo se completa lo que falta.
       if (img && "icon" in actual.img) actual.img = img;
       if (e.sens) actual.sensitive = true;
+      if (!actual.habitat && e.amb?.length) actual.habitat = e.amb.join(", ");
+      if (!actual.size && e.alt) actual.size = `Hasta ${e.alt}`;
       continue;
     }
     species.push({
@@ -61,16 +92,16 @@ function aplicar(g: Guia) {
       name: e.n,
       scientific: e.s,
       group: e.g,
-      kind: e.k,
+      kind: e.forma ?? e.k,
       img: img ?? { icon: e.g },
       status: e.sens ? "Especie sensible" : "Registrada en iNaturalist",
       tone: e.sens ? "warn" : "ok",
       sensitive: e.sens,
-      summary: `Observada ${e.obs} ${e.obs === 1 ? "vez" : "veces"} en ${parque?.name ?? "el parque"} según registros confirmados de iNaturalist.`,
+      summary: resumen(e, parque?.name ?? "el parque", g.fuente_libro),
       features: [],
-      habitat: "",
-      size: "",
-      months: e.m,
+      habitat: e.amb?.join(", ") ?? "",
+      size: e.alt ? `Hasta ${e.alt}` : "",
+      months: e.flor?.length ? e.flor : e.m,
       similar: [],
     });
   }

@@ -497,6 +497,14 @@ def exportar_app(parque: str) -> None:
     trazados = {f["properties"]["id"]: f for f in leer_senderos(parque)}
     destino = RAIZ / "public" / "data" / "guia"
     fotos = destino / "fotos" / parque
+    # Datos de un libro de flora del parque, si hay (data/libro/): familia, floración, altura, ambientes.
+    datos_libro = {}
+    fuente_libro = None
+    for ruta in (RAIZ / "data" / "libro").glob("*.json"):
+        libro = json.loads(ruta.read_text(encoding="utf-8"))
+        fuente_libro = libro.get("fuente")
+        for f in libro["especies"]:
+            datos_libro[_norm(f["cientifico"])] = f
     ids = {}
     especies = []
     for e in datos["parque_especies"]:
@@ -515,6 +523,20 @@ def exportar_app(parque: str) -> None:
                 foto = {"archivo": str(archivo.relative_to(RAIZ / "public")), "credito": credito}
         conteo = meses_parque[e["taxon_id"]]
         total = sum(conteo.values())
+        libro = buscar(datos_libro, _norm(e["cientifico"])) or {}
+        extra = {
+            k: v
+            for k, v in {
+                "fam": libro.get("familia"),
+                "forma": libro.get("forma"),
+                "flor": libro.get("florece"),
+                "alt": libro.get("altura"),
+                "amb": libro.get("ambientes"),
+                "end": libro.get("endemica") or None,
+                "lib": bool(libro) or None,
+            }.items()
+            if v
+        }
         especies.append(
             {
                 "id": sid,
@@ -526,6 +548,7 @@ def exportar_app(parque: str) -> None:
                 "sens": e["sensible"],
                 "m": [m for m in range(1, 13) if conteo.get(m, 0) >= max(1, 0.05 * total)],
                 **({"foto": foto} if foto else {}),
+                **extra,
             }
         )
     senderos = []
@@ -546,10 +569,11 @@ def exportar_app(parque: str) -> None:
             )
         senderos.append(sendero)
     destino.mkdir(parents=True, exist_ok=True)
-    salida = {"parque": parque, "fuente": datos["fuente"], "especies": especies, "senderos": senderos}
+    salida = {"parque": parque, "fuente": datos["fuente"], "fuente_libro": fuente_libro, "especies": especies, "senderos": senderos}
     (destino / f"{parque}.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     con_foto = sum(1 for e in especies if "foto" in e)
     peso = sum(f.stat().st_size for f in fotos.glob("*.jpg")) if fotos.exists() else 0
+    print(f"Datos del libro en {sum(1 for e in especies if e.get('lib'))} especies.")
     print(f"Guía de la app: {len(especies)} especies ({con_foto} con foto, {peso / 1e6:.1f} MB de fotos), {len(senderos)} senderos.")
 
 
