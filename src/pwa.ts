@@ -1,3 +1,4 @@
+import { Capacitor } from "@capacitor/core";
 import { useEffect, useState } from "react";
 
 type InstallEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
@@ -18,8 +19,11 @@ export function setupPwa() {
   }
 }
 
+/** true si corre como app instalada: app nativa (Android/iOS) o web instalada en la pantalla de inicio. */
 export const isStandalone = () =>
-  window.matchMedia("(display-mode: standalone)").matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
+  Capacitor.isNativePlatform() ||
+  window.matchMedia("(display-mode: standalone)").matches ||
+  (navigator as Navigator & { standalone?: boolean }).standalone === true;
 
 export function useInstall() {
   const [available, setAvailable] = useState(deferred != null);
