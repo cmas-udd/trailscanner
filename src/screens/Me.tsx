@@ -419,6 +419,7 @@ export function SettingsScreen({ onOpen }: { onOpen: (r: Route) => void }) {
           </button>
         </div>
         <p className="muted small center">Trail Scanner · prototipo 0.1 · funciona sin conexión</p>
+        <p className="muted small center">Senderos de parques nacionales: © colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> (ODbL)</p>
       </main>
       <Sheet open={devOpen} onClose={() => setDevOpen(false)} title="Todas las pantallas">
         <div className="screen-index">

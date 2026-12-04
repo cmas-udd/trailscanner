@@ -1,0 +1,260 @@
+[
+  {
+    "osm_id": 4740979,
+    "nombre": "Lauca",
+    "slug": "lauca",
+    "region": "Arica y Parinacota"
+  },
+  {
+    "osm_id": 4782788,
+    "nombre": "Salar del Huasco",
+    "slug": "salar-del-huasco",
+    "region": "Tarapacá"
+  },
+  {
+    "osm_id": 5401391,
+    "nombre": "Volcán Isluga",
+    "slug": "volcan-isluga",
+    "region": "Tarapacá"
+  },
+  {
+    "osm_id": 4741406,
+    "nombre": "Llullaillaco",
+    "slug": "llullaillaco",
+    "region": "Antofagasta"
+  },
+  {
+    "osm_id": 4743577,
+    "nombre": "Morro Moreno",
+    "slug": "morro-moreno",
+    "region": "Antofagasta"
+  },
+  {
+    "osm_id": 15997490,
+    "nombre": "Desierto Florido",
+    "slug": "desierto-florido",
+    "region": "Atacama"
+  },
+  {
+    "osm_id": 5482670,
+    "nombre": "Llanos de Challe",
+    "slug": "llanos-de-challe",
+    "region": "Atacama"
+  },
+  {
+    "osm_id": 5478505,
+    "nombre": "Nevado de Tres Cruces",
+    "slug": "nevado-de-tres-cruces",
+    "region": "Atacama"
+  },
+  {
+    "osm_id": 2598208,
+    "nombre": "Pan de Azúcar",
+    "slug": "pan-de-azucar",
+    "region": "Atacama"
+  },
+  {
+    "osm_id": 5472290,
+    "nombre": "Bosque de Fray Jorge",
+    "slug": "bosque-de-fray-jorge",
+    "region": "Coquimbo"
+  },
+  {
+    "osm_id": 17504682,
+    "nombre": "Archipiélago de Juan Fernández",
+    "slug": "archipielago-de-juan-fernandez",
+    "region": "Valparaíso"
+  },
+  {
+    "osm_id": 10596977,
+    "nombre": "La Campana",
+    "slug": "la-campana",
+    "region": "Valparaíso"
+  },
+  {
+    "osm_id": 7714582,
+    "nombre": "Nazca-Desventuradas",
+    "slug": "nazca-desventuradas",
+    "region": "Valparaíso"
+  },
+  {
+    "osm_id": 4657638,
+    "nombre": "Rapa Nui",
+    "slug": "rapa-nui",
+    "region": "Valparaíso"
+  },
+  {
+    "osm_id": 16255891,
+    "nombre": "Glaciares de Santiago",
+    "slug": "glaciares-de-santiago",
+    "region": "Metropolitana"
+  },
+  {
+    "osm_id": 4772866,
+    "nombre": "Río Clarillo",
+    "slug": "rio-clarillo",
+    "region": "Metropolitana"
+  },
+  {
+    "osm_id": 4744461,
+    "nombre": "Las Palmas de Cocalán",
+    "slug": "las-palmas-de-cocalan",
+    "region": "O'Higgins"
+  },
+  {
+    "osm_id": 10597152,
+    "nombre": "Radal Siete Tazas",
+    "slug": "radal-siete-tazas",
+    "region": "Maule"
+  },
+  {
+    "osm_id": 4767487,
+    "nombre": "Laguna del Laja",
+    "slug": "laguna-del-laja",
+    "region": "Biobío"
+  },
+  {
+    "osm_id": 4770312,
+    "nombre": "Nonguén",
+    "slug": "nonguen",
+    "region": "Biobío"
+  },
+  {
+    "osm_id": 18454200,
+    "nombre": "Conguillío",
+    "slug": "conguillio",
+    "region": "La Araucanía"
+  },
+  {
+    "osm_id": 6751459,
+    "nombre": "Huerquehue",
+    "slug": "huerquehue",
+    "region": "La Araucanía"
+  },
+  {
+    "osm_id": 10599406,
+    "nombre": "Nahuelbuta",
+    "slug": "nahuelbuta",
+    "region": "La Araucanía"
+  },
+  {
+    "osm_id": 6751346,
+    "nombre": "Villarrica",
+    "slug": "villarrica",
+    "region": "La Araucanía"
+  },
+  {
+    "osm_id": 4741376,
+    "nombre": "Alerce Costero",
+    "slug": "alerce-costero",
+    "region": "Los Ríos"
+  },
+  {
+    "osm_id": 18458877,
+    "nombre": "Alerce Andino",
+    "slug": "alerce-andino",
+    "region": "Los Lagos"
+  },
+  {
+    "osm_id": 4761672,
+    "nombre": "Chiloé",
+    "slug": "chiloe",
+    "region": "Los Lagos"
+  },
+  {
+    "osm_id": 4741383,
+    "nombre": "Corcovado",
+    "slug": "corcovado",
+    "region": "Los Lagos"
+  },
+  {
+    "osm_id": 14152413,
+    "nombre": "Hornopirén",
+    "slug": "hornopiren",
+    "region": "Los Lagos"
+  },
+  {
+    "osm_id": 14151682,
+    "nombre": "Pumalín Douglas Tompkins",
+    "slug": "pumalin-douglas-tompkins",
+    "region": "Los Lagos"
+  },
+  {
+    "osm_id": 4741077,
+    "nombre": "Puyehue",
+    "slug": "puyehue",
+    "region": "Los Lagos"
+  },
+  {
+    "osm_id": 2625616,
+    "nombre": "Vicente Pérez Rosales",
+    "slug": "vicente-perez-rosales",
+    "region": "Los Lagos"
+  },
+  {
+    "osm_id": 4807841,
+    "nombre": "Cerro Castillo",
+    "slug": "cerro-castillo",
+    "region": "Aysén"
+  },
+  {
+    "osm_id": 4743515,
+    "nombre": "Isla Magdalena",
+    "slug": "isla-magdalena",
+    "region": "Aysén"
+  },
+  {
+    "osm_id": 4647128,
+    "nombre": "Laguna San Rafael",
+    "slug": "laguna-san-rafael",
+    "region": "Aysén"
+  },
+  {
+    "osm_id": 4776073,
+    "nombre": "Patagonia",
+    "slug": "patagonia",
+    "region": "Aysén"
+  },
+  {
+    "osm_id": 14568264,
+    "nombre": "Queulat",
+    "slug": "queulat",
+    "region": "Aysén"
+  },
+  {
+    "osm_id": 5449250,
+    "nombre": "Bernardo O'Higgins",
+    "slug": "bernardo-o-higgins",
+    "region": "Magallanes"
+  },
+  {
+    "osm_id": 10096184,
+    "nombre": "Islas Diego Ramírez y Paso Drake",
+    "slug": "islas-diego-ramirez-y-paso-drake",
+    "region": "Magallanes"
+  },
+  {
+    "osm_id": 5446634,
+    "nombre": "Kawésqar",
+    "slug": "kawesqar",
+    "region": "Magallanes"
+  },
+  {
+    "osm_id": 7134778,
+    "nombre": "Pali Aike",
+    "slug": "pali-aike",
+    "region": "Magallanes"
+  },
+  {
+    "osm_id": 2622290,
+    "nombre": "Torres del Paine",
+    "slug": "torres-del-paine",
+    "region": "Magallanes"
+  },
+  {
+    "osm_id": 6154329,
+    "nombre": "Yendegaia",
+    "slug": "yendegaia",
+    "region": "Magallanes"
+  }
+]

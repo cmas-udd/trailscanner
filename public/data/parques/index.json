@@ -1,0 +1,823 @@
+{
+  "fuente": "© colaboradores de OpenStreetMap, licencia ODbL (https://www.openstreetmap.org/copyright)",
+  "parques": [
+    {
+      "slug": "lauca",
+      "nombre": "Lauca",
+      "region": "Arica y Parinacota",
+      "osm_id": 4740979,
+      "tramos": 335,
+      "tramos_con_nombre": 24,
+      "km_senderos": 119.8,
+      "km_huellas": 345.0,
+      "bbox": [
+        -69.61587,
+        -18.46992,
+        -69.03265,
+        -18.07131
+      ],
+      "archivo": "lauca.geojson",
+      "bytes": 163026,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "salar-del-huasco",
+      "nombre": "Salar del Huasco",
+      "region": "Tarapacá",
+      "osm_id": 4782788,
+      "tramos": 362,
+      "tramos_con_nombre": 0,
+      "km_senderos": 7.4,
+      "km_huellas": 458.8,
+      "bbox": [
+        -69.0381,
+        -20.52331,
+        -68.67208,
+        -19.95316
+      ],
+      "archivo": "salar-del-huasco.geojson",
+      "bytes": 134529,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "volcan-isluga",
+      "nombre": "Volcán Isluga",
+      "region": "Tarapacá",
+      "osm_id": 5401391,
+      "tramos": 186,
+      "tramos_con_nombre": 4,
+      "km_senderos": 91.3,
+      "km_huellas": 221.8,
+      "bbox": [
+        -69.35805,
+        -19.60766,
+        -68.67585,
+        -19.03402
+      ],
+      "archivo": "volcan-isluga.geojson",
+      "bytes": 88068,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "llullaillaco",
+      "nombre": "Llullaillaco",
+      "region": "Antofagasta",
+      "osm_id": 4741406,
+      "tramos": 53,
+      "tramos_con_nombre": 0,
+      "km_senderos": 13.9,
+      "km_huellas": 299.3,
+      "bbox": [
+        -69.20956,
+        -25.23294,
+        -68.48897,
+        -24.44775
+      ],
+      "archivo": "llullaillaco.geojson",
+      "bytes": 42657,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "morro-moreno",
+      "nombre": "Morro Moreno",
+      "region": "Antofagasta",
+      "osm_id": 4743577,
+      "tramos": 14,
+      "tramos_con_nombre": 0,
+      "km_senderos": 10.7,
+      "km_huellas": 14.7,
+      "bbox": [
+        -70.59591,
+        -23.53581,
+        -70.52505,
+        -23.43143
+      ],
+      "archivo": "morro-moreno.geojson",
+      "bytes": 8136,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "desierto-florido",
+      "nombre": "Desierto Florido",
+      "region": "Atacama",
+      "osm_id": 15997490,
+      "tramos": 30,
+      "tramos_con_nombre": 1,
+      "km_senderos": 6.5,
+      "km_huellas": 61.9,
+      "bbox": [
+        -70.63692,
+        -27.81872,
+        -70.38163,
+        -27.46436
+      ],
+      "archivo": "desierto-florido.geojson",
+      "bytes": 18270,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "llanos-de-challe",
+      "nombre": "Llanos de Challe",
+      "region": "Atacama",
+      "osm_id": 5482670,
+      "tramos": 34,
+      "tramos_con_nombre": 8,
+      "km_senderos": 10.3,
+      "km_huellas": 13.0,
+      "bbox": [
+        -71.16922,
+        -28.19752,
+        -70.92854,
+        -28.13129
+      ],
+      "archivo": "llanos-de-challe.geojson",
+      "bytes": 12518,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "nevado-de-tres-cruces",
+      "nombre": "Nevado de Tres Cruces",
+      "region": "Atacama",
+      "osm_id": 5478505,
+      "tramos": 26,
+      "tramos_con_nombre": 1,
+      "km_senderos": 44.0,
+      "km_huellas": 127.5,
+      "bbox": [
+        -69.26002,
+        -27.4929,
+        -68.89162,
+        -26.99918
+      ],
+      "archivo": "nevado-de-tres-cruces.geojson",
+      "bytes": 18816,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "pan-de-azucar",
+      "nombre": "Pan de Azúcar",
+      "region": "Atacama",
+      "osm_id": 2598208,
+      "tramos": 54,
+      "tramos_con_nombre": 0,
+      "km_senderos": 15.1,
+      "km_huellas": 62.5,
+      "bbox": [
+        -70.66901,
+        -26.19671,
+        -70.52949,
+        -25.93825
+      ],
+      "archivo": "pan-de-azucar.geojson",
+      "bytes": 22856,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "bosque-de-fray-jorge",
+      "nombre": "Bosque de Fray Jorge",
+      "region": "Coquimbo",
+      "osm_id": 5472290,
+      "tramos": 34,
+      "tramos_con_nombre": 8,
+      "km_senderos": 6.7,
+      "km_huellas": 49.4,
+      "bbox": [
+        -71.70708,
+        -30.7273,
+        -71.60281,
+        -30.61237
+      ],
+      "archivo": "bosque-de-fray-jorge.geojson",
+      "bytes": 22212,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "archipielago-de-juan-fernandez",
+      "nombre": "Archipiélago de Juan Fernández",
+      "region": "Valparaíso",
+      "osm_id": 17504682,
+      "tramos": 44,
+      "tramos_con_nombre": 1,
+      "km_senderos": 11.0,
+      "km_huellas": 21.5,
+      "bbox": [
+        -80.76666,
+        -33.76506,
+        -78.80722,
+        -33.62424
+      ],
+      "archivo": "archipielago-de-juan-fernandez.geojson",
+      "bytes": 19904,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "la-campana",
+      "nombre": "La Campana",
+      "region": "Valparaíso",
+      "osm_id": 10596977,
+      "tramos": 93,
+      "tramos_con_nombre": 42,
+      "km_senderos": 59.8,
+      "km_huellas": 22.9,
+      "bbox": [
+        -71.1341,
+        -33.01928,
+        -71.01417,
+        -32.91924
+      ],
+      "archivo": "la-campana.geojson",
+      "bytes": 55864,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "nazca-desventuradas",
+      "nombre": "Nazca-Desventuradas",
+      "region": "Valparaíso",
+      "osm_id": 7714582,
+      "tramos": 30,
+      "tramos_con_nombre": 0,
+      "km_senderos": 0.1,
+      "km_huellas": 10.9,
+      "bbox": [
+        -80.10869,
+        -26.29817,
+        -80.0874,
+        -26.28667
+      ],
+      "archivo": "nazca-desventuradas.geojson",
+      "bytes": 7976,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "rapa-nui",
+      "nombre": "Rapa Nui",
+      "region": "Valparaíso",
+      "osm_id": 4657638,
+      "tramos": 235,
+      "tramos_con_nombre": 9,
+      "km_senderos": 93.9,
+      "km_huellas": 51.7,
+      "bbox": [
+        -109.44569,
+        -27.19436,
+        -109.23218,
+        -27.05534
+      ],
+      "archivo": "rapa-nui.geojson",
+      "bytes": 75072,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "glaciares-de-santiago",
+      "nombre": "Glaciares de Santiago",
+      "region": "Metropolitana",
+      "osm_id": 16255891,
+      "tramos": 22,
+      "tramos_con_nombre": 13,
+      "km_senderos": 50.1,
+      "km_huellas": 0.0,
+      "bbox": [
+        -70.22974,
+        -33.54334,
+        -69.77003,
+        -33.23685
+      ],
+      "archivo": "glaciares-de-santiago.geojson",
+      "bytes": 25651,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "rio-clarillo",
+      "nombre": "Río Clarillo",
+      "region": "Metropolitana",
+      "osm_id": 4772866,
+      "tramos": 50,
+      "tramos_con_nombre": 10,
+      "km_senderos": 79.1,
+      "km_huellas": 1.3,
+      "bbox": [
+        -70.49365,
+        -33.86341,
+        -70.40173,
+        -33.69996
+      ],
+      "archivo": "rio-clarillo.geojson",
+      "bytes": 39322,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "las-palmas-de-cocalan",
+      "nombre": "Las Palmas de Cocalán",
+      "region": "O'Higgins",
+      "osm_id": 4744461,
+      "tramos": 11,
+      "tramos_con_nombre": 2,
+      "km_senderos": 32.1,
+      "km_huellas": 11.6,
+      "bbox": [
+        -71.19114,
+        -34.25048,
+        -71.01929,
+        -34.16571
+      ],
+      "archivo": "las-palmas-de-cocalan.geojson",
+      "bytes": 16293,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "radal-siete-tazas",
+      "nombre": "Radal Siete Tazas",
+      "region": "Maule",
+      "osm_id": 10597152,
+      "tramos": 48,
+      "tramos_con_nombre": 16,
+      "km_senderos": 41.3,
+      "km_huellas": 0.6,
+      "bbox": [
+        -71.03383,
+        -35.50092,
+        -70.85715,
+        -35.45411
+      ],
+      "archivo": "radal-siete-tazas.geojson",
+      "bytes": 25421,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "laguna-del-laja",
+      "nombre": "Laguna del Laja",
+      "region": "Biobío",
+      "osm_id": 4767487,
+      "tramos": 48,
+      "tramos_con_nombre": 17,
+      "km_senderos": 42.2,
+      "km_huellas": 10.4,
+      "bbox": [
+        -71.43961,
+        -37.46409,
+        -71.28141,
+        -37.36746
+      ],
+      "archivo": "laguna-del-laja.geojson",
+      "bytes": 24181,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "nonguen",
+      "nombre": "Nonguén",
+      "region": "Biobío",
+      "osm_id": 4770312,
+      "tramos": 68,
+      "tramos_con_nombre": 20,
+      "km_senderos": 11.4,
+      "km_huellas": 30.5,
+      "bbox": [
+        -73.01311,
+        -36.93847,
+        -72.9487,
+        -36.85263
+      ],
+      "archivo": "nonguen.geojson",
+      "bytes": 26289,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "conguillio",
+      "nombre": "Conguillío",
+      "region": "La Araucanía",
+      "osm_id": 18454200,
+      "tramos": 124,
+      "tramos_con_nombre": 34,
+      "km_senderos": 142.6,
+      "km_huellas": 30.5,
+      "bbox": [
+        -71.87104,
+        -38.78783,
+        -71.4814,
+        -38.49178
+      ],
+      "archivo": "conguillio.geojson",
+      "bytes": 69061,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "huerquehue",
+      "nombre": "Huerquehue",
+      "region": "La Araucanía",
+      "osm_id": 6751459,
+      "tramos": 33,
+      "tramos_con_nombre": 0,
+      "km_senderos": 36.7,
+      "km_huellas": 0.0,
+      "bbox": [
+        -71.72587,
+        -39.17485,
+        -71.62994,
+        -39.10482
+      ],
+      "archivo": "huerquehue.geojson",
+      "bytes": 20000,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "nahuelbuta",
+      "nombre": "Nahuelbuta",
+      "region": "La Araucanía",
+      "osm_id": 10599406,
+      "tramos": 37,
+      "tramos_con_nombre": 11,
+      "km_senderos": 14.4,
+      "km_huellas": 10.0,
+      "bbox": [
+        -73.03863,
+        -37.83711,
+        -72.97702,
+        -37.74109
+      ],
+      "archivo": "nahuelbuta.geojson",
+      "bytes": 15941,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "villarrica",
+      "nombre": "Villarrica",
+      "region": "La Araucanía",
+      "osm_id": 6751346,
+      "tramos": 119,
+      "tramos_con_nombre": 32,
+      "km_senderos": 206.4,
+      "km_huellas": 14.1,
+      "bbox": [
+        -72.02873,
+        -39.63179,
+        -71.46148,
+        -39.34452
+      ],
+      "archivo": "villarrica.geojson",
+      "bytes": 94384,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "alerce-costero",
+      "nombre": "Alerce Costero",
+      "region": "Los Ríos",
+      "osm_id": 4741376,
+      "tramos": 92,
+      "tramos_con_nombre": 24,
+      "km_senderos": 59.5,
+      "km_huellas": 97.7,
+      "bbox": [
+        -73.56235,
+        -40.2213,
+        -73.28291,
+        -39.9386
+      ],
+      "archivo": "alerce-costero.geojson",
+      "bytes": 71828,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "alerce-andino",
+      "nombre": "Alerce Andino",
+      "region": "Los Lagos",
+      "osm_id": 18458877,
+      "tramos": 28,
+      "tramos_con_nombre": 13,
+      "km_senderos": 17.1,
+      "km_huellas": 3.3,
+      "bbox": [
+        -72.64522,
+        -41.59386,
+        -72.53777,
+        -41.45894
+      ],
+      "archivo": "alerce-andino.geojson",
+      "bytes": 11336,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "chiloe",
+      "nombre": "Chiloé",
+      "region": "Los Lagos",
+      "osm_id": 4761672,
+      "tramos": 60,
+      "tramos_con_nombre": 11,
+      "km_senderos": 29.1,
+      "km_huellas": 6.6,
+      "bbox": [
+        -74.18404,
+        -42.63033,
+        -74.06589,
+        -42.34015
+      ],
+      "archivo": "chiloe.geojson",
+      "bytes": 22325,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "corcovado",
+      "nombre": "Corcovado",
+      "region": "Los Lagos",
+      "osm_id": 4741383,
+      "tramos": 2,
+      "tramos_con_nombre": 1,
+      "km_senderos": 2.5,
+      "km_huellas": 0.0,
+      "bbox": [
+        -72.45285,
+        -43.28091,
+        -72.42033,
+        -43.27542
+      ],
+      "archivo": "corcovado.geojson",
+      "bytes": 1395,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "hornopiren",
+      "nombre": "Hornopirén",
+      "region": "Los Lagos",
+      "osm_id": 14152413,
+      "tramos": 4,
+      "tramos_con_nombre": 0,
+      "km_senderos": 16.5,
+      "km_huellas": 4.0,
+      "bbox": [
+        -72.395,
+        -42.02312,
+        -72.11669,
+        -41.82209
+      ],
+      "archivo": "hornopiren.geojson",
+      "bytes": 7811,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "pumalin-douglas-tompkins",
+      "nombre": "Pumalín Douglas Tompkins",
+      "region": "Los Lagos",
+      "osm_id": 14151682,
+      "tramos": 90,
+      "tramos_con_nombre": 22,
+      "km_senderos": 60.3,
+      "km_huellas": 24.1,
+      "bbox": [
+        -72.66763,
+        -43.00988,
+        -72.08023,
+        -42.02065
+      ],
+      "archivo": "pumalin-douglas-tompkins.geojson",
+      "bytes": 44046,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "puyehue",
+      "nombre": "Puyehue",
+      "region": "Los Lagos",
+      "osm_id": 4741077,
+      "tramos": 119,
+      "tramos_con_nombre": 9,
+      "km_senderos": 151.4,
+      "km_huellas": 27.4,
+      "bbox": [
+        -72.34804,
+        -40.93755,
+        -71.93353,
+        -40.41942
+      ],
+      "archivo": "puyehue.geojson",
+      "bytes": 70432,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "vicente-perez-rosales",
+      "nombre": "Vicente Pérez Rosales",
+      "region": "Los Lagos",
+      "osm_id": 2625616,
+      "tramos": 241,
+      "tramos_con_nombre": 89,
+      "km_senderos": 290.0,
+      "km_huellas": 19.0,
+      "bbox": [
+        -72.62493,
+        -41.32176,
+        -71.81799,
+        -40.73719
+      ],
+      "archivo": "vicente-perez-rosales.geojson",
+      "bytes": 128954,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "cerro-castillo",
+      "nombre": "Cerro Castillo",
+      "region": "Aysén",
+      "osm_id": 4807841,
+      "tramos": 76,
+      "tramos_con_nombre": 6,
+      "km_senderos": 64.8,
+      "km_huellas": 2.2,
+      "bbox": [
+        -72.24201,
+        -46.11267,
+        -71.83387,
+        -45.88665
+      ],
+      "archivo": "cerro-castillo.geojson",
+      "bytes": 35747,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "isla-magdalena",
+      "nombre": "Isla Magdalena",
+      "region": "Aysén",
+      "osm_id": 4743515,
+      "tramos": 3,
+      "tramos_con_nombre": 0,
+      "km_senderos": 1.8,
+      "km_huellas": 1.1,
+      "bbox": [
+        -73.30002,
+        -44.89694,
+        -73.29506,
+        -44.87779
+      ],
+      "archivo": "isla-magdalena.geojson",
+      "bytes": 1435,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "laguna-san-rafael",
+      "nombre": "Laguna San Rafael",
+      "region": "Aysén",
+      "osm_id": 4647128,
+      "tramos": 10,
+      "tramos_con_nombre": 0,
+      "km_senderos": 24.6,
+      "km_huellas": 1.1,
+      "bbox": [
+        -75.63804,
+        -47.59394,
+        -73.15001,
+        -46.49987
+      ],
+      "archivo": "laguna-san-rafael.geojson",
+      "bytes": 9176,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "patagonia",
+      "nombre": "Patagonia",
+      "region": "Aysén",
+      "osm_id": 4776073,
+      "tramos": 347,
+      "tramos_con_nombre": 112,
+      "km_senderos": 247.6,
+      "km_huellas": 186.5,
+      "bbox": [
+        -72.62961,
+        -47.24755,
+        -71.75025,
+        -46.55972
+      ],
+      "archivo": "patagonia.geojson",
+      "bytes": 190360,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "queulat",
+      "nombre": "Queulat",
+      "region": "Aysén",
+      "osm_id": 14568264,
+      "tramos": 31,
+      "tramos_con_nombre": 14,
+      "km_senderos": 13.2,
+      "km_huellas": 0.7,
+      "bbox": [
+        -72.55825,
+        -44.64325,
+        -72.41031,
+        -44.22986
+      ],
+      "archivo": "queulat.geojson",
+      "bytes": 12539,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "bernardo-o-higgins",
+      "nombre": "Bernardo O'Higgins",
+      "region": "Magallanes",
+      "osm_id": 5449250,
+      "tramos": 79,
+      "tramos_con_nombre": 9,
+      "km_senderos": 79.1,
+      "km_huellas": 12.3,
+      "bbox": [
+        -74.52391,
+        -51.5518,
+        -73.003,
+        -48.05463
+      ],
+      "archivo": "bernardo-o-higgins.geojson",
+      "bytes": 31226,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "islas-diego-ramirez-y-paso-drake",
+      "nombre": "Islas Diego Ramírez y Paso Drake",
+      "region": "Magallanes",
+      "osm_id": 10096184,
+      "tramos": 3,
+      "tramos_con_nombre": 0,
+      "km_senderos": 0.3,
+      "km_huellas": 0.0,
+      "bbox": [
+        -68.71686,
+        -56.52389,
+        -68.71461,
+        -56.52087
+      ],
+      "archivo": "islas-diego-ramirez-y-paso-drake.geojson",
+      "bytes": 684,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "kawesqar",
+      "nombre": "Kawésqar",
+      "region": "Magallanes",
+      "osm_id": 5446634,
+      "tramos": 7,
+      "tramos_con_nombre": 5,
+      "km_senderos": 1.5,
+      "km_huellas": 0.0,
+      "bbox": [
+        -74.07216,
+        -52.96095,
+        -72.92889,
+        -51.86688
+      ],
+      "archivo": "kawesqar.geojson",
+      "bytes": 2035,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "pali-aike",
+      "nombre": "Pali Aike",
+      "region": "Magallanes",
+      "osm_id": 7134778,
+      "tramos": 14,
+      "tramos_con_nombre": 4,
+      "km_senderos": 9.3,
+      "km_huellas": 18.2,
+      "bbox": [
+        -69.78929,
+        -52.14204,
+        -69.65641,
+        -52.0736
+      ],
+      "archivo": "pali-aike.geojson",
+      "bytes": 7827,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "torres-del-paine",
+      "nombre": "Torres del Paine",
+      "region": "Magallanes",
+      "osm_id": 2622290,
+      "tramos": 497,
+      "tramos_con_nombre": 166,
+      "km_senderos": 327.2,
+      "km_huellas": 40.8,
+      "bbox": [
+        -73.27184,
+        -51.23402,
+        -72.72627,
+        -50.8254
+      ],
+      "archivo": "torres-del-paine.geojson",
+      "bytes": 198121,
+      "descargado": "2026-12-04"
+    },
+    {
+      "slug": "yendegaia",
+      "nombre": "Yendegaia",
+      "region": "Magallanes",
+      "osm_id": 6154329,
+      "tramos": 27,
+      "tramos_con_nombre": 3,
+      "km_senderos": 31.2,
+      "km_huellas": 1.3,
+      "bbox": [
+        -68.8633,
+        -54.86054,
+        -68.67904,
+        -54.5825
+      ],
+      "archivo": "yendegaia.geojson",
+      "bytes": 14093,
+      "descargado": "2026-12-04"
+    }
+  ],
+  "sin_datos": []
+}

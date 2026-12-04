@@ -1,0 +1,59 @@
+name: Senderos OSM de parques nacionales
+
+# Actualiza una vez al mes los senderos de los parques nacionales desde
+# OpenStreetMap y abre un pull request con los cambios para revisarlos.
+on:
+  workflow_dispatch:
+    inputs:
+      solo:
+        description: "Slugs de parques separados por coma (vacío = todos)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "23 7 3 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: senderos-osm
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar parques nuevos
+        if: inputs.solo == ''
+        run: python3 scripts/osm/senderos_parques.py descubrir
+      - name: Descargar senderos
+        env:
+          SOLO: ${{ inputs.solo }}
+        run: |
+          if [ -n "$SOLO" ]; then
+            python3 scripts/osm/senderos_parques.py descargar --solo "$SOLO"
+          else
+            python3 scripts/osm/senderos_parques.py descargar
+          fi
+      - name: Generar KMZ, resumen y archivos de la app
+        run: python3 scripts/osm/senderos_parques.py construir
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: osm/actualizacion-senderos
+          delete-branch: true
+          commit-message: "Actualiza senderos de parques nacionales desde OpenStreetMap"
+          title: "Actualización mensual de senderos OSM"
+          body: |
+            Datos descargados por el workflow **Senderos OSM de parques nacionales**.
+            Revisa en el log del workflow si algún parque falló (se conserva su versión anterior).
+
+            Datos © colaboradores de OpenStreetMap, licencia ODbL.
+          add-paths: |
+            data/osm
+            public/data/parques
