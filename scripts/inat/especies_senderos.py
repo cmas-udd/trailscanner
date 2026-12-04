@@ -511,7 +511,7 @@ def exportar_app(parque: str) -> None:
         elif f.get("url"):
             archivo = fotos / f"{sid}.jpg"
             if _bajar_foto(f["url"], archivo):
-                credito = "Equipo Trail Scanner" if e["origen_foto"] == "equipo" else f"{f.get('autor') or 'Autor en iNaturalist'} · {f['licencia']} · iNaturalist"
+                credito = "Equipo Trail Scanner" if e["origen_foto"] == "equipo" else f"{f.get('autor') or 'Autor en iNaturalist (' + f['licencia'] + ')'} · iNaturalist"
                 foto = {"archivo": str(archivo.relative_to(RAIZ / "public")), "credito": credito}
         conteo = meses_parque[e["taxon_id"]]
         total = sum(conteo.values())
